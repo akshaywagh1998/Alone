@@ -5,6 +5,8 @@
   'use strict';
 
   const KEY = 'ifosmcq_v1';
+  const RUN_KEY = 'ifosmcq_run'; // the quiz set in progress, so a reload resumes it
+  const SRC = document.currentScript && document.currentScript.src; // empty in the single-file build
   const DAY = 86400000;
   const PAPERS = {
     EN: { name: 'General English', g: 'EN', max: 300 },
@@ -77,7 +79,9 @@
     const s = raw && typeof raw === 'object' ? raw : {};
     const set = Object.assign({}, DEFAULTS, s.set);
     set.targets = Object.assign({}, DEFAULTS.targets, s.set && s.set.targets);
-    return { v: 1, set, q: s.q || {}, days: s.days || {}, mocks: s.mocks || [] };
+    const pr = Object.assign({ att: [], right: 0, total: 0, cur: 0, best: 0 }, s.pr);
+    if (!Array.isArray(pr.att)) pr.att = [];
+    return { v: 1, set, q: s.q || {}, days: s.days || {}, mocks: s.mocks || [], pr };
   }
   function load() { try { return hydrate(JSON.parse(localStorage.getItem(KEY))); } catch (e) { volatile = true; return hydrate(null); } }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { volatile = true; } }
@@ -93,6 +97,13 @@
     r[2]++; if (ok) r[3]++; r[4] = t;
     const d = S.days[t] || (S.days[t] = [0, 0]); d[0]++; if (ok) d[1]++;
     save();
+  }
+  // Practice record (one-at-a-time quiz runs, first tries only): attempted ids, score, answer streak.
+  function recordAnswer(id, ok) {
+    const pr = S.pr;
+    if (!pr.att.includes(id)) pr.att.push(id);
+    pr.total++;
+    if (ok) { pr.right++; pr.cur++; pr.best = Math.max(pr.best, pr.cur); } else pr.cur = 0;
   }
   function toggleFlag(id) {
     const r = S.q[id] || (S.q[id] = [0, 0, 0, 0, 0, 0]);
@@ -245,11 +256,12 @@
         ${bar(tot / 1700, goal / 1700)}
         <p class="note">Projection = how much of each paper's bank you recall with spaced repetition — most-asked PYQ concepts count up to 3× — scaled to that paper's marks. It measures knowledge only; answer-writing practice converts it into marks.</p>
       </section>
+      ${resumeCard()}
       <section class="card">
         <h2>Today's mission</h2>
         ${mp.n ? `<p><b>${mp.n}</b> questions left today: <b>${mp.reviews}</b> spaced reviews (${mp.due} due) + <b>${mp.fresh}</b> new, weighted toward your biggest target gaps.</p>
-          <button class="btn primary" data-act="mission" data-focus>Start mission ▶</button>`
-        : `<p>✅ Daily goal of ${S.set.daily} done (${done} answered today).</p><button class="btn primary" data-act="mission-extra" data-focus>Another ${S.set.daily} ▶</button>`}
+          <button class="btn primary" data-act="mission" ${runOpen() ? '' : 'data-focus'}>Start mission ▶</button>`
+        : `<p>✅ Daily goal of ${S.set.daily} done (${done} answered today).</p><button class="btn primary" data-act="mission-extra" ${runOpen() ? '' : 'data-focus'}>Another ${S.set.daily} ▶</button>`}
         <div class="progress-line">${bar(Math.min(1, done / S.set.daily))}<span>${done}/${S.set.daily} today</span></div>
         ${pc.html}
       </section>
@@ -287,14 +299,15 @@
       .map(([k, l]) => `<button class="pill ${P.filter === k ? 'on' : ''}" data-act="p-filter" data-f="${k}">${l}</button>`).join('');
     const counts = [10, 20, 30, 50, 0].map((c) => `<button class="pill ${P.count === c ? 'on' : ''}" data-act="p-count" data-c="${c}">${c || 'All'}</button>`).join('');
     const avail = pool(P).length;
-    return `
+    return `${resumeCard()}
       <section class="card">
         <h2>Practice</h2>
-        <p class="note">Instant feedback after each answer. Wrong answers come back once at the end of the set and again tomorrow.</p>
+        <p class="note">One question at a time with instant feedback; a wrong answer shows the explanation before you move on. Wrong answers come back once at the end of the set and again tomorrow. Works offline; progress stays in this browser.</p>
+        ${recordLine()}
         <h3>Papers <small>(none selected = all)</small></h3><div class="pills">${pc}</div>
         <h3>Show</h3><div class="pills">${filters}</div>
         <h3>How many</h3><div class="pills">${counts}</div>
-        <button class="btn primary" data-act="p-start" ${avail ? '' : 'disabled'}>Start ${P.count ? Math.min(P.count, avail) : avail} questions ▶</button>
+        <button class="btn primary" data-act="p-start" ${avail ? '' : 'disabled'} ${runOpen() ? '' : 'data-focus'}>Start ${P.count ? Math.min(P.count, avail) : avail} questions ▶</button>
         <span class="note"> ${avail} match</span>
       </section>
       <section class="card">
@@ -304,12 +317,36 @@
   }
 
   /* ---------- Quiz runner (practice / mission) ---------- */
-  let R = null;
+  let R = loadRun();
   function startRun(title, ids, ret) {
     if (!ids.length) { toast('No questions match that selection.'); return; }
     R = { title, ids: ids.slice(), retry: {}, i: 0, ans: {}, perm: {}, start: Date.now(), ret: ret || 'today', requeued: new Set() };
+    saveRun();
     go('quiz');
   }
+  const runOpen = () => !!(R && R.i < R.ids.length);
+  function saveRun() {
+    try {
+      if (runOpen()) localStorage.setItem(RUN_KEY, JSON.stringify(Object.assign({}, R, { requeued: [...R.requeued] })));
+      else localStorage.removeItem(RUN_KEY);
+    } catch (e) { volatile = true; }
+  }
+  function loadRun() {
+    try {
+      const r = JSON.parse(localStorage.getItem(RUN_KEY));
+      if (!r || !Array.isArray(r.ids) || !r.ids.length || !r.ids.every((id) => BY[id]) || !(r.i < r.ids.length)) return null;
+      return Object.assign({ retry: {}, ans: {}, perm: {}, ret: 'today', start: Date.now() }, r, { requeued: new Set(r.requeued || []) });
+    } catch (e) { return null; }
+  }
+  function nextQ() { if (!R) return; R.i++; saveRun(); render(); window.scrollTo(0, 0); }
+  const resumeCard = () => runOpen() ? `
+      <section class="card resume"><h2>Set in progress</h2>
+        <p><b>${esc(R.title)}</b> · question ${R.i + 1} of ${R.ids.length}. Your place is saved, even after closing the browser.</p>
+        <button class="btn primary" data-act="go" data-r="quiz" data-focus>Resume set ▶</button></section>` : '';
+  const recordLine = () => {
+    const pr = S.pr;
+    return `<p class="record"><span>Attempted <b>${pr.att.length}</b>/${Q.length}</span><span>Score <b>${pr.right}/${pr.total}</b>${pr.total ? ` (${pct(pr.right / pr.total)})` : ''}</span><span>🔥 Streak <b>${pr.cur}</b> · best ${pr.best}</span></p>`;
+  };
   function permFor(q, i, store) {
     if (!store[i]) { const idx = q.o.map((_, k) => k); store[i] = q.fixed ? idx : shuffle(idx); }
     return store[i];
@@ -328,15 +365,15 @@
     return `
       <section class="card quiz">
         <div class="qhead"><span>${esc(R.title)} · ${R.i + 1}/${R.ids.length}${R.retry[R.i] ? ' · <b>retry</b>' : ''}</span>
-          <span>${right}/${first.length} ✓</span></div>
+          <span>${right}/${first.length} ✓ · <span title="Correct answers in a row (best ${S.pr.best})">🔥 ${S.pr.cur}</span></span></div>
         ${bar(R.i / R.ids.length)}
         <div class="qmeta">${chip(q)}<button class="icon flag ${isFlag(q.id) ? 'on' : ''}" data-act="flag" title="Flag for revision (F)">🚩</button></div>
         <div class="qtext">${fmt(q.q)}</div>
         <div class="opts">${opts}</div>
-        ${a ? `<div class="expl ${a.ok ? 'ok' : 'bad'}"><b>${a.ok ? '✓ Correct' : '✗ Answer: ' + L[perm.indexOf(q.a)]}</b> ${fmt(q.e)}</div>${pyqRef(q)}
+        ${a ? `<div class="expl ${a.ok ? 'ok' : 'bad'}" role="status"><b>${a.ok ? '✓ Correct' : '✗ Answer: ' + L[perm.indexOf(q.a)]}</b> ${fmt(q.e)}</div>${pyqRef(q)}
           <div class="row"><button class="btn primary" data-act="next" data-focus>${R.i + 1 < R.ids.length ? 'Next ▶' : 'Finish'}</button>
           <button class="btn ghost" data-act="end">End set</button></div>`
-        : `<div class="row"><span class="note">Keys: 1–4 or A–D to answer · Enter for next · F to flag</span><button class="btn ghost" data-act="end">End set</button></div>`}
+        : `<div class="row"><span class="note">Keys: 1–4 or A–D to answer · Enter or N for next · F to flag · Esc to end the set</span><button class="btn ghost" data-act="end">End set</button></div>`}
       </section>`;
   }
   function pick(k) {
@@ -346,9 +383,11 @@
     const ok = orig === q.a;
     R.ans[R.i] = { pick: orig, ok };
     if (!R.retry[R.i]) {
+      recordAnswer(q.id, ok);
       grade(q.id, ok);
       if (!ok && !R.requeued.has(q.id)) { R.requeued.add(q.id); R.retry[R.ids.length] = true; R.ids.push(q.id); }
     }
+    saveRun();
     render();
   }
   function viewSummary() {
@@ -634,8 +673,8 @@
       case 'p-count': P.count = +el.dataset.c; render(); break;
       case 'p-start': { const ids = shuffle(pool(P).map((q) => q.id)); startRun('Practice', P.count ? ids.slice(0, P.count) : ids, 'practice'); break; }
       case 'pick': pick(+el.dataset.k); break;
-      case 'next': if (R) { R.i++; render(); window.scrollTo(0, 0); } break;
-      case 'end': if (R) { R.ids = R.ids.slice(0, R.i + (R.ans[R.i] ? 1 : 0)); R.i = R.ids.length; render(); } break;
+      case 'next': nextQ(); break;
+      case 'end': endRun(); break;
       case 'retry-wrong': { const first = Object.keys(R.ans).filter((i) => !R.retry[i]); const ids = [...new Set(first.filter((i) => !R.ans[i].ok).map((i) => R.ids[i]))]; startRun('Retry missed', shuffle(ids), R.ret); break; }
       case 'flag': if (R) { toggleFlag(R.ids[R.i]); render(); } break;
       case 'm-paper': MK.paper = el.dataset.p; render(); break;
@@ -663,7 +702,7 @@
       case 'pq-open': { ev.preventDefault(); const k = el.dataset.k; PQ.open.has(k) ? PQ.open.delete(k) : PQ.open.add(k); render(); break; }
       case 'pq-more': PQ.limit += 100; render(); break;
       case 's-export': exportState(); break;
-      case 's-reset': if (confirm('Erase all progress, mocks and flags? Export first if unsure.')) { S = hydrate({ set: S.set }); save(); toast('Progress reset.'); render(); } break;
+      case 's-reset': if (confirm('Erase all progress, mocks and flags? Export first if unsure.')) { S = hydrate({ set: S.set }); save(); R = null; saveRun(); toast('Progress reset.'); render(); } break;
     }
   });
   document.addEventListener('input', (ev) => {
@@ -682,8 +721,9 @@
     const idx = '1234'.indexOf(k) >= 0 ? '1234'.indexOf(k) : 'abcd'.indexOf(k);
     if (r === 'quiz' && R && R.i < R.ids.length) {
       if (!R.ans[R.i] && idx >= 0) { ev.preventDefault(); pick(idx); }
-      else if (R.ans[R.i] && (k === 'enter' || k === 'arrowright' || k === 'n')) { ev.preventDefault(); R.i++; render(); window.scrollTo(0, 0); }
+      else if (R.ans[R.i] && (k === 'enter' || k === 'arrowright' || k === 'n')) { ev.preventDefault(); nextQ(); }
       else if (k === 'f') { toggleFlag(R.ids[R.i]); render(); }
+      else if (k === 'escape') { ev.preventDefault(); endRun(); }
     } else if (r === 'exam' && M && !M.done) {
       if (idx >= 0 && M.perm[M.i] && M.perm[M.i][idx] != null) { M.pick[M.i] = M.perm[M.i][idx]; render(); }
       else if (k === 'arrowright' || k === 'enter') { ev.preventDefault(); if (M.i + 1 < M.ids.length) { M.i++; render(); } }
@@ -691,6 +731,8 @@
       else if (k === 'm') { M.mark[M.i] = !M.mark[M.i]; render(); }
     }
   });
+
+  function endRun() { if (!R) return; R.ids = R.ids.slice(0, R.i + (R.ans[R.i] ? 1 : 0)); R.i = R.ids.length; saveRun(); render(); }
 
   function saveSettings() {
     const v = (id) => $(id).value;
@@ -730,5 +772,8 @@
   window.addEventListener('hashchange', render);
   applyTheme();
   render();
-  window.IFOS_APP = { Q, TOPICS, PYQ: PYQ_LIST, state: () => S, projectedTotal, readiness, buildMission }; // for console/tests
+  // Cache the app for offline use when served over http(s); opening index.html from disk is offline already.
+  if (SRC && /^https?:$/.test(location.protocol) && navigator.serviceWorker) navigator.serviceWorker.register(new URL('sw.js', SRC)).catch(() => {});
+  window.IFOS_APP = { Q, TOPICS, PYQ: PYQ_LIST, state: () => S, projectedTotal, readiness, buildMission,
+    practice: { start: startRun, pick, next: nextQ, end: endRun, run: () => R }}; // for console/tests
 })();

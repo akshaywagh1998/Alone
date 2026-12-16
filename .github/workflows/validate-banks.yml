@@ -12,3 +12,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: Validate MCQ banks
         run: node tools/validate_banks.js
+      - name: Practice mode checks
+        run: node tools/test_practice.js
