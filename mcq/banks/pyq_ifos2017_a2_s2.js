@@ -13,8 +13,6 @@
     'All the laterals develop at the same time.'],
   ['A double pinch, in which the laterals are pinched again:', ['Gives more flowers, later and over a longer period', 'Gives fewer flowers', 'Stops flowering', 'Gives one early flush only'], 0,
     'Pinch-and-a-half pinches only half the laterals.'],
-  ['In standard carnations, disbudding means:', ['Removing the side buds so that the terminal bud forms one large flower', 'Removing the terminal bud', 'Removing all buds', 'Removing leaves'], 0,
-    'In spray types, the terminal bud is removed instead.'],
   ['Spray carnations are produced by:', ['Removing the terminal bud so that several side buds open together', 'Keeping only the terminal bud', 'Not pinching at all', 'Removing all side shoots'], 0,
     'Each stem carries several smaller flowers.'],
   ['In India, commercial carnations are mostly grown:', ['Under polyhouses, e.g., around Bengaluru, Pune and in Himachal Pradesh', 'In open fields in the Thar desert', 'In mangrove swamps', 'Only in Kerala plains'], 0,
@@ -155,10 +153,6 @@
     'Keep all quantities in the same units.']
 ] },
 { p: 'A2', t: 'Food Security & Nutrition', w: 2, pyq: 'IFoS-2017-A2-Q6c', q: [
-  ['A major constraint in food grain procurement is that it is:', ['Concentrated in a few states and in wheat and rice', 'Spread evenly across all crops', 'Absent in Punjab', 'Limited to pulses'], 0,
-    'Farmers elsewhere often sell below MSP.'],
-  ['The Decentralised Procurement (DCP) scheme, begun in 1997–98, lets:', ['States procure, store and distribute grain themselves', 'Only FCI procure', 'Private firms only procure', 'No state procure'], 0,
-    'It aims to spread procurement and cut transport costs.'],
   ['The High-Level Committee on restructuring FCI (2015) was chaired by:', ['Shanta Kumar', 'M. S. Swaminathan', 'Ashok Dalwai', 'Ramesh Chand'], 0,
     'It found that only about 6% of farmers sold grain at MSP to procurement agencies.'],
   ['The maximum moisture allowed in paddy at procurement is about:', ['17%', '5%', '30%', '40%'], 0,
@@ -175,6 +169,14 @@
     'It especially helps migrant workers.'],
   ['Post-harvest losses of food grains in India occur mainly during:', ['Threshing, drying, storage and transport', 'Sowing', 'Irrigation', 'Flowering'], 0,
     'Good storage and handling can cut them sharply.']
+] },
+{ p: 'A2', t: 'Food Security & Nutrition', w: 2, pyq: ['IFoS-2017-A2-Q6c', 'CSE-2025-A2-m27', 'IFoS-2016-A2-m27', 'CSE-2015-A2-m31', 'IFoS-2015-A2-m34', 'CSE-2006-A2-m26', 'IFoS-2004-A2-m30', 'CSE-2019-A2-m28', 'CSE-2015-A2-m34', 'CSE-1990-A2-m39', 'CSE-1995-A2-m31', 'CSE-2004-A2-m26', 'CSE-2020-A2-m23', 'CSE-2024-A2-m23', 'CSE-2024-A2-m02', 'IFoS-2010-A2-m06', 'IFoS-2006-A2-m13', 'CSE-1991-A2-m19'], q: [
+  ['A major constraint in food grain procurement is that it is:', ['Concentrated in a few states and in wheat and rice', 'Spread evenly across all crops', 'Absent in Punjab', 'Limited to pulses'], 0,
+    'Farmers elsewhere often sell below MSP.'],
+] },
+{ p: 'A2', t: 'Food Security & Nutrition', w: 2, pyq: ['IFoS-2017-A2-Q6c', 'CSE-2025-A2-m27', 'IFoS-2016-A2-m27', 'CSE-2015-A2-m31', 'IFoS-2015-A2-m34', 'CSE-2006-A2-m26', 'IFoS-2004-A2-m30', 'CSE-2019-A2-m28', 'CSE-2015-A2-m34', 'CSE-1990-A2-m39', 'CSE-1995-A2-m31', 'CSE-2004-A2-m26', 'CSE-2020-A2-m23', 'CSE-2024-A2-m23', 'CSE-2024-A2-m02', 'IFoS-2010-A2-m06', 'IFoS-2006-A2-m13', 'CSE-1991-A2-m19'], q: [
+  ['The Decentralised Procurement (DCP) scheme, begun in 1997–98, lets:', ['States procure, store and distribute grain themselves', 'Only FCI procure', 'Private firms only procure', 'No state procure'], 0,
+    'It aims to spread procurement and cut transport costs.'],
 ] },
 { p: 'A2', t: 'Horticulture — Fruits & Vegetables', w: 2, pyq: 'IFoS-2017-A2-Q7a', q: [
   ['Olericulture is the science of growing:', ['Vegetables', 'Fruits', 'Flowers', 'Spices'], 0,
@@ -253,8 +255,6 @@
     'Trees are planted along contour terraces.'],
   ['Windbreaks around an orchard are planted:', ['On the side facing the prevailing wind, a year or two before the fruit trees', 'In the middle of the orchard', 'After the trees bear fruit', 'Only on the downwind side'], 0,
     'Jamun, mulberry and eucalyptus are common windbreak species.'],
-  ['The conventional spacing for mango orchards is about:', ['10 m × 10 m', '1 m × 1 m', '30 m × 30 m', '3 m × 3 m'], 0,
-    'High-density planting of Amrapali uses about 2.5 m × 2.5 m.'],
   ['Planting pits for mango are typically:', ['About 1 m × 1 m × 1 m, filled with topsoil and farmyard manure', 'About 10 cm deep', 'Not needed', 'Filled with sand only'], 0,
     'Pits are dug and filled before the monsoon.'],
   ['Self-incompatible apple varieties such as Delicious need:', ['Pollinizer varieties planted among them, plus beehives', 'No pollination', 'Hand pollination only', 'Wind pollination only'], 0,
@@ -271,20 +271,18 @@
     'The oedema can hide the underlying weight loss.'],
   ['Marasmus is caused by:', ['A severe deficiency of both energy and protein', 'Excess calories', 'Protein deficiency alone with enough calories', 'Iron deficiency'], 0,
     'It causes extreme wasting — an "old man’s face" with no oedema.'],
-  ['Stunting in children is measured by:', ['Low height-for-age', 'Low weight-for-height', 'Low weight-for-age', 'High BMI'], 0,
-    'Wasting is low weight-for-height; underweight is low weight-for-age.'],
-  ['According to NFHS-5 (2019–21), the share of stunted children under five in India is about:', ['35%', '5%', '60%', '15%'], 0,
-    'Wasting was about 19% and underweight about 32% (check the latest survey).'],
   ['A mid-upper arm circumference (MUAC) below 11.5 cm in a child aged 6–59 months indicates:', ['Severe acute malnutrition', 'Normal nutrition', 'Obesity', 'Mild anaemia'], 0,
     'Such children are referred to nutrition rehabilitation centres.'],
   ['India’s oldest programme to tackle child malnutrition, launched in 1975, is:', ['ICDS (anganwadi services)', 'MGNREGA', 'PM-KISAN', 'PMFBY'], 0,
     'POSHAN Abhiyaan (2018) and PM POSHAN (school meals) followed.'],
-  ['Combining cereals and pulses improves protein quality because:', ['Cereals lack lysine and pulses lack methionine, so each makes up for the other', 'Both lack all amino acids', 'Pulses have no protein', 'Cereals have no protein'], 0,
-    'Dal–rice and khichdi are good examples.'],
   ['Quality protein maize (QPM) contains more lysine and tryptophan because of the gene:', ['*opaque-2*', '*Sub1*', '*Rht*', '*Bt*'], 0,
     'It improves the protein value of maize-based diets.'],
   ['The Gomez classification of malnutrition is based on:', ['Weight-for-age compared with a reference', 'Height only', 'Blood tests', 'Skin colour'], 0,
     'It grades malnutrition as mild, moderate or severe.']
+] },
+{ p: 'A2', t: 'Food Security & Nutrition', w: 3, pyq: ['IFoS-2017-A2-Q8b', 'IFoS-2023-A2-m19', 'IFoS-2001-A2-m34', 'CSE-2024-A2-m26', 'CSE-2014-A2-m32', 'CSE-1994-A2-m16', 'CSE-2017-A2-m28', 'CSE-2021-A2-m28', 'IFoS-2025-A2-Q6b', 'CSE-2020-A2-m25', 'CSE-2025-A2-m25', 'CSE-2017-A2-m25', 'IFoS-2022-A2-m27', 'CSE-1993-A2-m39', 'CSE-2023-A2-m22'], q: [
+  ['Stunting in children is measured by:', ['Low height-for-age', 'Low weight-for-height', 'Low weight-for-age', 'High BMI'], 0,
+    'Wasting is low weight-for-height; underweight is low weight-for-age.'],
 ] },
 { p: 'A2', t: 'Floriculture & Landscaping', w: 2, pyq: ['IFoS-2017-A2-Q8c', 'IFoS-2004-A2-m06', 'IFoS-2004-A2-m05'], q: [
   ['Chrysanthemum is a:', ['Short-day plant of the family Asteraceae', 'Long-day plant of Rosaceae', 'Day-neutral grass', 'Bulbous monocot'], 0,

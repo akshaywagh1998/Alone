@@ -69,8 +69,6 @@
 { p: 'B2', t: 'Photosynthesis & Respiration', w: 3, pyq: ['IFoS-2020-B2-m23', 'CSE-2017-B2-m23', 'IFoS-2015-B2-m22', 'CSE-2019-B2-m26', 'IFoS-2014-B2-m23', 'CSE-2004-B2-m08', 'IFoS-2003-B2-m22', 'CSE-1999-B2-m17', 'IFoS-2006-B2-m17', 'CSE-1993-B2-m18', 'IFoS-2022-B2-m27', 'CSE-1999-B2-m18', 'CSE-2020-B2-m24', 'IFoS-2014-B2-m21', 'CSE-1987-B2-m20', 'IFoS-2006-B2-m08', 'IFoS-2000-B2-m08', 'IFoS-2003-B2-m20', 'CSE-2012-B2-m16'], q: [
   ['Glycolysis takes place in the:', ['Cytosol, giving 2 pyruvate, 2 ATP (net) and 2 NADH per glucose', 'Mitochondrial matrix', 'Thylakoid lumen', 'Nucleus'], 0,
     'Plastids also have glycolytic enzymes.'],
-  ['The key regulatory enzyme of glycolysis is:', ['Phosphofructokinase', 'Hexokinase only', 'Aldolase', 'Enolase'], 0,
-    'Plants also use a pyrophosphate-dependent PFP.'],
   ['Alcoholic fermentation in yeast or flooded roots converts pyruvate to:', ['Ethanol and CO₂ via pyruvate decarboxylase and alcohol dehydrogenase', 'Lactate only', 'Acetyl-CoA', 'Citrate'], 0,
     'It regenerates NAD⁺ so glycolysis can continue.'],
   ['The Krebs cycle is called amphibolic because:', ['It both oxidises fuels and supplies intermediates for biosynthesis', 'It works only in light', 'It is purely anabolic', 'It occurs in two organelles'], 0,
@@ -169,12 +167,16 @@
     'This is a key drought adaptation.'],
   ['The pressure-flow hypothesis of phloem transport was proposed by:', ['Münch (1930)', 'Dixon and Joly', 'Hatch and Slack', 'Went'], 0,
     'Sugar loading at sources and unloading at sinks creates a pressure gradient.'],
-  ['Apoplastic phloem loading of sucrose:', ['Uses a sucrose–H⁺ symporter and costs metabolic energy', 'Is passive diffusion', 'Moves raffinose through plasmodesmata', 'Needs no membrane transport'], 0,
-    'Symplastic loading by "polymer trapping" (raffinose, stachyose) occurs in cucurbits.'],
-  ['Sieve-tube elements are:', ['Living but without a nucleus, joined by sieve plates and served by companion cells', 'Dead cells with lignin', 'Nucleated storage cells', 'Fibres'], 0,
-    'P-protein and callose can seal damaged sieve plates.'],
   ['Phloem unloading at sinks such as developing seeds often involves:', ['Movement out of sieve tubes through the apoplast or symplast to sink cells', 'Evaporation', 'Root pressure', 'Guttation'], 0,
     'Sink strength governs where assimilates go.']
+] },
+{ p: 'B2', t: 'Water Relations & Mineral Nutrition', w: 3, pyq: ['CSE-2022-B2-m27', 'CSE-2016-B2-m26', 'CSE-2013-B2-m27', 'CSE-1991-B2-m22', 'IFoS-2010-B2-m26', 'CSE-1996-B2-m14', 'IFoS-2024-B2-m24', 'CSE-1994-B2-m20', 'CSE-2015-B2-m21', 'IFoS-2024-B2-m23', 'CSE-2017-B2-m20', 'CSE-1994-B2-m25', 'CSE-1991-B2-m02', 'CSE-2020-B2-m09', 'CSE-1985-B2-m09', 'IFoS-2024-B2-m17', 'CSE-1992-B2-m04', 'CSE-1990-B2-m03', 'IFoS-2021-B2-m12', 'IFoS-2004-B2-m04', 'IFoS-2007-B2-m07', 'CSE-1998-B2-m04', 'CSE-1997-B2-m07', 'CSE-2018-B2-Q5a', 'CSE-2026-B2-m17', 'CSE-2018-B2-Q5c', 'CSE-2017-B2-Q5a', 'CSE-2026-B2-m19'], q: [
+  ['Apoplastic phloem loading of sucrose:', ['Uses a sucrose–H⁺ symporter and costs metabolic energy', 'Is passive diffusion', 'Moves raffinose through plasmodesmata', 'Needs no membrane transport'], 0,
+    'Symplastic loading by "polymer trapping" (raffinose, stachyose) occurs in cucurbits.'],
+] },
+{ p: 'B2', t: 'Water Relations & Mineral Nutrition', w: 3, pyq: ['CSE-2022-B2-m27', 'CSE-2016-B2-m26', 'CSE-2013-B2-m27', 'CSE-1991-B2-m22', 'IFoS-2010-B2-m26', 'CSE-1996-B2-m14', 'IFoS-2024-B2-m24', 'CSE-1994-B2-m20', 'CSE-2015-B2-m21', 'IFoS-2024-B2-m23', 'CSE-2017-B2-m20', 'CSE-1994-B2-m25', 'CSE-1991-B2-m02', 'CSE-2020-B2-m09', 'CSE-1985-B2-m09', 'IFoS-2024-B2-m17', 'CSE-1992-B2-m04', 'CSE-1990-B2-m03', 'IFoS-2021-B2-m12', 'IFoS-2004-B2-m04', 'IFoS-2007-B2-m07', 'CSE-1998-B2-m04', 'CSE-1997-B2-m07', 'CSE-2018-B2-Q5a', 'CSE-2026-B2-m17', 'CSE-2018-B2-Q5c', 'CSE-2017-B2-Q5a', 'CSE-2026-B2-m19'], q: [
+  ['Sieve-tube elements are:', ['Living but without a nucleus, joined by sieve plates and served by companion cells', 'Dead cells with lignin', 'Nucleated storage cells', 'Fibres'], 0,
+    'P-protein and callose can seal damaged sieve plates.'],
 ] },
 { p: 'B2', t: 'Water Relations & Mineral Nutrition', w: 3, pyq: ['CSE-2024-B2-m21', 'CSE-2017-B2-m24', 'IFoS-2009-B2-m15', 'CSE-1997-B2-m13', 'CSE-2012-B2-m30', 'CSE-1988-B2-m20', 'CSE-1987-B2-m16', 'CSE-2009-B2-m06', 'CSE-2003-B2-m16', 'CSE-2006-B2-m15', 'CSE-1995-B2-m22', 'CSE-1990-B2-m19', 'CSE-2023-B2-m22', 'CSE-1999-B2-m14', 'CSE-2022-B2-m23', 'CSE-2019-B2-m25', 'CSE-2014-B2-m23', 'CSE-2011-B2-m26', 'CSE-2016-B2-m27', 'CSE-2010-B2-m24', 'CSE-2004-B2-m09', 'CSE-2004-B2-m07', 'IFoS-2012-B2-m21', 'CSE-1995-B2-m06', 'IFoS-2015-B2-m09', 'IFoS-2010-B2-m08', 'IFoS-2021-B2-m11', 'IFoS-2002-B2-m09', 'IFoS-2002-B2-m10', 'IFoS-2019-B2-m09', 'IFoS-2022-B2-m09', 'IFoS-2012-B2-m09', 'CSE-2000-B2-m03', 'CSE-1997-B2-m10', 'IFoS-2016-B2-m08', 'CSE-2026-B2-m11', 'CSE-2018-B2-Q5c'], q: [
   ['Secondary active transport, such as sucrose–H⁺ symport, is powered by:', ['A proton gradient set up by the H⁺-ATPase', 'Direct ATP hydrolysis by the carrier', 'Light alone', 'Diffusion'], 0,

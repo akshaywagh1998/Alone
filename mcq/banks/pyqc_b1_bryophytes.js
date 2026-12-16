@@ -99,8 +99,6 @@
     '*Riccia* spreads by fragmentation and adventitious branches.'],
   ['In the life cycle of *Riccia*, the diploid phase consists of:', ['The zygote and the sporophyte, up to the spore mother cells', 'The thallus', 'The gametes', 'The spores'], 0,
     'Meiosis in spore mother cells restores the haploid phase.'],
-  ['The *Riccia* sporophyte is:', ['A capsule embedded in the thallus, with no foot or seta and no elaters', 'Stalked, with elaters', 'Free-living', 'Green with stomata'], 0,
-    'Spores are released only when the thallus decays.'],
   ['The ventral scales of *Riccia* are:', ['Simple, in a single row', 'Appendiculate and ligulate', 'Absent', 'Leaf-like in three rows'], 0,
     '*Marchantia* has two kinds of scales in several rows.'],
   ['A floating aquatic species of *Riccia* is:', ['*Riccia fluitans*', '*Riccia glauca*', '*Riccia discolor*', '*Riccia crystallina*'], 0,

@@ -29,10 +29,6 @@
     'Dryland farming covers 750–1,150 mm; rainfed farming covers over 1,150 mm.'],
   ['The ICAR institute leading research on rainfed agriculture is:', ['CRIDA, Hyderabad', 'CAZRI, Jodhpur', 'IARI, New Delhi', 'NDRI, Karnal'], 0,
     'CRIDA also coordinates the national climate-resilient agriculture project, NICRA.'],
-  ['The broad bed and furrow (BBF) system, developed by ICRISAT, is most suited to:', ['Vertisols (black soils)', 'Sandy desert soils', 'Peat soils', 'Laterite hills'], 0,
-    'It drains excess water and stores moisture in these soils.'],
-  ['Compartmental bunding in dryland fields is used for:', ['In-situ conservation of rainwater', 'Draining the field', 'Weed control', 'Applying fertiliser'], 0,
-    'Small basins hold rain where it falls.'],
   ['Farm ponds in rainfed areas are used for:', ['Harvesting runoff for life-saving irrigation', 'Fish only', 'Disposing of salts', 'Storing fertiliser'], 0,
     'One protective irrigation at a critical stage can save the crop.'],
   ['A dryland intercropping system that stabilises yields is:', ['Sorghum + pigeonpea', 'Rice + wheat', 'Sugarcane + banana', 'Tea + coffee'], 0,
@@ -149,10 +145,12 @@
     'Resistance was first seen in the early 1990s; herbicide rotation followed.'],
   ['The Mexican beetle *Zygogramma bicolorata* is used for biological control of:', ['*Parthenium hysterophorus*', 'Water hyacinth', '*Lantana camara*', '*Cyperus rotundus*'], 0,
     'Biological control is slow and host-specific.'],
-  ['The critical period of crop–weed competition is:', ['The stage when weed control gives the greatest yield benefit, often the first third of crop duration', 'The harvest stage', 'The seed storage period', 'The fallow period'], 0,
-    'Weeding must be done in this window.'],
   ['The main advantage of integrated weed management (IWM) is that it:', ['Is sustainable and delays herbicide resistance', 'Uses only one method', 'Avoids all cultural practices', 'Always costs more'], 0,
     'It lowers the reliance on any single method.']
+] },
+{ p: 'A1', t: 'Weed Science', w: 3, pyq: ['IFoS-2018-A1-Q2b', 'CSE-2024-A1-m26', 'CSE-2023-A1-m27', 'IFoS-2021-A1-m27', 'IFoS-2013-A1-m34', 'CSE-2008-A1-m10', 'CSE-2003-A1-m10', 'IFoS-2005-A1-m26', 'IFoS-2003-A1-m22', 'CSE-2000-A1-m13', 'CSE-1989-A1-m16', 'CSE-1994-A1-m14', 'CSE-2024-A1-m27', 'IFoS-2016-A1-m32', 'CSE-2007-A1-m05', 'IFoS-2023-A1-m03', 'IFoS-2024-A1-m29', 'CSE-2020-A1-m28', 'IFoS-2020-A1-m32', 'CSE-2017-A1-m18', 'CSE-2016-A1-m23', 'CSE-2013-A1-m25', 'IFoS-2002-A1-m10', 'CSE-1999-A1-m14', 'CSE-1995-A1-m16', 'CSE-1992-A1-m14', 'CSE-2019-A1-m28', 'CSE-2025-A1-m26', 'IFoS-2006-A1-m14', 'IFoS-2005-A1-m23', 'CSE-2001-A1-m09', 'IFoS-2003-A1-m01', 'IFoS-2009-A1-m05', 'CSE-2001-A1-m03'], q: [
+  ['The critical period of crop–weed competition is:', ['The stage when weed control gives the greatest yield benefit, often the first third of crop duration', 'The harvest stage', 'The seed storage period', 'The fallow period'], 0,
+    'Weeding must be done in this window.'],
 ] },
 { p: 'A1', t: 'Problem Soils & Soil Conservation', w: 3, pyq: ['IFoS-2018-A1-Q2c', 'IFoS-2022-A1-m06', 'CSE-2000-A1-m04', 'CSE-1994-A1-m03', 'CSE-2010-A1-m04', 'IFoS-2015-A1-m16', 'CSE-2021-A1-m25', 'IFoS-2020-A1-m28', 'CSE-2019-A1-m24', 'CSE-2016-A1-m22', 'CSE-2015-A1-m20', 'IFoS-2014-A1-m32', 'CSE-2013-A1-m23', 'IFoS-2013-A1-m33', 'IFoS-2024-A1-m27', 'CSE-2004-A1-m08', 'CSE-2024-A1-m25', 'CSE-2020-A1-m26', 'IFoS-2023-A1-m28', 'CSE-2023-A1-m26', 'IFoS-2016-A1-m30', 'IFoS-2016-A1-m24'], q: [
   ['Runoff is:', ['The part of precipitation that flows over the land surface into streams', 'Water that infiltrates into the soil', 'Water lost as vapour', 'Groundwater'], 0,
@@ -179,8 +177,6 @@
 { p: 'A1', t: 'Environment, Organic & Natural Farming', w: 2, pyq: ['IFoS-2018-A1-Q2d', 'IFoS-2023-A1-m04', 'CSE-2020-A1-m04', 'IFoS-2020-A1-m01', 'CSE-2017-A1-m03', 'CSE-2003-A1-m02', 'CSE-2000-A1-m03', 'CSE-1999-A1-m02', 'IFoS-2024-A1-m03', 'CSE-2008-A1-m01', 'CSE-2015-A1-m02'], q: [
   ['Minamata disease is caused by:', ['Methylmercury', 'Cadmium', 'Lead', 'Arsenic'], 0,
     'It was first seen in Japan, from contaminated fish.'],
-  ['Itai-itai disease is caused by:', ['Cadmium', 'Mercury', 'Fluoride', 'Nitrate'], 0,
-    'It causes severe bone and kidney damage.'],
   ['Blue baby syndrome (methaemoglobinaemia) results from:', ['High nitrate in drinking water', 'Fluoride', 'Arsenic', 'Low iron'], 0,
     'The BIS limit for nitrate in drinking water is 45 mg/L.'],
   ['Fluorosis is caused by drinking water with fluoride above about:', ['1.5 mg/L', '0.01 mg/L', '100 mg/L', '0.1 mg/L'], 0,
@@ -189,8 +185,6 @@
     'It causes skin lesions and cancers (arsenicosis).'],
   ['Acid rain is caused mainly by:', ['Sulphur dioxide and nitrogen oxides', 'Carbon monoxide', 'Methane', 'Ozone'], 0,
     'It damages leaves, soils and freshwater life.'],
-  ['Ground-level ozone harms crops by:', ['Damaging leaf cells, causing stippling and lower yields', 'Adding nitrogen', 'Increasing photosynthesis', 'Improving grain quality'], 0,
-    'Peroxyacetyl nitrate (PAN) is another photochemical oxidant.'],
   ['The thinning of eggshells in fish-eating birds was caused by:', ['Biomagnification of DDT', 'Nitrate runoff', 'Acid rain', 'Noise'], 0,
     'Persistent pesticides concentrate up the food chain.'],
   ['Eutrophication of lakes, caused by nutrient runoff, leads to:', ['Algal blooms, oxygen depletion and fish kills', 'Clearer water', 'More dissolved oxygen', 'Fewer algae'], 0,
@@ -205,8 +199,6 @@
     'The dominant form depends on soil pH.'],
   ['Boron is taken up by plants mainly as:', ['Uncharged boric acid (H₃BO₃)', 'B³⁺', 'Borax crystals', 'BO₄⁵⁻'], 0,
     'Molybdenum is taken up as molybdate (MoO₄²⁻).'],
-  ['Phosphorus availability in soil is highest at a pH of about:', ['6.0–7.0', '4.0', '9.0', '10.5'], 0,
-    'It is fixed by Fe and Al in acid soils and by Ca in alkaline soils.'],
   ['Heavy phosphorus fertilisation can induce a deficiency of:', ['Zinc', 'Nitrogen', 'Potassium', 'Chlorine'], 0,
     'This P–Zn antagonism is common in rice and maize.'],
   ['Excess potassium can reduce the uptake of:', ['Magnesium (and calcium)', 'Phosphorus', 'Nitrogen', 'Boron'], 0,
@@ -219,6 +211,10 @@
     'Actual use is skewed towards nitrogen.'],
   ['The basic cation saturation ratio (BCSR) concept emphasises:', ['An ideal ratio of Ca, Mg and K on the soil exchange complex', 'Only soil pH', 'Only organic matter', 'Only nitrogen'], 0,
     'The concept is associated with Bear and Albrecht.']
+] },
+{ p: 'A1', t: 'Soil Fertility, Fertilisers & INM', w: 3, pyq: ['IFoS-2018-A1-Q3a', 'IFoS-2017-A1-Q3c', 'IFoS-2012-A1-m06', 'IFoS-2013-A1-m30', 'IFoS-2011-A1-m22', 'IFoS-2010-A1-m17', 'IFoS-2021-A1-m24', 'CSE-1993-A1-m09', 'CSE-2003-A1-m08', 'CSE-2019-A1-m23', 'CSE-2000-A1-m11', 'IFoS-2016-A1-m29', 'CSE-1992-A1-m11'], q: [
+  ['Phosphorus availability in soil is highest at a pH of about:', ['6.0–7.0', '4.0', '9.0', '10.5'], 0,
+    'It is fixed by Fe and Al in acid soils and by Ca in alkaline soils.'],
 ] },
 { p: 'A1', t: 'Dryland Farming & Watershed Management', w: 3, pyq: ['IFoS-2018-A1-Q3b', 'CSE-2020-A1-m09', 'IFoS-2020-A1-m11', 'IFoS-2014-A1-m12'], q: [
   ['A contingency crop plan is:', ['A set of alternative crops, varieties and practices for aberrant weather', 'A fixed cropping calendar', 'An insurance policy', 'A fertiliser schedule'], 0,
@@ -255,8 +251,6 @@
     'The gas escapes largely through the rice plant’s aerenchyma.'],
   ['The largest source of methane in Indian agriculture is:', ['Enteric fermentation in ruminant livestock', 'Tractors', 'Pesticides', 'Irrigation pumps'], 0,
     'Rice cultivation is the second largest.'],
-  ['Nitrous oxide from agriculture comes mainly from:', ['Nitrification and denitrification of nitrogen fertilisers', 'Photosynthesis', 'Rice husk', 'Irrigation water'], 0,
-    'Over-application of N makes the losses worse.'],
   ['Alternate wetting and drying (AWD) in rice mainly reduces:', ['Methane emissions and water use', 'Yield', 'Nitrogen uptake', 'Grain quality'], 0,
     'Direct-seeded rice also cuts methane emissions.'],
   ['Neem-coated urea reduces greenhouse emissions by:', ['Slowing nitrification, which lowers N₂O and nitrate losses', 'Releasing methane', 'Increasing volatilisation', 'Killing earthworms'], 0,
@@ -271,10 +265,6 @@
     'It clogs canals and reservoirs.'],
   ['*Typha* (cattail) and *Phragmites* are:', ['Emergent aquatic weeds', 'Submerged weeds', 'Free-floating weeds', 'Algae'], 0,
     'They root in mud and grow above the water.'],
-  ['Water hyacinth is controlled biologically by:', ['*Neochetina eichhorniae* and *N. bruchi* weevils', '*Zygogramma bicolorata*', 'Grass carp', '*Cyrtobagous salviniae*'], 0,
-    'The weevils feed on the leaves and petioles.'],
-  ['*Salvinia molesta* is controlled biologically by the weevil:', ['*Cyrtobagous salviniae*', '*Neochetina bruchi*', '*Agasicles hygrophila*', '*Zygogramma bicolorata*'], 0,
-    'It was a notable success in Kerala.'],
   ['Alligator weed (*Alternanthera philoxeroides*) is controlled by the flea beetle:', ['*Agasicles hygrophila*', '*Neochetina eichhorniae*', '*Cyrtobagous salviniae*', '*Zygogramma bicolorata*'], 0,
     'It grows both on land and in water.'],
   ['Grass carp (*Ctenopharyngodon idella*) is used to control:', ['Submerged aquatic weeds', 'Terrestrial weeds', 'Parasitic weeds', 'Insect pests'], 0,
@@ -285,6 +275,10 @@
     'They also hamper navigation and hydropower.'],
   ['Harvested water hyacinth can be usefully turned into:', ['Compost, biogas, paper and handicrafts', 'Fuel oil directly', 'Cement', 'Glass'], 0,
     'Using it helps pay for mechanical removal.']
+] },
+{ p: 'A1', t: 'Weed Science', w: 2, pyq: ['IFoS-2018-A1-Q3d', 'IFoS-2020-A1-m30', 'CSE-2019-A1-m27', 'CSE-2018-A1-m22', 'CSE-2017-A1-m17', 'CSE-2015-A1-m24', 'CSE-2014-A1-m26', 'CSE-2021-A1-m28', 'CSE-2004-A1-m09', 'CSE-2022-A1-m27', 'IFoS-2010-A1-m27', 'IFoS-2001-A1-m08'], q: [
+  ['Water hyacinth is controlled biologically by:', ['*Neochetina eichhorniae* and *N. bruchi* weevils', '*Zygogramma bicolorata*', 'Grass carp', '*Cyrtobagous salviniae*'], 0,
+    'The weevils feed on the leaves and petioles.'],
 ] },
 { p: 'A1', t: 'Crop Production', w: 3, pyq: ['IFoS-2018-A1-Q4a', 'IFoS-2016-A1-m05', 'CSE-2007-A1-m01', 'CSE-1996-A1-m01', 'CSE-1994-A1-m02', 'CSE-2020-A1-m03', 'IFoS-2014-A1-m01', 'CSE-2000-A1-m02', 'CSE-1990-A1-m01', 'CSE-2004-A1-m02', 'CSE-1989-A1-m02', 'CSE-2024-A1-m02', 'CSE-2004-A1-m04', 'CSE-1989-A1-m04', 'CSE-1991-A1-m01', 'CSE-2002-A1-m01', 'IFoS-2009-A1-m12', 'IFoS-2020-A1-m10', 'CSE-2019-A1-m10', 'CSE-1995-A1-m05', 'CSE-2021-A1-m09', 'CSE-2014-A1-m10', 'CSE-2016-A1-m07'], q: [
   ['In India, pulses are mostly grown:', ['Under rainfed conditions on marginal lands', 'Under assured irrigation on the best lands', 'In greenhouses', 'Only in hills'], 0,

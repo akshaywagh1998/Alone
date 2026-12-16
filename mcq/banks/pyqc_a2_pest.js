@@ -101,8 +101,6 @@
     'Red = extremely toxic, yellow = highly, blue = moderately, green = slightly toxic (Insecticides Rules, 1971).'],
   ['LD50 is the:', ['Dose (mg per kg body weight) that kills 50% of test animals; a lower LD50 means a more toxic chemical', 'Dose that kills all pests', 'Concentration in the spray tank', 'Residue limit in food'], 0,
     'Oral and dermal LD50 are measured separately.'],
-  ['The waiting period (pre-harvest interval) is:', ['The time between the last spray and harvest, so residues fall below the maximum residue limit', 'The time a pesticide is stored before use', 'The interval between two sprays', 'The time taken for a pest to die'], 0,
-    'It is printed on the label and leaflet.'],
   ['Organophosphate poisoning is treated with:', ['Atropine sulphate, with an oxime such as pralidoxime (2-PAM)', 'Vitamin K', 'BAL (dimercaprol)', 'Sodium bicarbonate only'], 0,
     'Symptoms include salivation, sweating, pinpoint pupils, muscle twitching and breathing difficulty. Vitamin K is the antidote for anticoagulant rodenticides.'],
   ['When seeds need fungicide, insecticide and *Rhizobium* treatment, the correct order is:', ['Fungicide first, then insecticide, and *Rhizobium* last just before sowing', '*Rhizobium* first, then fungicide', 'All mixed together at once', 'Insecticide only, never *Rhizobium*'], 0,

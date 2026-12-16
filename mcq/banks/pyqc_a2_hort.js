@@ -121,8 +121,6 @@
     'Kalipatti and Cricket Ball are popular varieties.'],
   ['Sapota grows best in:', ['Warm, humid coastal tropics', 'Cold hills', 'Dry deserts', 'Temperate valleys'], 0,
     'It fruits almost round the year in such climates.'],
-  ['In peninsular India, grapes are pruned:', ['Twice a year — back pruning and forward (fruit) pruning', 'Once in five years', 'Never', 'Only in winter'], 0,
-    'The bower (pandal) system is a common training method.'],
   ['Fruit cultivation is important for India because it:', ['Gives higher income per hectare, nutrition, exports and employment', 'Needs no labour', 'Replaces all cereals', 'Has no markets'], 0,
     'It also uses wastelands and drylands.'],
   ['Apple in India is grown mainly in:', ['Jammu & Kashmir and Himachal Pradesh', 'Kerala', 'Gujarat', 'Odisha'], 0,

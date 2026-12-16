@@ -199,10 +199,6 @@
     'Water moving out is called exosmosis.']
 ] },
 { p: 'A2', t: 'Cell Biology & Genetics', w: 2, pyq: ['IFoS-2017-A2-Q3b', 'CSE-2026-A2-Q3c', 'IFoS-2019-A2-m18', 'CSE-2013-A2-m32', 'CSE-2000-A2-m35', 'CSE-1991-A2-m29', 'IFoS-2015-A2-m05', 'IFoS-2004-A2-m08'], q: [
-  ['Sex-limited characters are:', ['Expressed in only one sex, although the genes are present in both', 'Carried on the Y chromosome', 'Expressed equally in both sexes', 'Controlled by mitochondria'], 0,
-    'Milk yield in cattle is the classic example.'],
-  ['Sex-influenced characters are:', ['Expressed in both sexes, but dominant in one sex and recessive in the other', 'Expressed in one sex only', 'X-linked', 'Y-linked'], 0,
-    'Pattern baldness in humans is an example.'],
   ['Both sex-limited and sex-influenced genes are usually:', ['Autosomal', 'X-linked', 'Y-linked', 'Mitochondrial'], 0,
     'Sex hormones modify their expression.'],
   ['A person heterozygous for the pattern-baldness allele (*Bb*) is:', ['Bald if male, but not if female', 'Bald if female only', 'Bald in both sexes', 'Bald in neither sex'], 0,
@@ -235,8 +231,6 @@
     'The ratio depends on how much pollen the male line sheds.'],
   ['The planting ratio depends on:', ['The male parent’s pollen output, relative plant heights, wind and pollinator activity', 'Only seed price', 'Only soil pH', 'Only rainfall'], 0,
     'A prolific pollen parent allows more female rows.'],
-  ['Male-parent border rows are planted around a hybrid seed plot to:', ['Supply extra pollen and act as a barrier to foreign pollen', 'Increase female rows', 'Reduce isolation', 'Feed birds'], 0,
-    'They also improve pollination at the edges.'],
   ['After pollination, the male rows in a hybrid seed field are often:', ['Removed, to avoid mixing their seed with the hybrid seed', 'Harvested together with the female rows', 'Left for the next year', 'Sprayed with fertiliser'], 0,
     'Only the female rows yield hybrid seed.'],
   ['In rice hybrid seed production, flag-leaf clipping helps by:', ['Removing a barrier so pollen moves freely to the A-line panicles', 'Increasing leaf area', 'Delaying flowering', 'Adding nitrogen'], 0,
@@ -277,8 +271,6 @@
     'They were widely used before DNA markers.'],
   ['DNA markers help transfer a recessive gene by backcrossing because:', ['Carriers can be identified without progeny testing', 'Recessive genes are always visible', 'Selfing is not needed ever', 'Markers change dominance'], 0,
     'This saves a generation at each backcross.'],
-  ['In marker-assisted backcrossing, "background selection" is used to:', ['Recover the recurrent parent’s genome faster', 'Select the target gene only', 'Create mutations', 'Find disease symptoms'], 0,
-    'It can save two or three backcross generations.'],
   ['SSR markers can test the genetic purity of hybrid seed:', ['Quickly in the laboratory, instead of a season-long grow-out test', 'Only after a field season', 'Never', 'Only for inbreds'], 0,
     'A true hybrid shows the bands of both parents.'],
   ['DNA fingerprinting with markers is useful for:', ['Identifying varieties and protecting breeders’ rights', 'Measuring yield directly', 'Estimating rainfall', 'Soil testing'], 0,
@@ -295,17 +287,11 @@
     'It requires seed dealers to be licensed.'],
   ['The first State Seed Certification Agency was set up in 1970 in:', ['Maharashtra', 'Punjab', 'Kerala', 'Bihar'], 0,
     'Every state now has one.'],
-  ['The National Seeds Corporation was established in:', ['1963', '1991', '2005', '1947'], 0,
-    'It was India’s first public seed company.'],
-  ['The Central Seed Testing Laboratory functions at:', ['NSRTC, Varanasi', 'IARI, New Delhi only', 'ICRISAT, Hyderabad', 'NDRI, Karnal'], 0,
-    'It is the National Seed Research and Training Centre.'],
   ['The standards used in India for seed certification are the:', ['Indian Minimum Seed Certification Standards (IMSCS)', 'ISTA rules only', 'OECD standards only', 'BIS food standards'], 0,
     'They were first published in 1971 and revised in 2013.'],
   ['India joined the OECD Seed Schemes in 2008 to:', ['Certify seed for international trade', 'Import all seed', 'Ban exports', 'Replace the Seeds Act'], 0,
     'It helps Indian seed reach export markets.'],
   ['Policy-level advice on seed certification in India comes from the:', ['Central Seed Certification Board', 'NABARD', 'FCI', 'RBI'], 0,
     'It was set up under the Seeds Act.'],
-  ['The SATHI portal (2023) is meant to:', ['Trace seed from production to sale and curb spurious seed', 'Sell fertilisers', 'Provide crop insurance', 'Register land'], 0,
-    'SATHI stands for Seed Traceability, Authentication and Holistic Inventory (recent — check status).']
 ] }
 );

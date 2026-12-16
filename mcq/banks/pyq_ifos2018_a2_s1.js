@@ -1,26 +1,22 @@
 /* PYQ-linked MCQs — IFoS 2018 Agriculture Paper II, Q1–Q4 (verbatim PYQs). 10 MCQs per PYQ. */
 (window.IFOS_BANK = window.IFOS_BANK || []).push(
 { p: 'A2', t: 'Cell Biology & Genetics', w: 2, pyq: 'IFoS-2018-A2-Q1a', q: [
-  ['The "powerhouse of the cell" is the:', ['Mitochondrion', 'Nucleus', 'Golgi body', 'Ribosome'], 0,
-    'It makes most of the cell’s ATP by aerobic respiration.'],
   ['The folds of the inner mitochondrial membrane, called cristae, serve to:', ['Increase the surface area for the electron transport chain and ATP synthase', 'Store starch', 'Hold the mitochondrial DNA', 'Make ribosomes'], 0,
     'Very active cells, such as those of flight muscle, have densely packed cristae.'],
-  ['The outer mitochondrial membrane is freely permeable to small molecules because of:', ['Porins', 'Aquaporins only', 'Cellulose', 'Chitin'], 0,
-    'The inner membrane is highly impermeable.'],
   ['The electron transport chain and ATP synthase are located in the:', ['Inner mitochondrial membrane', 'Outer membrane', 'Matrix', 'Intermembrane space only'], 0,
     'ATP synthase particles are also called oxysomes or F₁ particles.'],
   ['The mitochondrial matrix contains:', ['Krebs cycle enzymes, circular DNA and 70S ribosomes', 'Chlorophyll', 'Cellulose', 'Glycolytic enzymes only'], 0,
     'Glycolysis takes place in the cytosol.'],
-  ['A phospholipid characteristic of the inner mitochondrial membrane is:', ['Cardiolipin', 'Cholesterol', 'Lecithin only', 'Sphingomyelin only'], 0,
-    'It is also found in bacterial membranes, which supports their bacterial origin.'],
-  ['Mitochondria are believed to have evolved from:', ['Endosymbiotic α-proteobacteria', 'Cyanobacteria', 'Viruses', 'Fungi'], 0,
-    'Chloroplasts evolved from cyanobacteria.'],
   ['In most plants, mitochondrial DNA is inherited:', ['Maternally, through the egg cytoplasm', 'Paternally only', 'From both parents equally', 'Not at all'], 0,
     'Cytoplasmic male sterility genes are carried in mitochondrial DNA.'],
   ['The vital stain used to show mitochondria in living cells is:', ['Janus green B', 'Safranin', 'Iodine', 'Methylene blue only'], 0,
     'It stays oxidised (coloured) only in active mitochondria.'],
   ['The term "mitochondrion" was coined by:', ['C. Benda (1898)', 'R. Brown', 'C. de Duve', 'G. Palade'], 0,
     'Altmann had earlier called them "bioblasts".']
+] },
+{ p: 'A2', t: 'Cell Biology & Genetics', w: 2, pyq: ['IFoS-2018-A2-Q1a', 'CSE-2005-A2-m13', 'CSE-1998-A2-m11', 'CSE-2012-A2-m18', 'IFoS-2003-A2-m26', 'IFoS-2023-A2-m25', 'CSE-2023-A2-m16', 'CSE-2024-A2-m16', 'CSE-1999-A2-m18', 'CSE-1996-A2-m17', 'CSE-2019-A2-m21', 'CSE-2011-A2-m21', 'IFoS-2005-A2-m22', 'CSE-2005-A2-m12', 'CSE-1999-A2-m17', 'CSE-1998-A2-m12', 'IFoS-2022-A2-m03'], q: [
+  ['The "powerhouse of the cell" is the:', ['Mitochondrion', 'Nucleus', 'Golgi body', 'Ribosome'], 0,
+    'It makes most of the cell’s ATP by aerobic respiration.'],
 ] },
 { p: 'A2', t: 'Cell Biology & Genetics', w: 3, pyq: ['IFoS-2018-A2-Q1b', 'IFoS-2003-A2-m20'], q: [
   ['Mendel worked out his laws using:', ['The garden pea (*Pisum sativum*), with seven contrasting characters', 'Fruit flies', 'Maize', 'Four o’clock plants'], 0,
@@ -29,8 +25,6 @@
     'The dwarf allele is hidden, not lost.'],
   ['The law of segregation states that:', ['The two alleles of a gene separate into different gametes', 'Genes on different chromosomes are linked', 'All genes are dominant', 'Traits blend in offspring'], 0,
     'A monohybrid F₂ shows a 3:1 phenotypic ratio.'],
-  ['The genotypic ratio in the F₂ of a monohybrid cross is:', ['1:2:1', '3:1', '9:3:3:1', '1:1'], 0,
-    'Homozygous dominant : heterozygous : homozygous recessive.'],
   ['The law of independent assortment is shown by the F₂ phenotypic ratio of a dihybrid cross:', ['9:3:3:1', '3:1', '1:2:1', '1:1:1:1'], 0,
     'Mendel used round/wrinkled and yellow/green seeds.'],
   ['A test cross of a dihybrid F₁ (*RrYy*) with a double recessive gives the ratio:', ['1:1:1:1', '9:3:3:1', '3:1', '1:2:1'], 0,
@@ -57,8 +51,6 @@
     'They are self-pollinated, so little isolation is needed.'],
   ['The minimum isolation distance for certified seed of open-pollinated maize is:', ['Two hundred metres', 'Three metres', 'Ten metres', 'Five kilometres'], 0,
     'Foundation seed of maize needs 400 m.'],
-  ['Roguing in a seed crop means:', ['Removing off-type, diseased and weed plants', 'Adding fertiliser', 'Irrigating', 'Harvesting early'], 0,
-    'It keeps the seed genetically pure.'],
   ['Field inspections for certification are usually made at:', ['Pre-flowering, flowering and pre-harvest stages', 'Sowing only', 'After harvest only', 'Never'], 0,
     'Hybrids and cross-pollinated crops need more inspections.'],
   ['The grow-out test (GOT) is used to check:', ['Genetic purity, especially of hybrid seed', 'Seed moisture', 'Seed weight', 'Germination only'], 0,
@@ -147,8 +139,6 @@
     'Recessive mutations become homozygous only after selfing.'],
   ['Sharbati Sonora, an amber-grained wheat, was developed by:', ['Gamma irradiation of Sonora 64', 'Crossing wheat with rye', 'Tissue culture', 'Genetic engineering'], 0,
     'It is an early Indian mutant variety.'],
-  ['The Trombay groundnut (TG) varieties were developed at BARC by:', ['Mutation breeding', 'Heterosis breeding', 'Genetic engineering', 'Apomixis'], 0,
-    'Many TG varieties are popular with farmers.'],
   ['Large-scale hybrid seed production needs:', ['Male sterility, self-incompatibility or cheap emasculation', 'Only mutagens', 'Only tissue culture', 'Nothing special'], 0,
     'This is the main practical limit of heterosis breeding.'],
   ['Mutation breeding is best suited to:', ['Improving one or two traits in an otherwise good variety', 'Combining many traits from two parents', 'Producing F₁ hybrids', 'Making polyploids'], 0,
@@ -257,12 +247,8 @@
     'Stomatal transpiration is about 90% of the total.'],
   ['Kaolin sprayed on leaves acts as:', ['A reflective antitranspirant', 'A stomata-opening agent', 'A fertiliser', 'A fungicide'], 0,
     'Film-forming and stomata-closing antitranspirants also exist.'],
-  ['Transpiration increases with:', ['High temperature, low humidity, wind and light', 'High humidity and still air', 'Darkness', 'Low temperature'], 0,
-    'These raise the vapour pressure difference between leaf and air.'],
   ['Stomata open when guard cells:', ['Take up K⁺ and become turgid', 'Lose K⁺', 'Lose water', 'Make starch'], 0,
     'Blue light activates guard-cell proton pumps.'],
-  ['Guttation differs from transpiration in that it:', ['Releases liquid water through hydathodes under root pressure', 'Releases water vapour through stomata', 'Occurs only in dry air', 'Occurs only in roots'], 0,
-    'It is seen on leaf tips in the early morning.']
 ] },
 { p: 'A2', t: 'Heterosis, Hybrids & Mutation Breeding', w: 3, pyq: ['IFoS-2018-A2-Q3d', 'CSE-2012-A2-m14', 'CSE-2012-A2-m13', 'CSE-1997-A2-m18'], q: [
   ['The main value of male sterility in hybrid seed production is that it:', ['Removes the need for hand emasculation, cutting the cost of hybrid seed', 'Increases self-pollination', 'Reduces heterosis', 'Increases seed dormancy'], 0,
@@ -295,8 +281,6 @@
     'Animal cells have small, temporary vacuoles.'],
   ['Centrioles are:', ['Present in animal cells but absent in higher plant cells', 'Present in all plant cells', 'Absent in animal cells', 'Found only in bacteria'], 0,
     'Plant spindles form without centrioles.'],
-  ['Cytokinesis in plant cells takes place by:', ['Forming a cell plate from the phragmoplast', 'Furrowing of the membrane', 'Budding', 'Fragmentation'], 0,
-    'Animal cells divide by a cleavage furrow.'],
   ['The main storage carbohydrate is:', ['Starch in plant cells and glycogen in animal cells', 'Glycogen in plant cells', 'Cellulose in animal cells', 'Chitin in both'], 0,
     'Starch is stored in amyloplasts.'],
   ['Neighbouring plant cells are connected through:', ['Plasmodesmata', 'Gap junctions', 'Desmosomes', 'Tight junctions'], 0,
@@ -307,6 +291,10 @@
     'The plant vacuole contains hydrolytic enzymes.'],
   ['Structures found in both plant and animal cells include:', ['Mitochondria, ribosomes, the ER and Golgi bodies', 'Cell walls and chloroplasts', 'Centrioles and cell walls', 'Plastids and plasmodesmata'], 0,
     'Both are eukaryotic cells.']
+] },
+{ p: 'A2', t: 'Cell Biology & Genetics', w: 2, pyq: ['IFoS-2018-A2-Q4a', 'CSE-2018-A2-m22', 'CSE-2005-A2-m13', 'CSE-1998-A2-m11', 'CSE-2012-A2-m18', 'IFoS-2003-A2-m26', 'IFoS-2023-A2-m25', 'CSE-2023-A2-m16', 'CSE-2024-A2-m16', 'CSE-1999-A2-m18', 'CSE-1996-A2-m17', 'CSE-2019-A2-m21', 'CSE-2011-A2-m21', 'IFoS-2005-A2-m22', 'CSE-2005-A2-m12', 'CSE-1999-A2-m17', 'CSE-1998-A2-m12', 'IFoS-2022-A2-m03'], q: [
+  ['Cytokinesis in plant cells takes place by:', ['Forming a cell plate from the phragmoplast', 'Furrowing of the membrane', 'Budding', 'Fragmentation'], 0,
+    'Animal cells divide by a cleavage furrow.'],
 ] },
 { p: 'A2', t: 'Crop Physiology & Growth Regulators', w: 2, pyq: ['IFoS-2018-A2-Q4b', 'IFoS-2000-A2-m05'], q: [
   ['In germinating oilseeds, stored triacylglycerols are first broken down by:', ['Lipases, into fatty acids and glycerol', 'Amylases', 'Proteases', 'Cellulases'], 0,

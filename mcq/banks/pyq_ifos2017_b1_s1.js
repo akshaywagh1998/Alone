@@ -95,8 +95,6 @@
     'The prothallial cell is pressed against the wall.'],
   ['The second division of the embryonal cell gives:', ['A second prothallial cell and an antheridial cell', 'Two sperms', 'A tube cell and a stalk cell', 'A body cell only'], 0,
     'The two prothallial cells soon degenerate.'],
-  ['At the time of pollination, the *Pinus* pollen grain is:', ['Four-celled — two prothallial cells, a generative (antheridial) cell and a tube cell', 'One-celled', 'Two-celled', 'Eight-celled'], 0,
-    'It is shed at this stage.'],
   ['The generative (antheridial) cell of *Pinus* divides to form:', ['A stalk cell and a body cell', 'Two sperms directly', 'Two tube cells', 'Two prothallial cells'], 0,
     'This happens in the pollen chamber.'],
   ['The body cell of *Pinus* finally forms:', ['Two non-motile male gametes of unequal size', 'Many motile sperms', 'One motile sperm', 'A tube nucleus'], 0,
@@ -107,6 +105,12 @@
     'In *Cycas*, the pollen tube is haustorial and releases motile sperms.'],
   ['Microsporangia in the *Pinus* male cone are:', ['Two, on the lower (abaxial) surface of each microsporophyll', 'Many, on the upper surface', 'One, at the tip', 'Absent'], 0,
     'Male cones form in clusters at the base of new shoots.'],
+] },
+{ p: 'B1', t: 'Gymnosperms', w: 2, pyq: ['IFoS-2017-B1-Q1e', 'IFoS-2019-B1-m13', 'CSE-2007-B1-m17', 'CSE-1996-B1-m22', 'CSE-1995-B1-m23', 'CSE-1995-B1-m25', 'CSE-2003-B1-m15', 'CSE-2000-B1-m07', 'IFoS-2013-B1-m30', 'CSE-2012-B1-m18', 'CSE-1992-B1-m26', 'IFoS-2014-B1-m21', 'IFoS-2012-B1-m39', 'IFoS-2003-B1-m21', 'IFoS-2014-B1-m24', 'CSE-2024-B1-m21', 'CSE-2018-B1-m15', 'IFoS-2022-B1-m15', 'CSE-1989-B1-m24', 'CSE-1992-B1-m34'], q: [
+  ['At the time of pollination, the *Pinus* pollen grain is:', ['Four-celled — two prothallial cells, a generative (antheridial) cell and a tube cell', 'One-celled', 'Two-celled', 'Eight-celled'], 0,
+    'It is shed at this stage.'],
+] },
+{ p: 'B1', t: 'Gymnosperms', w: 2, pyq: ['IFoS-2017-B1-Q1e', 'IFoS-2019-B1-m13', 'CSE-2007-B1-m17', 'CSE-1996-B1-m22', 'CSE-1995-B1-m23', 'CSE-1995-B1-m25', 'CSE-2003-B1-m15', 'CSE-2000-B1-m07', 'IFoS-2013-B1-m30', 'CSE-2012-B1-m18', 'CSE-1992-B1-m26', 'IFoS-2014-B1-m21', 'IFoS-2012-B1-m39', 'IFoS-2003-B1-m21', 'IFoS-2014-B1-m24', 'CSE-2024-B1-m21', 'CSE-2018-B1-m15', 'IFoS-2022-B1-m15', 'CSE-1989-B1-m24', 'CSE-1992-B1-m34'], q: [
   ['The interval between pollination and fertilisation in *Pinus* is about:', ['One year', 'One day', 'One week', 'Five years'], 0,
     'The pollen tube grows slowly through the nucellus.']
 ] },
@@ -125,12 +129,14 @@
     '*Chara* and *Coleochaete* were long seen as close relatives.'],
   ['Algae fall into three broad pigment lines. These are:', ['Chlorophyll *a*+*b* (green), *a*+*c* (brown/chromist) and *a*+phycobilins (red)', 'Only one line', 'Chlorophyll *b*+*c* and *d*', 'Carotene only'], 0,
     'Pigments reflect the origin of each group’s plastid.'],
-  ['F. E. Fritsch classified algae into eleven classes mainly on the basis of:', ['Pigments, reserve food and flagellation', 'Habitat only', 'Cell size', 'Economic use'], 0,
-    'This was set out in *The Structure and Reproduction of the Algae* (1935, 1945).'],
   ['Blue-green algae are now classified as:', ['Bacteria (Cyanobacteria)', 'Green algae', 'Red algae', 'Fungi'], 0,
     'They are prokaryotes.'],
   ['Some dinoflagellates, such as *Karenia*, gained their plastids by:', ['Tertiary endosymbiosis of a haptophyte', 'Primary endosymbiosis', 'Engulfing a cyanobacterium directly', 'Horizontal gene transfer from fungi'], 0,
     'Dinoflagellates have repeatedly swapped plastids.']
+] },
+{ p: 'B1', t: 'Algae', w: 2, pyq: ['IFoS-2017-B1-Q2a', 'IFoS-2014-B1-m03', 'CSE-2003-B1-m01', 'IFoS-2004-B1-m03', 'CSE-2016-B1-m01', 'CSE-2022-B1-m01', 'IFoS-2014-B1-m02', 'IFoS-2003-B1-m22', 'CSE-1999-B1-m03', 'IFoS-2012-B1-m18', 'IFoS-2012-B1-m19', 'IFoS-2016-B1-Q5b'], q: [
+  ['F. E. Fritsch classified algae into eleven classes mainly on the basis of:', ['Pigments, reserve food and flagellation', 'Habitat only', 'Cell size', 'Economic use'], 0,
+    'This was set out in *The Structure and Reproduction of the Algae* (1935, 1945).'],
 ] },
 { p: 'B1', t: 'Bryophytes', w: 3, pyq: ['IFoS-2017-B1-Q2b', 'IFoS-2015-B1-m10'], q: [
   ['The first division of a bryophyte zygote is:', ['Transverse, giving an epibasal and a hypobasal cell', 'Longitudinal', 'Free-nuclear', 'Meiotic'], 0,
@@ -215,10 +221,12 @@
     'Competition among embryos leaves one winner.'],
   ['The embryo of *Cycas* has:', ['Two cotyledons', 'Many cotyledons', 'No cotyledons', 'One cotyledon'], 0,
     '*Pinus* embryos have several cotyledons (polycotyledonous).'],
-  ['The nutritive tissue for the gymnosperm embryo is the:', ['Haploid female gametophyte ("endosperm")', 'Triploid endosperm', 'Nucellus only', 'Integument'], 0,
-    'It forms before fertilisation, unlike angiosperm endosperm.'],
   ['"Rosette embryos" in *Pinus* sometimes develop from:', ['The rosette tier of the proembryo', 'The pollen tube', 'The nucellus', 'The integument'], 0,
     'They usually abort.']
+] },
+{ p: 'B1', t: 'Gymnosperms', w: 3, pyq: ['IFoS-2017-B1-Q3a', 'IFoS-2004-B1-m19', 'CSE-1991-B1-m22', 'IFoS-2022-B1-m15', 'CSE-2017-B1-m14', 'CSE-2010-B1-m23', 'CSE-2000-B1-m13', 'CSE-1996-B1-m23', 'CSE-1995-B1-m24', 'CSE-1994-B1-m27', 'CSE-1988-B1-m20', 'CSE-2010-B1-m21', 'IFoS-2025-B1-m04', 'CSE-1994-B1-m26', 'IFoS-2014-B1-m20', 'IFoS-2010-B1-m31', 'CSE-2012-B1-m21', 'CSE-1986-B1-m23', 'CSE-1992-B1-m09'], q: [
+  ['The nutritive tissue for the gymnosperm embryo is the:', ['Haploid female gametophyte ("endosperm")', 'Triploid endosperm', 'Nucellus only', 'Integument'], 0,
+    'It forms before fertilisation, unlike angiosperm endosperm.'],
 ] },
 { p: 'B1', t: 'Pteridophytes', w: 2, pyq: ['IFoS-2017-B1-Q3b', 'IFoS-2014-B1-m31', 'CSE-2011-B1-m18', 'CSE-2024-B1-m02', 'CSE-2026-B1-m14'], q: [
   ['The sporophyte of *Psilotum* has:', ['No true roots — a rhizome with rhizoids and dichotomously branched aerial stems', 'True roots and large leaves', 'A single unbranched stem with megaphylls', 'Cones like *Equisetum*'], 0,

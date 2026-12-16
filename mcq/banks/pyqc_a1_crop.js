@@ -3,8 +3,6 @@
 { p: 'A1', t: 'Agro-climatic Zones & Cropping Systems', w: 3, pyq: ['IFoS-2025-A1-Q1b', 'IFoS-2024-A1-m07', 'IFoS-2012-A1-m03', 'IFoS-2006-A1-m05', 'IFoS-2006-A1-m06', 'IFoS-2005-A1-m03', 'CSE-2001-A1-m05', 'IFoS-2000-A1-m01', 'IFoS-2023-A1-m10', 'IFoS-2021-A1-m09', 'IFoS-2003-A1-m09', 'CSE-2002-A1-m02', 'CSE-2007-A1-m04', 'CSE-1998-A1-m03', 'CSE-2001-A1-m07', 'CSE-1997-A1-m05'], q: [
   ['Intercropping differs from mixed cropping in that intercropping:', ['Grows component crops in a definite row arrangement', 'Mixes seeds and broadcasts them', 'Grows crops one after another', 'Uses only one crop'], 0,
     'Mixed cropping has no distinct row pattern.'],
-  ['Relay intercropping means:', ['Sowing the second crop into the standing first crop before it is harvested', 'Sowing crops in alternate strips', 'Mixing seeds', 'Growing one crop each year'], 0,
-    'E.g. sowing lentil into standing rice.'],
   ['In an additive intercropping series:', ['The main crop keeps its full population and the intercrop is added', 'Both crops are at half density', 'Only one crop is sown', 'Rows of the main crop are replaced'], 0,
     'Replacement series swap some main-crop rows for the intercrop.'],
   ['A main advantage of intercropping in rainfed areas is:', ['Insurance against total crop failure', 'Easier mechanisation', 'No competition', 'Lower total yield'], 0,
@@ -35,14 +33,16 @@
     'Residue cover reduces erosion and evaporation.'],
   ['Mulching benefits crops mainly by:', ['Conserving moisture, moderating soil temperature and suppressing weeds', 'Raising soil salinity', 'Reducing infiltration', 'Increasing evaporation'], 0,
     'Organic, plastic and dust mulches are used.'],
-  ['Puddling for transplanted rice:', ['Reduces percolation and aids transplanting, but damages soil structure for the next crop', 'Improves aeration', 'Increases percolation', 'Is used for wheat'], 0,
-    'Poor structure later hurts wheat root growth.'],
   ['The main aims of tillage are:', ['Seedbed preparation, weed control and residue incorporation', 'Only to increase erosion', 'To compact the soil', 'To reduce infiltration'], 0,
     'Excess tillage harms soil organic matter.'],
   ['Black polythene mulch is preferred over transparent mulch for:', ['Weed control, as it blocks light', 'Soil solarisation', 'Raising soil temperature most', 'Seed germination in light'], 0,
     'Transparent film is used for solarisation.'],
   ['Tillage that turns the soil completely, burying residues, is done with a:', ['Mouldboard plough', 'Chisel plough', 'Zero-till drill', 'Rotary weeder'], 0,
     'Chisel ploughs loosen without inverting.']
+] },
+{ p: 'A1', t: 'Crop Production', w: 3, pyq: ['CSE-2020-A1-m08', 'IFoS-2014-A1-m09', 'IFoS-2013-A1-m08', 'IFoS-2012-A1-m05', 'IFoS-2006-A1-m03', 'CSE-2024-A1-m09', 'CSE-2004-A1-m06', 'CSE-2017-A1-m07', 'CSE-2018-A1-m06', 'CSE-1989-A1-m14', 'CSE-1996-A1-m10', 'CSE-1996-A1-m09', 'CSE-1991-A1-m12', 'IFoS-2019-A1-m20'], q: [
+  ['Puddling for transplanted rice:', ['Reduces percolation and aids transplanting, but damages soil structure for the next crop', 'Improves aeration', 'Increases percolation', 'Is used for wheat'], 0,
+    'Poor structure later hurts wheat root growth.'],
 ] },
 { p: 'A1', t: 'Crop Production', w: 3, pyq: ['CSE-2020-A1-m12', 'IFoS-2014-A1-m08', 'CSE-2001-A1-m08', 'CSE-2022-A1-m08', 'IFoS-2012-A1-m02', 'IFoS-2009-A1-m03', 'CSE-2002-A1-m03', 'CSE-2014-A1-m11', 'CSE-2010-A1-m08', 'CSE-2008-A1-m06', 'CSE-2001-A1-m06'], q: [
   ['The rice–wheat cropping system of the Indo-Gangetic plains covers in India about:', ['10 million hectares', '1 million hectares', '50 million hectares', '100 million hectares'], 0,

@@ -3,8 +3,6 @@
 { p: 'A2', t: 'Insect Pests & IPM', w: 2, pyq: ['IFoS-2018-A2-Q5a', 'CSE-2011-A2-m30'], q: [
   ['The maximum residue limit (MRL) of a pesticide is:', ['The highest legally permitted residue level in a food commodity', 'The dose to be sprayed per hectare', 'The lethal dose for pests', 'The toxicity class'], 0,
     'MRLs in India are set by FSSAI; Codex sets international MRLs.'],
-  ['The pre-harvest interval (waiting period) is:', ['The minimum time between the last pesticide spray and harvest', 'The time between two sprays', 'The time from sowing to spraying', 'The shelf life of the pesticide'], 0,
-    'Keeping to it lets residues fall below the MRL.'],
   ['A simple household way to reduce surface pesticide residues on vegetables is:', ['Washing in a dilute salt solution and then in clean water', 'Storing them in the refrigerator unwashed', 'Coating them with oil', 'Adding more pesticide'], 0,
     'Peeling, blanching and cooking reduce residues further.'],
   ['Acceptable daily intake (ADI) is:', ['The amount of a chemical that can be eaten daily over a lifetime without appreciable risk', 'The dose that kills half the test animals', 'The spray dose', 'The MRL'], 0,
@@ -21,6 +19,10 @@
     'Frequent-picking crops such as okra and brinjal are at risk.'],
   ['Growing vegetables organically avoids residues of:', ['Synthetic pesticides', 'All natural compounds', 'Water', 'Nutrients'], 0,
     'Certified organic produce follows NPOP standards.']
+] },
+{ p: 'A2', t: 'Insect Pests & IPM', w: 2, pyq: ['IFoS-2018-A2-Q5a', 'CSE-2011-A2-m30', 'CSE-2022-A2-m21', 'CSE-2021-A2-m23', 'CSE-2006-A2-m23', 'IFoS-2002-A2-m21', 'CSE-2022-A2-m22', 'CSE-1999-A2-m21', 'CSE-2006-A2-m21', 'IFoS-2005-A2-m31', 'CSE-1999-A2-m20', 'CSE-2010-A2-m18', 'CSE-2014-A2-m28', 'IFoS-2021-A2-m28', 'CSE-1997-A2-m01', 'IFoS-2012-A2-m05'], q: [
+  ['The pre-harvest interval (waiting period) is:', ['The minimum time between the last pesticide spray and harvest', 'The time between two sprays', 'The time from sowing to spraying', 'The shelf life of the pesticide'], 0,
+    'Keeping to it lets residues fall below the MRL.'],
 ] },
 { p: 'A2', t: 'Seed Technology', w: 3, pyq: ['IFoS-2018-A2-Q5b', 'IFoS-2024-A2-m12', 'IFoS-2010-A2-m13', 'CSE-1991-A2-m11', 'IFoS-2015-A2-m15', 'CSE-2024-A2-m08', 'CSE-2015-A2-m16', 'CSE-2000-A2-m13', 'CSE-1999-A2-m06'], q: [
   ['The seed plot technique for potato was developed by:', ['CPRI, Shimla (Pushkarnath)', 'IARI, New Delhi', 'ICRISAT', 'IRRI'], 0,
@@ -93,8 +95,6 @@
     'β-carotene is converted to vitamin A in the intestine.'],
   ['Guava is especially rich in:', ['Vitamin C (ascorbic acid)', 'Vitamin D', 'Vitamin B₁₂', 'Vitamin K only'], 0,
     'It often has several times more vitamin C than oranges.'],
-  ['Vitamin A deficiency causes:', ['Night blindness and xerophthalmia', 'Scurvy', 'Rickets', 'Beri-beri'], 0,
-    'Scurvy results from vitamin C deficiency.'],
   ['In guava fruit, vitamin C is most concentrated in:', ['The skin and outer flesh', 'The seeds', 'The central pulp', 'The stalk'], 0,
     'Eating the fruit with its skin gives the most benefit.'],
   ['Guava is a good source of pectin, which makes it valuable for:', ['Jelly making', 'Pickling only', 'Oil extraction', 'Wine only'], 0,
@@ -109,6 +109,10 @@
     'They are low in calories.'],
   ['A popular Indian guava variety is:', ['Allahabad Safeda', 'Alphonso', 'Nagpur Mandarin', 'Robusta'], 0,
     'Lucknow-49 (Sardar) is another.']
+] },
+{ p: 'A2', t: 'Food Security & Nutrition', w: 2, pyq: ['IFoS-2018-A2-Q5e', 'IFoS-2025-A2-m01', 'IFoS-2022-A2-m12', 'CSE-2006-A2-m07', 'CSE-2003-A2-m10', 'CSE-2000-A2-m12', 'CSE-1996-A2-m12', 'CSE-1989-A2-m14', 'IFoS-2012-A2-m14', 'IFoS-2005-A2-m13', 'CSE-1992-A2-m11', 'IFoS-2001-A2-m12', 'CSE-1990-A2-m10', 'CSE-2012-A2-m11', 'IFoS-2024-A2-m25', 'CSE-2019-A2-m22', 'CSE-2018-A2-m21', 'CSE-2024-A2-m26', 'CSE-2014-A2-m32', 'CSE-1994-A2-m16', 'CSE-2017-A2-m28', 'CSE-2021-A2-m28', 'IFoS-2025-A2-Q6b', 'CSE-2020-A2-m25', 'CSE-2025-A2-m25', 'CSE-2017-A2-m25', 'IFoS-2022-A2-m27', 'CSE-1993-A2-m39', 'CSE-2023-A2-m22'], q: [
+  ['Vitamin A deficiency causes:', ['Night blindness and xerophthalmia', 'Scurvy', 'Rickets', 'Beri-beri'], 0,
+    'Scurvy results from vitamin C deficiency.'],
 ] },
 { p: 'A2', t: 'Insect Pests & IPM', w: 3, pyq: 'IFoS-2018-A2-Q6a', q: [
   ['To treat 50 ha at 800 litres of spray per hectare, the total spray volume needed is:', ['40,000 litres', '4,000 litres', '800 litres', '16,000 litres'], 0,
@@ -163,8 +167,6 @@
     'It opens the canopy to light and air.'],
   ['Grapevines need heavy annual pruning because:', ['Fruit is borne on current-season shoots arising from last season’s canes', 'Fruit is borne on old wood', 'They fruit on roots', 'They are evergreen'], 0,
     'Pruning controls the number of fruiting buds.'],
-  ['In peninsular India, grapes are usually:', ['Pruned twice a year (back pruning in April and forward pruning in October) for one crop', 'Pruned once in December', 'Never pruned', 'Pruned only after harvest'], 0,
-    'This is the double-pruning, single-cropping system.'],
   ['Apple bears fruit mainly on:', ['Spurs, which pruning aims to keep healthy', 'New succulent shoots only', 'Roots', 'Leaves'], 0,
     'Too much pruning removes spurs and reduces yield.'],
   ['Mango trees generally need:', ['Little regular pruning, but old orchards can be rejuvenated by heading back', 'Heavy annual pruning', 'Root pruning each year', 'Summer pruning of all shoots'], 0,
@@ -175,6 +177,10 @@
     'It prevents fungal infection through the wounds.'],
   ['Deciduous fruit trees such as apple, pear and peach are pruned mainly:', ['In winter, during dormancy', 'At flowering', 'At fruit set', 'Just before harvest'], 0,
     'Dormant pruning causes the least stress.']
+] },
+{ p: 'A2', t: 'Horticulture — Fruits & Vegetables', w: 3, pyq: ['IFoS-2018-A2-Q6c', 'CSE-2025-A2-m10', 'CSE-2013-A2-m12', 'CSE-2001-A2-m08', 'CSE-2015-A2-m15', 'IFoS-2003-A2-m13', 'CSE-1992-A2-m41', 'CSE-1989-A2-m27', 'CSE-2023-A2-m06', 'CSE-2007-A2-m07', 'CSE-2005-A2-m08', 'CSE-1998-A2-m09', 'CSE-1994-A2-m07', 'CSE-2026-A2-Q7b', 'CSE-2021-A2-m08', 'CSE-2019-A2-m09'], q: [
+  ['In peninsular India, grapes are usually:', ['Pruned twice a year (back pruning in April and forward pruning in October) for one crop', 'Pruned once in December', 'Never pruned', 'Pruned only after harvest'], 0,
+    'This is the double-pruning, single-cropping system.'],
 ] },
 { p: 'A2', t: 'Crop Diseases & Nematodes', w: 3, pyq: ['IFoS-2018-A2-Q6d', 'CSE-2019-A2-m27', 'IFoS-2011-A2-m13'], q: [
   ['Biological control of plant diseases is:', ['Using living organisms to suppress plant pathogens', 'Using chemical fungicides', 'Breeding resistant varieties only', 'Burning crop residues'], 0,
@@ -201,8 +207,6 @@
 { p: 'A2', t: 'Crop Diseases & Nematodes', w: 3, pyq: 'IFoS-2018-A2-Q7a', q: [
   ['Bacterial wilt of tomato, brinjal and chilli is caused by:', ['*Ralstonia solanacearum*', '*Fusarium oxysporum* f. sp. *lycopersici*', '*Xanthomonas campestris*', '*Erwinia carotovora*'], 0,
     'It has a very wide host range.'],
-  ['Fusarium wilt of tomato is caused by:', ['*Fusarium oxysporum* f. sp. *lycopersici*', '*Ralstonia solanacearum*', '*Pseudomonas syringae*', '*Alternaria solani*'], 0,
-    '*Verticillium* also causes wilts in vegetables.'],
   ['A quick field test that distinguishes bacterial wilt from fungal wilt is:', ['The ooze test — milky streams flow from a cut stem placed in water', 'Smelling the leaves', 'Measuring plant height', 'Checking the soil pH'], 0,
     'Fungal wilts give no bacterial ooze.'],
   ['Plants with bacterial wilt typically:', ['Wilt suddenly while still green, often without yellowing', 'Turn yellow slowly from the lower leaves', 'Show powdery growth', 'Develop galls'], 0,
@@ -287,8 +291,6 @@
     'Seeds are tested on paper or sand at set temperatures.']
 ] },
 { p: 'A2', t: 'Food Security & Nutrition', w: 3, pyq: ['IFoS-2018-A2-Q8a', 'CSE-2006-A2-m10', 'CSE-1991-A2-m12', 'CSE-1989-A2-m07', 'CSE-2023-A2-m08', 'IFoS-2024-A2-m16'], q: [
-  ['A major structural constraint on Indian food production is:', ['Small and fragmented holdings — over 85% of farmers are small or marginal', 'Too many large farms', 'Excess irrigation everywhere', 'Surplus labour on large farms'], 0,
-    'The average holding is about 1.1 ha (Agriculture Census 2015–16).'],
   ['About half of India’s net sown area is:', ['Rainfed', 'Irrigated by canals', 'Under greenhouses', 'Fallow'], 0,
     'Rainfed yields are low and unstable.'],
   ['Over-exploitation of groundwater is most serious in:', ['Punjab, Haryana and Rajasthan', 'Kerala', 'Assam', 'Goa'], 0,
@@ -297,16 +299,14 @@
     'Subsidised urea is a major reason.'],
   ['The most widespread micronutrient deficiency in Indian soils is that of:', ['Zinc', 'Copper', 'Molybdenum', 'Chlorine'], 0,
     'Boron and iron deficiencies are also common.'],
-  ['Low seed replacement rates limit yields because:', ['Farmers reuse old seed instead of buying quality seed of improved varieties', 'Seed is too cheap', 'Hybrids are banned', 'There is too much certified seed'], 0,
-    'Replacement is especially low in pulses and oilseeds.'],
-  ['Climate change threatens food production through:', ['Heat waves, erratic rainfall and more frequent droughts and floods', 'Only cooler temperatures', 'More stable weather', 'Lower CO₂'], 0,
-    'Terminal heat is a major risk for wheat.'],
-  ['Post-harvest losses are highest in:', ['Fruits and vegetables', 'Cereals stored in silos', 'Oilseeds', 'Pulses'], 0,
-    'Weak cold chains and handling are the main causes.'],
   ['Land degradation reducing productivity includes:', ['Erosion, salinity, waterlogging and nutrient depletion', 'Afforestation', 'Mulching', 'Terracing'], 0,
     'A large part of India’s land is degraded to some degree.'],
   ['A key institutional constraint for small farmers is:', ['Poor access to credit, markets and extension services', 'Too many advisers', 'Surplus market access', 'Excess insurance'], 0,
     'FPOs and digital services aim to close these gaps.']
+] },
+{ p: 'A2', t: 'Food Security & Nutrition', w: 3, pyq: ['IFoS-2018-A2-Q8a', 'CSE-2006-A2-m10', 'CSE-1991-A2-m12', 'CSE-1989-A2-m07', 'CSE-2023-A2-m08', 'IFoS-2024-A2-m16', 'CSE-1996-A2-m28', 'CSE-1989-A2-m46', 'CSE-1992-A2-m46', 'CSE-1990-A2-m37', 'IFoS-2016-A2-m30', 'CSE-1990-A2-m38', 'CSE-2021-A2-m27', 'CSE-1993-A2-m44', 'CSE-1995-A2-m33', 'CSE-2025-A2-m28', 'CSE-2015-A2-m32', 'CSE-1989-A2-m45', 'CSE-2001-A2-m28', 'CSE-1991-A2-m33', 'CSE-2015-A2-m27', 'IFoS-2021-A2-m23', 'IFoS-2020-A2-m06', 'IFoS-2001-A2-m10', 'CSE-1995-A2-m03', 'IFoS-2023-A2-m07', 'IFoS-2004-A2-m10', 'IFoS-2011-A2-m02', 'IFoS-2023-A2-m06', 'IFoS-2005-A2-m06', 'IFoS-2024-A2-m27', 'IFoS-2004-A2-m21', 'CSE-1996-A2-m15', 'CSE-1992-A2-m18', 'CSE-1991-A2-m18', 'CSE-1989-A2-m38', 'IFoS-2001-A2-m01', 'IFoS-2000-A2-m01', 'CSE-1993-A2-m01'], q: [
+  ['A major structural constraint on Indian food production is:', ['Small and fragmented holdings — over 85% of farmers are small or marginal', 'Too many large farms', 'Excess irrigation everywhere', 'Surplus labour on large farms'], 0,
+    'The average holding is about 1.1 ha (Agriculture Census 2015–16).'],
 ] },
 { p: 'A2', t: 'Insect Pests & IPM', w: 3, pyq: ['IFoS-2018-A2-Q8b', 'IFoS-2022-A2-m28', 'CSE-2019-A2-m25', 'IFoS-2016-A2-m26', 'CSE-2010-A2-m27', 'IFoS-2006-A2-m29', 'CSE-2005-A2-m21', 'IFoS-2025-A2-Q5c', 'CSE-2003-A2-m24', 'IFoS-2021-A2-m26', 'CSE-1992-A2-m44', 'CSE-2016-A2-m28', 'IFoS-2015-A2-m29', 'IFoS-2019-A2-m02', 'CSE-1992-A2-m03', 'CSE-1992-A2-m02', 'IFoS-2023-A2-m10', 'IFoS-2016-A2-m06'], q: [
   ['The pulse beetle, the main pest of stored pulses, is:', ['*Callosobruchus chinensis* or *C. maculatus*', '*Sitophilus oryzae*', '*Tribolium castaneum*', '*Trogoderma granarium*'], 0,

@@ -35,8 +35,6 @@
     'Cloudy monsoon weather limits yields in the east.'],
   ['Alternate wetting and drying (AWD) in rice:', ['Saves 15–30% water with little or no yield loss', 'Needs continuous flooding', 'Raises methane emissions', 'Is only for upland rice'], 0,
     'Fields are re-flooded when water drops about 15 cm below the surface.'],
-  ['Puddling helps transplanted rice by:', ['Reducing percolation losses and suppressing weeds', 'Improving soil aeration', 'Raising soil pH', 'Increasing infiltration'], 0,
-    'It harms soil structure for the following crop.'],
   ['The common zinc-deficiency disorder of rice is:', ['Khaira', 'Blast', 'Tungro', 'Bakanae'], 0,
     'It is corrected with zinc sulphate.'],
   ['A popular semi-dwarf rice variety of eastern India is:', ['Swarna (MTU 7029)', 'Sonalika', 'Kalyan Sona', 'HD 2967'], 0,

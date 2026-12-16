@@ -90,8 +90,6 @@
     'Cleaning machines before moving between fields is a preventive measure (e.g., against *Phalaris minor*).'],
 ] },
 { p: 'A1', t: 'Soil Fertility, Fertilisers & INM', w: 3, pyq: 'CSE-2026-A1-Q1e', q: [
-  ['The secondary nutrients are:', ['Calcium, magnesium and sulphur', 'Nitrogen, phosphorus and potassium', 'Iron, zinc and copper', 'Boron, molybdenum and chlorine'], 0,
-    'Needed in moderate amounts — less than N, P, K but far more than micronutrients.'],
   ['Calcium is a structural component of the:', ['Middle lamella, as calcium pectate', 'Chlorophyll molecule', 'Cytochrome oxidase', 'Nitrogenase enzyme'], 0,
     'It also stabilises membranes and acts as a second messenger. Magnesium is the central atom of chlorophyll.'],
   ['Bitter pit of apple is associated with deficiency of:', ['Calcium', 'Nitrogen', 'Potassium', 'Iron'], 0,
@@ -111,11 +109,13 @@
   ['Groundnut needs calcium in the pegging zone because:', ['Developing pods absorb calcium directly from the soil; deficiency gives empty pods ("pops")', 'Calcium is needed only by roots', 'Calcium kills soil fungi completely', 'Calcium fixes nitrogen in pods'], 0,
     'Hence gypsum is applied at flowering/pegging, around 400–500 kg/ha in many recommendations.'],
 ] },
+{ p: 'A1', t: 'Soil Fertility, Fertilisers & INM', w: 3, pyq: ['CSE-2026-A1-Q1e', 'CSE-1998-A1-m05', 'CSE-1990-A1-m08', 'CSE-2010-A1-m12', 'IFoS-2015-A1-m04', 'CSE-2024-A1-m24', 'IFoS-2014-A1-m30', 'IFoS-2001-A1-m06', 'IFoS-2022-A1-m25', 'CSE-2019-A1-m25'], q: [
+  ['The secondary nutrients are:', ['Calcium, magnesium and sulphur', 'Nitrogen, phosphorus and potassium', 'Iron, zinc and copper', 'Boron, molybdenum and chlorine'], 0,
+    'Needed in moderate amounts — less than N, P, K but far more than micronutrients.'],
+] },
 { p: 'A1', t: 'Environment, Organic & Natural Farming', w: 2, pyq: 'CSE-2026-A1-Q2a', q: [
   ['Within Indian agriculture, the largest source of greenhouse-gas emissions is:', ['Enteric fermentation in livestock (methane)', 'Burning of crop residues', 'Manure management', 'Tractor fuel use'], 0,
     'India’s national inventories show enteric methane as the biggest share, followed by agricultural soils (N₂O) and rice cultivation (CH₄).'],
-  ['Nitrous oxide from agricultural soils is produced mainly by:', ['Microbial nitrification and denitrification of applied nitrogen', 'Burning of crop residues only', 'Photosynthesis', 'Livestock respiration'], 0,
-    'N₂O has a 100-year global warming potential of roughly 265–300 times CO₂ and also depletes ozone.'],
   ['Over a 100-year horizon, methane’s global warming potential is about ___ times that of CO₂.', ['28', '3', '300', '1,000'], 0,
     'IPCC AR5 gives 28 (AR6 about 27–30). Methane is short-lived, so cutting it gives quick climate benefits.'],
   ['Ration balancing in dairy animals helps mitigation mainly by:', ['Improving feed efficiency and cutting enteric methane per litre of milk', 'Increasing the number of animals', 'Replacing all roughage with water', 'Stopping rumination'], 0,
@@ -132,6 +132,10 @@
     'Short window before wheat sowing; alternatives include Happy/Super Seeder, bio-decomposers and ex-situ use (biomass power, CBG).'],
   ['ICAR’s flagship project on climate-resilient agriculture, launched in 2011, is:', ['NICRA (National Innovations in Climate Resilient Agriculture)', 'NATP', 'NAIP', 'RKVY'], 0,
     'It runs technology demonstration villages and district contingency plans with CRIDA as the lead institute.'],
+] },
+{ p: 'A1', t: 'Environment, Organic & Natural Farming', w: 2, pyq: ['CSE-2026-A1-Q2a', 'IFoS-2018-A1-Q3c', 'IFoS-2022-A1-m03', 'CSE-2018-A1-m01', 'IFoS-2016-A1-m03', 'CSE-2014-A1-m07', 'IFoS-2014-A1-m02', 'IFoS-2013-A1-m01', 'IFoS-2011-A1-m01', 'CSE-2021-A1-m02', 'CSE-2013-A1-m05', 'CSE-2019-A1-m02', 'CSE-2014-A1-m02', 'CSE-2019-A1-m13', 'IFoS-2016-A1-m12', 'IFoS-2005-A1-m07', 'IFoS-2004-A1-m05', 'CSE-1990-A1-m05', 'IFoS-2012-A1-m22'], q: [
+  ['Nitrous oxide from agricultural soils is produced mainly by:', ['Microbial nitrification and denitrification of applied nitrogen', 'Burning of crop residues only', 'Photosynthesis', 'Livestock respiration'], 0,
+    'N₂O has a 100-year global warming potential of roughly 265–300 times CO₂ and also depletes ozone.'],
 ] },
 { p: 'A1', t: 'Agro-climatic Zones & Cropping Systems', w: 3, pyq: ['CSE-2026-A1-Q2b', 'CSE-2022-A1-m07', 'CSE-2020-A1-m11', 'CSE-2019-A1-m12', 'CSE-2018-A1-m09', 'IFoS-2009-A1-m02', 'IFoS-2003-A1-m13'], q: [
   ['Precision farming is best defined as:', ['Managing within-field variability by applying the right input at the right place, time and amount', 'Using only organic inputs', 'Growing crops under greenhouses', 'Growing a single high-yielding variety'], 0,
@@ -230,8 +234,6 @@
     'Aryloxyphenoxypropionates ("fops") are safe on broadleaf crops.'],
   ['Halosulfuron-methyl is used in sugarcane mainly to control:', ['Purple nutsedge (*Cyperus rotundus*)', 'Wild oat', '*Phalaris minor*', 'Water hyacinth'], 0,
     'A sulfonylurea effective against sedges; 2,4-D also suppresses sedges and broadleaves in cane.'],
-  ['Pendimethalin kills weeds by:', ['Inhibiting microtubule assembly and cell division in germinating seedlings', 'Blocking photosystem II', 'Inhibiting EPSP synthase', 'Acting as a synthetic auxin'], 0,
-    'A dinitroaniline applied pre-emergence to the soil surface; widely used in pulses, cotton, vegetables and wheat.'],
   ['To apply atrazine at 1.0 kg a.i./ha using atrazine 50 WP, the product needed per hectare is:', ['2.0 kg', '0.5 kg', '1.0 kg', '5.0 kg'], 0,
     'Product = dose of a.i. ÷ fraction of a.i. = 1.0 ÷ 0.50 = 2.0 kg per hectare.'],
   ['The nozzle best suited to uniform herbicide spraying is the:', ['Flat-fan nozzle', 'Hollow-cone nozzle', 'Solid-stream nozzle', 'Swirl nozzle for fogging'], 0,
@@ -242,6 +244,10 @@
     'They need moisture to form a treated layer in the germination zone.'],
   ['Metribuzin, used in sugarcane, potato and soybean, acts by:', ['Inhibiting photosystem II electron transport', 'Inhibiting ALS', 'Inhibiting ACCase', 'Inhibiting cellulose synthesis'], 0,
     'A triazinone. Atrazine (triazine) has the same mode of action.'],
+] },
+{ p: 'A1', t: 'Weed Science', w: 2, pyq: ['CSE-2026-A1-Q3c', 'CSE-2021-A1-m26', 'CSE-1998-A1-m13', 'CSE-1997-A1-m08', 'CSE-2001-A1-m20', 'IFoS-2012-A1-m31', 'CSE-2020-A1-m27', 'IFoS-2005-A1-m26', 'CSE-2004-A1-m10', 'IFoS-2003-A1-m22', 'CSE-2000-A1-m13', 'CSE-1996-A1-m14', 'CSE-1989-A1-m16', 'CSE-2021-A1-m27', 'IFoS-2020-A1-m31', 'IFoS-2012-A1-m30', 'IFoS-2002-A1-m11', 'IFoS-2000-A1-m08', 'CSE-2025-A1-m28', 'IFoS-2004-A1-m14', 'CSE-1991-A1-m13', 'IFoS-2006-A1-m15', 'IFoS-2005-A1-m25', 'CSE-1990-A1-m14', 'IFoS-2022-A1-m28', 'CSE-2000-A1-m14', 'CSE-2013-A1-m28', 'IFoS-2011-A1-m26', 'CSE-2016-A1-m24', 'CSE-2015-A1-m23', 'CSE-2018-A1-m23', 'CSE-2013-A1-m27', 'CSE-2015-A1-m25'], q: [
+  ['Pendimethalin kills weeds by:', ['Inhibiting microtubule assembly and cell division in germinating seedlings', 'Blocking photosystem II', 'Inhibiting EPSP synthase', 'Acting as a synthetic auxin'], 0,
+    'A dinitroaniline applied pre-emergence to the soil surface; widely used in pulses, cotton, vegetables and wheat.'],
 ] },
 { p: 'A1', t: 'Soil Genesis, Classification & Properties', w: 3, pyq: 'CSE-2026-A1-Q4a', q: [
   ['Soil consistency is best defined as:', ['The resistance of soil to deformation or rupture, governed by cohesion and adhesion at a given moisture', 'The arrangement of soil particles into aggregates', 'The proportion of sand, silt and clay', 'The colour of the soil'], 0,

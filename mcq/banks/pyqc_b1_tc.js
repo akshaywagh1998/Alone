@@ -33,8 +33,6 @@
     'Metabolic inhibitors, fluorescent tags and cell sorting are also used.'],
   ['An asymmetric somatic hybrid is made by:', ['Irradiating the donor protoplasts so only part of their genome is passed on', 'Fusing three protoplasts', 'Using only cytoplasm', 'Avoiding fusion'], 0,
     'Symmetric hybrids carry full genomes of both parents.'],
-  ['The first interspecific somatic hybrid plant was:', ['*Nicotiana glauca* + *N. langsdorffii* (Carlson, 1972)', 'Pomato', 'Triticale', '*Raphanobrassica*'], 0,
-    'The "pomato" (potato + tomato, Melchers 1978) was an intergeneric somatic hybrid.'],
   ['Cybrids are most useful for transferring:', ['Cytoplasmic male sterility and chloroplast-coded traits', 'Nuclear disease-resistance genes', 'Seed colour', 'Plant height'], 0,
     'E.g. CMS in *Brassica* and atrazine resistance via chloroplasts.'],
   ['Somatic hybrids can be confirmed by:', ['Isozymes, chromosome counts, DNA markers and GISH', 'Smell', 'Leaf colour alone', 'Seed weight'], 0,
@@ -45,8 +43,6 @@
     'When the nuclei fuse it becomes a synkaryon.']
 ] },
 { p: 'B1', t: 'Morphogenesis & Tissue Culture', w: 3, pyq: ['CSE-2023-B1-m26', 'CSE-2020-B1-m25', 'CSE-2017-B1-m21', 'CSE-2015-B1-m25', 'CSE-2012-B1-m24', 'CSE-2010-B1-m26', 'CSE-2011-B1-m16', 'IFoS-2006-B1-m24', 'CSE-1995-B1-m38', 'CSE-2024-B1-m26'], q: [
-  ['The term "somaclonal variation" was coined by:', ['Larkin and Scowcroft (1981)', 'Haberlandt', 'Skoog and Miller', 'Murashige'], 0,
-    'It is variation in plants regenerated from somatic cell cultures.'],
   ['A major cause of somaclonal variation is:', ['Chromosomal changes such as aneuploidy, polyploidy and rearrangements', 'Pollination', 'Seed dormancy', 'Photoperiod'], 0,
     'Point mutations, transposon activation and DNA methylation changes also contribute.'],
   ['Somaclonal variation increases with:', ['A long callus phase and high levels of 2,4-D', 'Axillary bud culture', 'Short culture periods', 'Low hormone levels'], 0,
@@ -97,18 +93,18 @@
     'Explants are surface-sterilised with sodium hypochlorite or mercuric chloride.'],
   ['For callus induction, the auxin most often used is:', ['2,4-D', 'BAP', 'Kinetin', 'GA₃'], 0,
     'BAP and kinetin (cytokinins) promote shoots; IBA and NAA promote rooting.'],
-  ['A cell suspension culture is:', ['Single cells and small clumps growing in agitated liquid medium', 'Callus on agar', 'A seed germinating on paper', 'A whole plant in soil'], 0,
-    'Batch and continuous (chemostat, turbidostat) systems exist.'],
   ['The first secondary metabolite produced commercially by plant cell culture was:', ['Shikonin from *Lithospermum erythrorhizon*', 'Taxol', 'Quinine', 'Morphine'], 0,
     'Mitsui produced it in Japan in 1983.'],
-  ['Somatic embryos differ from organogenic shoots in being:', ['Bipolar, with shoot and root poles and no vascular link to the explant', 'Unipolar', 'Always from pollen', 'Formed by fertilisation'], 0,
-    'Somatic embryogenesis was first shown in carrot (Steward; Reinert, 1958).'],
   ['Crown-gall tumour cells can grow in culture:', ['Without added auxin and cytokinin', 'Only with high 2,4-D', 'Only in light', 'Never'], 0,
     'Their T-DNA genes make the hormones; habituated cells behave similarly.'],
   ['Plant material can be stored long-term by cryopreservation in:', ['Liquid nitrogen at −196 °C', 'A refrigerator at 4 °C', 'Dry ice at −20 °C', 'Room temperature'], 0,
     'Cryoprotectants such as DMSO and glycerol are used.'],
   ['Virus-free plants are obtained mainly by:', ['Meristem-tip culture, often with heat therapy', 'Callus culture', 'Protoplast fusion', 'Seed treatment'], 0,
     'Used for potato, banana, sugarcane and orchids.']
+] },
+{ p: 'B1', t: 'Morphogenesis & Tissue Culture', w: 3, pyq: ['CSE-2020-B1-m23', 'IFoS-2020-B1-m25', 'CSE-2014-B1-m25', 'CSE-2013-B1-m20', 'IFoS-2009-B1-m30', 'CSE-2007-B1-m23', 'IFoS-2004-B1-m24', 'CSE-2004-B1-m22', 'CSE-1999-B1-m19', 'CSE-1996-B1-m35', 'CSE-1993-B1-m36', 'CSE-1991-B1-m37', 'CSE-1987-B1-m20', 'CSE-1986-B1-m29', 'CSE-2024-B1-m27', 'IFoS-2025-B1-m08', 'IFoS-2013-B1-m36', 'CSE-2016-B1-m24', 'IFoS-2000-B1-m22', 'CSE-1993-B1-m33', 'IFoS-2000-B1-m12', 'IFoS-2007-B1-m11', 'CSE-2026-B1-m18', 'CSE-2026-B1-m26', 'CSE-2011-B1-Q4b', 'CSE-2026-B1-m24', 'CSE-2026-B1-m27'], q: [
+  ['A cell suspension culture is:', ['Single cells and small clumps growing in agitated liquid medium', 'Callus on agar', 'A seed germinating on paper', 'A whole plant in soil'], 0,
+    'Batch and continuous (chemostat, turbidostat) systems exist.'],
 ] },
 { p: 'B1', t: 'Morphogenesis & Tissue Culture', w: 2, pyq: ['CSE-2020-B1-m05', 'CSE-2022-B1-m04', 'CSE-2025-B1-m04', 'CSE-2026-B1-m27', 'CSE-2011-B1-Q2c'], q: [
   ['Embryo rescue is used mainly to:', ['Save hybrid embryos that would abort because the endosperm fails in wide crosses', 'Make seeds larger', 'Induce polyploidy', 'Store seed'], 0,
