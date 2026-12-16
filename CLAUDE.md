@@ -6,7 +6,9 @@ Goal: IFoS Mains, 22 Nov 2026 — Botany + Agriculture optionals. Targets: optio
 - `mcq/` — **main tool**: offline MCQ drill for all 6 papers + interview (6,775 Qs). No build, no deps. Tabs: Today, Practice, Mock, PYQ, Score, Revise, Setup.
   - `mcq/mcq.js` engine: Leitner spaced repetition (boxes 1–6, intervals 1/3/7/14/25/40 d), daily mission (≤60% due reviews + new picked by target gap), practice, timed mock (optional −⅓), score projection, revise/search, export/import.
   - `mcq/banks/*.js` question banks, one per paper: `english` EN, `gk` GK, `botany1` B1, `botany2` B2, `agri1` A1, `agri2` A2, `interview` PT.
-  - Progress: `localStorage["ifosmcq_v1"]` in the browser only (backup via Settings → Export).
+  - Progress: `localStorage["ifosmcq_v1"]` in the browser only (backup via Settings → Export); `pr` = practice record (attempted ids, score, answer streak). The set in progress is kept in `localStorage["ifosmcq_run"]` so a reload resumes it.
+  - `mcq/sw.js` caches the app for offline use when served over http(s) (not registered in the single-file build).
+  - Tests: `node tools/test_practice.js` (practice flow + persistence in a stub DOM).
 - `index.html` + `app.js` + `data/ifs_knowledge_base.json` — older "Recall Ladder" app (17 MCQs, cloze, SAQ). Links to `mcq/`.
 - `upsc_coaching_portal*.html`, `syllabus_data.json`, `*.txt`, `PORTAL_USAGE_GUIDE.md`, `README_TECHNICAL.md` — legacy CSE-GS portal; not needed for MCQ work.
 

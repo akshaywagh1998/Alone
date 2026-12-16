@@ -85,6 +85,8 @@ main { max-width: 780px; margin: 0 auto; padding: 16px; }
 .meter { position: relative; height: 10px; background: var(--track); border-radius: 999px; margin: 6px 0; }
 .meter span { display: block; height: 100%; background: var(--acc); border-radius: 999px; min-width: 2px; }
 .meter i { position: absolute; top: -4px; width: 2px; height: 18px; background: var(--tick); border-radius: 1px; }
+.record { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 4px 0 8px; font-variant-numeric: tabular-nums; }
+.resume { border-left: 4px solid var(--acc); }
 .progress-line { display: flex; align-items: center; gap: 10px; margin-top: 12px; }
 .progress-line .meter { flex: 1; }
 .progress-line span { font-size: .85rem; color: var(--mute); font-variant-numeric: tabular-nums; }
