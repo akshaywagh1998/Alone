@@ -1,13 +1,21 @@
 /* Offline cache for the MCQ drill. Install caches index.html and every file it links;
- * later requests are served from the cache and refreshed in the background. */
+ * later requests are served from the cache and refreshed in the background. A refreshed
+ * index.html also caches any newly linked file (e.g. a new bank), so the next offline load has it. */
 const CACHE = 'ifosmcq-v1';
+const linked = (html) => [...html.matchAll(/(?:src|href)="([^"#:]+)"/g)].map((m) => new URL(m[1], self.registration.scope).href);
+
+async function cacheLinked(cache, html) {
+  const missing = [];
+  for (const url of linked(html)) if (!(await cache.match(url, { ignoreSearch: true }))) missing.push(url);
+  await cache.addAll(missing);
+}
 
 self.addEventListener('install', (ev) => {
   ev.waitUntil((async () => {
-    const html = await (await fetch('index.html', { cache: 'no-cache' })).text();
-    const linked = [...html.matchAll(/(?:src|href)="([^"#:]+)"/g)].map((m) => m[1]);
+    const res = await fetch('index.html', { cache: 'no-cache' });
     const cache = await caches.open(CACHE);
-    await cache.addAll([...new Set(['./', 'index.html', ...linked])]);
+    await cache.addAll(['./', 'index.html']);
+    await cacheLinked(cache, await res.text());
     await self.skipWaiting();
   })());
 });
@@ -25,7 +33,12 @@ self.addEventListener('fetch', (ev) => {
   ev.respondWith((async () => {
     const cache = await caches.open(CACHE);
     const hit = await cache.match(req, { ignoreSearch: true });
-    const fresh = fetch(req).then((res) => { if (res.ok) cache.put(req, res.clone()); return res; });
+    const fresh = fetch(req).then(async (res) => {
+      if (!res.ok) return res;
+      await cache.put(req, res.clone());
+      if (req.mode === 'navigate') await cacheLinked(cache, await res.clone().text());
+      return res;
+    });
     if (hit) { ev.waitUntil(fresh.catch(() => {})); return hit; }
     return fresh;
   })());

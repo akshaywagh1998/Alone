@@ -100,4 +100,8 @@ assert.strictEqual(app.state().pr.total, 4);
 const legacy = { ifosmcq_v1: JSON.stringify({ set: {}, q: {}, days: {} }) };
 eq(boot(legacy).app.state().pr, { att: [], right: 0, total: 0, cur: 0, best: 0 });
 
+// Imported backups are untrusted: non-numeric record fields become 0, non-string ids are dropped.
+const bad = { ifosmcq_v1: JSON.stringify({ q: {}, pr: { att: ['GK-x', { a: 1 }], right: '<img src=x onerror=alert(1)>', total: '3', cur: -2, best: null } }) };
+eq(boot(bad).app.state().pr, { att: ['GK-x'], right: 0, total: 3, cur: 0, best: 0 });
+
 console.log('practice mode: all checks passed');
