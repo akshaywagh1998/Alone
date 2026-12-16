@@ -102,10 +102,6 @@
   ['The tree line on high mountains is set mainly by:', ['Low temperature during the growing season', 'Lack of soil only', 'Too much rain', 'Grazing only'], 0,
     'Above it lie alpine meadows and scrub.']
 ] },
-{ p: 'B2', t: 'Plant Geography, Forests & Biodiversity', w: 2, pyq: ['CSE-2011-B2-m07', 'CSE-2011-B2-m25', 'CSE-2026-B2-m31', 'CSE-2026-B2-m32', 'CSE-2026-B2-m34'], q: [
-  ['Champion and Seth (1968) classified Indian forests into:', ['16 major forest type groups', '4 biomes', '9 regions', '10 biogeographic zones'], 0,
-    'Rodgers and Panwar divided India into 10 biogeographic zones.'],
-] },
 { p: 'B2', t: 'Secondary Metabolites', w: 2, pyq: ['CSE-1999-B2-m04', 'CSE-1999-B2-m05', 'CSE-1997-B2-m03', 'CSE-1995-B2-m05', 'CSE-1994-B2-m06', 'CSE-1994-B2-m08', 'CSE-1989-B2-m05', 'CSE-1989-B2-m07', 'CSE-1988-B2-m08', 'CSE-1988-B2-m05', 'CSE-1986-B2-m11'], q: [
   ['*Holarrhena antidysenterica* (kurchi) bark is used against:', ['Amoebic dysentery, due to the alkaloid conessine', 'Malaria', 'Hypertension', 'Cancer'], 0,
     'It belongs to Apocynaceae.'],

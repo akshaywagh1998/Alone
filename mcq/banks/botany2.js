@@ -67,6 +67,8 @@
 { p: 'B2', t: 'Evolution', w: 1, q: [
   ['"Inheritance of acquired characters" was the central idea of:', ['Lamarck — *Philosophie Zoologique* (1809)', 'Darwin — *On the Origin of Species* (1859)', 'de Vries — mutation theory (1901)', 'Weismann — germ plasm theory'], 0,
     'Weismann’s germ plasm theory (he cut tails of mice over generations) argued against Lamarckism.'],
+  ['Industrial melanism in the peppered moth (*Biston betularia*) illustrates:', ['Directional natural selection', 'Genetic drift', 'Stabilising selection', 'Founder effect'], 0,
+    'Soot-darkened trees favoured dark moths against bird predation; after the Clean Air Acts, pale forms recovered.'],
   ['A random change in allele frequencies, strongest in small populations, is called:', ['Genetic drift (Sewall Wright effect)', 'Gene flow', 'Natural selection', 'Hardy–Weinberg equilibrium'], 0,
     'The founder effect and bottleneck effect are special cases of drift.'],
   ['The Miller–Urey experiment (1953) produced amino acids from:', ['CH₄, NH₃, H₂ and water vapour with electric sparks', 'O₂, N₂ and CO₂ under UV light', 'Clay and sea water heated to 100 °C', 'Nucleotides and lipids'], 0,
@@ -177,6 +179,10 @@
     'Kerala: Kavu/Sarpakavu; Meghalaya: Law Kyntang (Mawphlang); Rajasthan: Oran; Karnataka: Devarakadu. These are community-protected forest patches.'],
   ['Shola forests with adjoining montane grasslands occur in:', ['High ranges of the Western Ghats (e.g., Nilgiris, Anamalai)', 'The Terai belt', 'Rann of Kutch', 'Andaman Islands'], 0,
     'Southern montane wet temperate forests: stunted evergreen trees in valleys, grasslands on slopes. They are major watersheds of peninsular rivers.'],
+] },
+{ p: 'B2', t: 'Plant Geography, Forests & Biodiversity', w: 3, pyq: ['CSE-2011-B2-m07', 'CSE-2011-B2-m25', 'CSE-2026-B2-m31', 'CSE-2026-B2-m32', 'CSE-2026-B2-m34'], q: [
+  ['Champion and Seth (1968) classified Indian forests into:', ['16 major type groups', '6 major type groups', '10 major type groups', '22 major type groups'], 0,
+    'The 16 type groups are divided into about 200 forest types. Examples: 3 = tropical moist deciduous, 5 = tropical dry deciduous, 11 = montane wet temperate.'],
 ] },
 { p: 'B2', t: 'Biotechnology & GM Crops', w: 2, q: [
   ['Bollgard II Bt cotton carries the genes:', ['cry1Ac and cry2Ab', 'cry1Ac only', 'cry3A and cry9C', 'vip3A only'], 0,

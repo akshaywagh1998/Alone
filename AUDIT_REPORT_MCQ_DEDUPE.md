@@ -2,7 +2,7 @@
 
 Disposition for the 441 clusters in the [original audit](AUDIT_REPORT_MCQ.md#duplicate-and-near-duplicate-findings). Numbers follow that table’s row order; IDs reflect the bank fixes merged before this pass.
 
-**221 resolved, 2 partial, 218 kept.** Kept: 165 cross-paper, 5 drill/Recall Ladder, 5 distinct questions, 43 different topics, 0 for the PYQ minimum. 228 IDs removed, zero edited. All 6,382 written PYQs retain at least ten drills. No past-paper text or legacy bank records were changed.
+**220 resolved, 2 partial, 219 kept.** Kept: 165 cross-paper, 5 drill/Recall Ladder, 6 distinct questions, 43 different topics, 0 for the PYQ minimum. 227 IDs removed, zero edited. All 6,382 written PYQs retain at least ten drills. No past-paper text or legacy bank records were changed.
 
 Same-paper repeats were removed only when the survivor was available under the same Practice topic and the surviving drill could carry their same-paper PYQ associations without taking any written question below ten distinct drills. Progress remains keyed to the surviving IDs; progress on removed IDs is not migrated.
 
@@ -13,7 +13,7 @@ Same-paper repeats were removed only when the survivor was available under the s
 | EN | 87 | 87 | 0 |
 | GK | 59 | 59 | 0 |
 | B1 | 1855 | 1799 | 56 |
-| B2 | 1237 | 1192 | 45 |
+| B2 | 1237 | 1193 | 44 |
 | A1 | 1570 | 1496 | 74 |
 | A2 | 1919 | 1866 | 53 |
 | PT | 48 | 48 | 0 |
@@ -27,7 +27,7 @@ Same-paper repeats were removed only when the survivor was available under the s
 | `agri1.js` | 90 | 62 | 28 |
 | `agri2.js` | 69 | 57 | 12 |
 | `botany1.js` | 105 | 93 | 12 |
-| `botany2.js` | 97 | 85 | 12 |
+| `botany2.js` | 97 | 87 | 10 |
 | `english.js` | 87 | 87 | 0 |
 | `gk.js` | 59 | 59 | 0 |
 | `interview.js` | 48 | 48 | 0 |
@@ -49,7 +49,7 @@ Same-paper repeats were removed only when the survivor was available under the s
 | `pyq_ifos2018_b1.js` | 280 | 275 | 5 |
 | `pyq_ifos2018_b2.js` | 220 | 210 | 10 |
 | `pyq_ifos2025_a1.js` | 260 | 260 | 0 |
-| `pyq_ifos2025_a2.js` | 270 | 270 | 0 |
+| `pyq_ifos2025_a2.js` | 270 | 269 | 1 |
 | `pyq_ifos2025_b1.js` | 190 | 189 | 1 |
 | `pyq_ifos2025_b2.js` | 250 | 250 | 0 |
 | `pyqc_a1_agron.js` | 50 | 49 | 1 |
@@ -63,7 +63,7 @@ Same-paper repeats were removed only when the survivor was available under the s
 | `pyqc_a1_weed.js` | 30 | 27 | 3 |
 | `pyqc_a2_breed.js` | 70 | 70 | 0 |
 | `pyqc_a2_dis.js` | 100 | 100 | 0 |
-| `pyqc_a2_food.js` | 90 | 80 | 10 |
+| `pyqc_a2_food.js` | 90 | 81 | 9 |
 | `pyqc_a2_gen.js` | 50 | 48 | 2 |
 | `pyqc_a2_hort.js` | 60 | 59 | 1 |
 | `pyqc_a2_misc.js` | 150 | 147 | 3 |
@@ -85,7 +85,7 @@ Same-paper repeats were removed only when the survivor was available under the s
 | `pyqc_b2_cell.js` | 50 | 50 | 0 |
 | `pyqc_b2_eco.js` | 80 | 78 | 2 |
 | `pyqc_b2_gen.js` | 50 | 46 | 4 |
-| `pyqc_b2_misc.js` | 80 | 77 | 3 |
+| `pyqc_b2_misc.js` | 80 | 76 | 4 |
 | `pyqc_b2_mol.js` | 40 | 40 | 0 |
 | `pyqc_b2_phys.js` | 110 | 109 | 1 |
 
@@ -127,7 +127,7 @@ Same-paper repeats were removed only when the survivor was available under the s
 | 30 | `B2-pi7y68`, `B2-1aaq5yr` (survivor) | Resolved | `B2-pi7y68` | Same skill; retained unchanged; links already covered. |
 | 31 | `B2-1h4r6y1`, `A2-zburbh` | Kept | — | Separate paper banks; no cross-paper links. |
 | 32 | `B2-q36j60`, `A2-1nab6be` | Kept | — | Separate paper banks; no cross-paper links. |
-| 33 | `B2-ll5l5w`, `B2-1b24otn` (survivor) | Resolved | `B2-ll5l5w` | Same skill; retained unchanged; links already covered. |
+| 33 | `B2-ll5l5w`, `B2-1b24otn` | Kept | — | Identifying directional selection versus recognizing that natural selection occurred. |
 | 34 | `B2-14o6iu9`, `B2-11azwq8` (survivor), `B2-1o9dcn3` | Resolved | `B2-1o9dcn3`, `B2-14o6iu9` | Same skill; retained unchanged and combined PYQ links. |
 | 35 | `B2-8uljtj`, `B2-761p8l`, `A2-q0lzqs` | Kept | — | Separate paper banks; no cross-paper links. |
 | 36 | `B2-teh8vv`, `B2-10hmdjy` (survivor) | Resolved | `B2-teh8vv` | Same skill; retained unchanged; links already covered. |
@@ -146,7 +146,7 @@ Same-paper repeats were removed only when the survivor was available under the s
 | 49 | `B2-1uclw8f`, `B2-1jxbjb9` (survivor) | Resolved | `B2-1uclw8f` | Same skill; retained unchanged; links already covered. |
 | 50 | `B2-1deojcs`, `B2-1lq70ak` (survivor) | Resolved | `B2-1deojcs` | Same skill; retained unchanged; links already covered. |
 | 51 | `B2-19j8wai`, `B2-1xr9uah`, `A1-bfhfl6` | Kept | — | Separate paper banks; no cross-paper links. |
-| 52 | `B2-x4gets`, `B2-3wfll1` (survivor), `B2-128e70n` | Resolved | `B2-128e70n`, `B2-x4gets` | Same skill; retained unchanged and combined PYQ links. |
+| 52 | `B2-x4gets` (survivor), `B2-3wfll1`, `B2-128e70n` | Resolved | `B2-3wfll1`, `B2-128e70n` | Kept the copy that tests the number of major forest type groups against other counts; combined PYQ links. |
 | 53 | `B2-1ct6kl9`, `B2-29rogx` (survivor) | Resolved | `B2-1ct6kl9` | Same skill; retained unchanged; links already covered. |
 | 54 | `B2-16orde7`, `A2-xr93hp` | Kept | — | Separate paper banks; no cross-paper links. |
 | 55 | `B2-7umd8z`, `B2-1jv69pb`, `A1-1a3e33i`, `A2-1sxy7df` | Kept | — | Separate paper banks; no cross-paper links. |
@@ -399,7 +399,7 @@ Same-paper repeats were removed only when the survivor was available under the s
 | 302 | `A2-8dux7e` (survivor), `A2-1alf0ur` | Resolved | `A2-1alf0ur` | Same skill; retained unchanged and combined PYQ links. |
 | 303 | `A2-bm15jn`, `A1-1u446p4` | Kept | — | Separate paper banks; no cross-paper links. |
 | 304 | `A2-xcfnlh` (survivor), `A2-nlnmqa` | Resolved | `A2-nlnmqa` | Same skill; retained unchanged and combined PYQ links. |
-| 305 | `A2-1njbc9r` (survivor), `A2-1mswa0w` | Resolved | `A2-1mswa0w` | Same skill; retained unchanged and combined PYQ links. |
+| 305 | `A2-1njbc9r`, `A2-1mswa0w` (survivor) | Resolved | `A2-1njbc9r` | Kept the more precise description of the peace clause’s protection against legal challenge; combined PYQ links. |
 | 306 | `B1-nlmny8` (survivor), `B1-1xm903i` | Resolved | `B1-1xm903i` | Same skill; retained unchanged and combined PYQ links. |
 | 307 | `B1-3j2qn`, `A2-1eqi4ef` | Kept | — | Separate paper banks; no cross-paper links. |
 | 308 | `B1-1uxw6px`, `B1-hx8602` | Kept | — | Identifying the triphasic life cycle versus determining the ploidy of its stages. |

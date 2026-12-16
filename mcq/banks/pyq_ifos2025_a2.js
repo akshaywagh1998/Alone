@@ -598,10 +598,6 @@
   ['The Targeted Public Distribution System (TPDS) was introduced in:', ['1997', '1965', '2013', '1950'], 0,
     'It followed the Revamped PDS of 1992.'],
 ] },
-{ p: 'A2', t: 'Food Security & Nutrition', w: 2, pyq: ['IFoS-2025-A2-Q8a', 'IFoS-2025-A2-Q5e', 'CSE-2022-A2-m25', 'CSE-2020-A2-m27', 'CSE-2018-A2-m27', 'CSE-2014-A2-m31', 'IFoS-2019-A2-m22', 'CSE-2016-A2-m34', 'CSE-2024-A2-m28', 'CSE-2003-A2-m26', 'CSE-2023-A2-m28', 'CSE-2022-A2-m20', 'CSE-2017-A2-m26', 'IFoS-2016-A2-m09', 'IFoS-2005-A2-m04', 'CSE-2025-A2-m02'], q: [
-  ['The "peace clause" agreed at the WTO Bali Ministerial (2013) concerns:', ['Public stockholding for food security programmes', 'Tariffs on cars', 'Fishing subsidies only', 'Patents'], 0,
-    'It protects such programmes from challenge while a permanent solution is negotiated.'],
-] },
 { p: 'A2', t: 'Insect Pests & IPM', w: 3, pyq: ['IFoS-2025-A2-Q8b', 'IFoS-2021-A2-m03', 'IFoS-2021-A2-m04'], q: [
   ['Chilli leaves curling UPWARD are typically caused by:', ['Thrips (*Scirtothrips dorsalis*)', 'Mites', 'Aphids', 'Whitefly only'], 0,
     'Downward curling with a leathery look is typical of mites (e.g., the broad mite).'],

@@ -36,6 +36,10 @@
   ['Programmes run for food security in India include:', ['NFSA/PDS, PM POSHAN, ICDS, NFSM and PM-KISAN income support', 'Only crop insurance', 'Only export promotion', 'Only irrigation'], 0,
     'Sustainable production also needs soil health, water efficiency and crop diversification.']
 ] },
+{ p: 'A2', t: 'Food Security & Nutrition', w: 3, pyq: ['IFoS-2025-A2-Q5e', 'CSE-2022-A2-m25', 'CSE-2020-A2-m27', 'CSE-2018-A2-m27', 'CSE-2014-A2-m31', 'IFoS-2019-A2-m22', 'CSE-2016-A2-m34', 'CSE-2024-A2-m28', 'CSE-2003-A2-m26', 'CSE-2023-A2-m28', 'CSE-2022-A2-m20', 'CSE-2017-A2-m26', 'IFoS-2016-A2-m09', 'IFoS-2005-A2-m04', 'CSE-2025-A2-m02', 'IFoS-2025-A2-Q8a'], q: [
+  ['At the WTO, the "peace clause" agreed at Bali (2013) relates to:', ['Protecting developing countries\' public food stockholding for food security from legal challenge', 'Banning agricultural exports', 'Removing all tariffs on food', 'Ending MSP'], 0,
+    'The WTO Agreement on Agriculture limits trade-distorting ("amber box") support.'],
+] },
 { p: 'A2', t: 'Food Security & Nutrition', w: 3, pyq: ['CSE-2025-A2-m27', 'IFoS-2017-A2-Q6c', 'IFoS-2016-A2-m27', 'CSE-2015-A2-m31', 'IFoS-2015-A2-m34', 'CSE-2006-A2-m26', 'IFoS-2004-A2-m30', 'CSE-2019-A2-m28', 'CSE-2015-A2-m34', 'CSE-1990-A2-m39', 'CSE-1995-A2-m31', 'CSE-2004-A2-m26', 'CSE-2020-A2-m23', 'CSE-2024-A2-m23', 'CSE-2024-A2-m02', 'IFoS-2010-A2-m06', 'IFoS-2006-A2-m13', 'CSE-1991-A2-m19'], q: [
   ['Minimum support prices (MSP) are recommended by the:', ['Commission for Agricultural Costs and Prices (CACP)', 'Food Corporation of India', 'NABARD', 'Reserve Bank of India'], 0,
     'The Cabinet Committee on Economic Affairs announces MSP for 22 mandated crops; sugarcane has a fair and remunerative price.'],
