@@ -14,8 +14,7 @@ self.addEventListener('install', (ev) => {
   ev.waitUntil((async () => {
     const res = await fetch('index.html', { cache: 'no-cache' });
     const cache = await caches.open(CACHE);
-    await cache.addAll(['./', 'index.html']);
-    await cacheLinked(cache, await res.text());
+    await cache.addAll(['./', 'index.html', ...linked(await res.text())]); // a new worker refetches every file
     await self.skipWaiting();
   })());
 });
