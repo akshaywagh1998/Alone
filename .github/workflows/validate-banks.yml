@@ -13,4 +13,5 @@ jobs:
       - name: Validate MCQ banks
         run: node tools/validate_banks.js
       - name: Practice mode checks
+        if: success() || failure()
         run: node tools/test_practice.js
