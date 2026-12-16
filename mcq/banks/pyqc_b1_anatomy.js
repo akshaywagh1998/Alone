@@ -29,6 +29,8 @@
     'They form during heartwood formation and after injury.'],
   ['Ring-porous wood has:', ['Large vessels concentrated in early wood', 'Uniform vessels across the growth ring', 'No vessels', 'Vessels only in late wood'], 0,
     'E.g. teak, oak. Diffuse-porous woods (e.g. maple, poplar) have even vessels.'],
+  ['Early (spring) wood differs from late (autumn) wood in having:', ['Wider, thinner-walled cells and lower density', 'Narrow, thick-walled cells', 'No vessels', 'Darker colour'], 0,
+    'The boundary between the two marks an annual ring.'],
   ['Seasoning of wood means:', ['Lowering its moisture content to prevent warping, splitting and decay', 'Painting it', 'Soaking it in water permanently', 'Burning its surface'], 0,
     'Air seasoning is slow; kiln seasoning is quick and controlled.'],
   ['Paratracheal axial parenchyma is:', ['Associated with vessels, e.g. vasicentric or aliform', 'Scattered without contact with vessels', 'Found only in rays', 'Absent in dicots'], 0,
@@ -151,6 +153,8 @@
     'Microphylls are typical of Lycopsida.']
 ] },
 { p: 'B1', t: 'Embryology & Palynology', w: 3, pyq: ['IFoS-2023-B1-m06', 'IFoS-2013-B1-m05', 'CSE-2009-B1-m09', 'IFoS-2007-B1-m03', 'CSE-2006-B1-m03', 'CSE-1996-B1-m05', 'CSE-1994-B1-m08', 'CSE-1993-B1-m06', 'CSE-1987-B1-m05', 'CSE-2012-B1-m04', 'IFoS-2003-B1-m06', 'CSE-1999-B1-m02', 'CSE-1986-B1-m04', 'CSE-1995-B1-m05', 'IFoS-2010-B1-m07', 'CSE-2019-B1-m10', 'CSE-2022-B1-m10', 'CSE-2016-B1-m22', 'CSE-2021-B1-m08', 'CSE-2003-B1-m05', 'IFoS-2014-B1-m05', 'CSE-2011-B1-m03', 'IFoS-2005-B1-m04', 'IFoS-2006-B1-m02', 'CSE-2010-B1-m11', 'IFoS-2019-B1-m02', 'IFoS-2012-B1-m06', 'CSE-1997-B1-m04', 'IFoS-2012-B1-m26'], q: [
+  ['The most common type of embryo sac in angiosperms is the:', ['*Polygonum* type — monosporic, 8-nucleate and 7-celled', '*Allium* type', '*Peperomia* type', '*Oenothera* type'], 0,
+    'It occurs in about 70% of studied species.'],
   ['The *Oenothera* type embryo sac is:', ['Monosporic and 4-nucleate', 'Bisporic and 8-nucleate', 'Tetrasporic and 16-nucleate', 'Monosporic and 8-nucleate'], 0,
     'It develops from the micropylar megaspore and has no antipodals.'],
   ['The *Allium* type embryo sac is:', ['Bisporic and 8-nucleate', 'Monosporic and 8-nucleate', 'Tetrasporic and 16-nucleate', 'Monosporic and 4-nucleate'], 0,
@@ -169,10 +173,6 @@
     'Orthotropous: *Polygonum*, *Piper*; circinotropous: *Opuntia*.'],
   ['A crassinucellate ovule has:', ['Several layers of nucellus around the embryo sac', 'A single layer of nucellus', 'No nucellus', 'No integument'], 0,
     'Tenuinucellate ovules, with thin nucellus, are common in Sympetalae.']
-] },
-{ p: 'B1', t: 'Embryology & Palynology', w: 3, pyq: ['IFoS-2023-B1-m06', 'IFoS-2013-B1-m05', 'CSE-2009-B1-m09', 'IFoS-2007-B1-m03', 'CSE-2006-B1-m03', 'CSE-1996-B1-m05', 'CSE-1994-B1-m08', 'CSE-1993-B1-m06', 'CSE-1987-B1-m05', 'CSE-2012-B1-m04', 'IFoS-2003-B1-m06', 'CSE-1999-B1-m02', 'CSE-1986-B1-m04', 'CSE-1995-B1-m05', 'IFoS-2010-B1-m07', 'CSE-2019-B1-m10', 'CSE-2022-B1-m10', 'CSE-2016-B1-m22', 'CSE-2021-B1-m08', 'CSE-2003-B1-m05', 'IFoS-2014-B1-m05', 'CSE-2011-B1-m03', 'IFoS-2005-B1-m04', 'IFoS-2006-B1-m02', 'CSE-2010-B1-m11', 'IFoS-2019-B1-m02', 'IFoS-2012-B1-m06', 'CSE-1997-B1-m04', 'IFoS-2012-B1-m26', 'CSE-2011-B1-m07', 'IFoS-2013-B1-m16', 'IFoS-2013-B1-m20', 'IFoS-2009-B1-m18', 'CSE-1995-B1-m19', 'CSE-1993-B1-m15', 'CSE-1992-B1-m22', 'CSE-1991-B1-m18', 'CSE-1990-B1-m24', 'CSE-1989-B1-m18', 'CSE-1995-B1-m35', 'CSE-1989-B1-m33', 'CSE-1989-B1-m35', 'IFoS-2006-B1-m23', 'CSE-2009-B1-m03'], q: [
-  ['The most common type of embryo sac in angiosperms is the:', ['*Polygonum* type — monosporic, 8-nucleate and 7-celled', '*Allium* type', '*Peperomia* type', '*Oenothera* type'], 0,
-    'It occurs in about 70% of studied species.'],
 ] },
 { p: 'B1', t: 'Embryology & Palynology', w: 3, pyq: ['IFoS-2002-B1-m04', 'CSE-2012-B1-m05', 'CSE-1986-B1-m27', 'CSE-1985-B1-m21', 'CSE-1993-B1-m05', 'IFoS-2011-B1-m01', 'IFoS-2004-B1-m09', 'CSE-1995-B1-m03', 'IFoS-2016-B1-m03', 'CSE-2010-B1-m03', 'IFoS-2021-B1-m16', 'CSE-1998-B1-m16', 'CSE-2011-B1-Q6a'], q: [
   ['From outside inward, the anther wall layers are:', ['Epidermis, endothecium, middle layers, tapetum', 'Tapetum, endothecium, epidermis, middle layers', 'Endothecium, epidermis, tapetum, middle layers', 'Middle layers, tapetum, epidermis, endothecium'], 0,

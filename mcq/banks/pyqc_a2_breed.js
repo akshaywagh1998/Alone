@@ -59,6 +59,8 @@
     'Van der Plank defined the terms; horizontal resistance is more durable.'],
   ['The gene-for-gene concept was proposed by:', ['H. H. Flor (1956), working on flax rust', 'Van der Plank', 'Painter', 'Biffen'], 0,
     'Each resistance gene in the host matches an avirulence gene in the pathogen.'],
+  ['Painter\'s three mechanisms of insect resistance are:', ['Non-preference (antixenosis), antibiosis and tolerance', 'Avoidance, escape and death', 'Mutation, selection and drift', 'Vertical, horizontal and durable'], 0,
+    'Antibiosis harms the insect\'s growth or survival.'],
   ['A drawback of relying on single major-gene resistance is:', ['Breakdown when new pathogen races appear', 'It never works', 'It reduces yield always', 'It cannot be inherited'], 0,
     'Gene pyramiding with markers gives more durable resistance.'],
   ['Systemic acquired resistance is:', ['Whole-plant resistance induced after a local infection, signalled by salicylic acid', 'Resistance inherited from a mutant', 'Resistance from pesticides', 'Resistance only in roots'], 0,

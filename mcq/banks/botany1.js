@@ -188,6 +188,8 @@
     'Sarpagandha (Apocynaceae). *Catharanthus roseus* gives vinblastine and vincristine (anticancer); *Withania* is ashwagandha.'],
   ['Paclitaxel (taxol) is obtained from:', ['*Taxus* (yew) — in India *Taxus wallichiana*', '*Cinchona officinalis*', '*Podophyllum hexandrum*', '*Digitalis purpurea*'], 0,
     'Originally from Pacific yew (*T. brevifolia*) bark. *Podophyllum* gives podophyllotoxin; *Digitalis* gives digoxin (cardiac).'],
+  ['Coir is obtained from the ____ of coconut.', ['Mesocarp', 'Endocarp', 'Epicarp', 'Endosperm'], 0,
+    'Coir is a fruit fibre from the fibrous mesocarp; the hard shell is the endocarp. Jute and flax are bast fibres; cotton is a seed-surface fibre.'],
   ['*Santalum album* (sandalwood) is best described as a:', ['Root hemiparasite', 'Total stem parasite', 'Epiphyte', 'Insectivorous plant'], 0,
     'Sandal forms haustoria on roots of host plants (e.g., *Cajanus*, *Casuarina*) but is photosynthetic. Spike disease (a phytoplasma) is its major threat.'],
   ['Guggul, a gum-resin used in Ayurveda, is obtained from the critically endangered:', ['*Commiphora wightii*', '*Boswellia serrata*', '*Acacia senegal*', '*Pterocarpus santalinus*'], 0,

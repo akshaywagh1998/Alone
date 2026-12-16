@@ -57,6 +57,8 @@
     'They ferment sugars to lactic acid, lowering pH.'],
   ['Fungal α-amylase for starch processing is produced by:', ['*Aspergillus oryzae*', '*Rhizobium*', '*Anabaena*', '*Nostoc*'], 0,
     'Bacterial amylases come from *Bacillus* species.'],
+  ['The cholesterol-lowering statin lovastatin is produced by:', ['*Aspergillus terreus* (and *Monascus purpureus*)', '*Saccharomyces*', '*Trichoderma*', '*Penicillium chrysogenum*'], 0,
+    'Red yeast rice made with *Monascus* contains monacolin K (lovastatin).'],
 ] },
 { p: 'B1', t: 'Microbiology', w: 2, pyq: ['IFoS-2025-B1-Q1d', 'CSE-2011-B1-Q2b', 'IFoS-2018-B1-Q3a', 'CSE-2004-B1-m20', 'CSE-2016-B1-m18', 'CSE-2024-B1-m25'], q: [
   ['Citric acid is produced commercially by fermentation with:', ['*Aspergillus niger*', '*Saccharomyces cerevisiae*', '*Penicillium chrysogenum*', '*Lactobacillus*'], 0,
@@ -65,10 +67,6 @@
 { p: 'B1', t: 'Microbiology', w: 2, pyq: ['IFoS-2025-B1-Q1d', 'CSE-2011-B1-Q2b', 'IFoS-2018-B1-Q3a', 'CSE-2004-B1-m20', 'CSE-2016-B1-m18', 'CSE-2024-B1-m25'], q: [
   ['Streptomycin is obtained from:', ['*Streptomyces griseus*', '*Bacillus subtilis*', '*Penicillium chrysogenum*', '*Aspergillus niger*'], 0,
     'Discovered by Waksman’s group (1943).'],
-] },
-{ p: 'B1', t: 'Microbiology', w: 2, pyq: ['IFoS-2025-B1-Q1d', 'CSE-2011-B1-Q2b', 'CSE-2007-B1-m16', 'CSE-2014-B1-m14', 'CSE-1991-B1-m01', 'CSE-2001-B1-m02', 'CSE-1986-B1-m15'], q: [
-  ['The cholesterol-lowering statin lovastatin is produced by:', ['*Aspergillus terreus* (and *Monascus purpureus*)', '*Saccharomyces*', '*Trichoderma*', '*Penicillium chrysogenum*'], 0,
-    'Red yeast rice made with *Monascus* contains monacolin K (lovastatin).'],
 ] },
 { p: 'B1', t: 'Microbiology', w: 2, pyq: ['IFoS-2025-B1-Q1d', 'CSE-2011-B1-Q2b', 'IFoS-2018-B1-Q3a', 'CSE-2004-B1-m20', 'CSE-2016-B1-m18', 'CSE-2024-B1-m25'], q: [
   ['Microbes suit industrial production because they:', ['Grow fast on cheap substrates, can be genetically improved and give high yields in fermenters', 'Grow only on costly media', 'Cannot be scaled up', 'Need sunlight'], 0,
@@ -206,7 +204,7 @@
   ['*Trichoderma* suppresses plant-pathogenic fungi partly through its:', ['Chitinases and glucanases that digest pathogen cell walls', 'Nitrogen fixation', 'Photosynthesis', 'Toxins that kill crop roots'], 0,
     'Mycoparasitism and competition also contribute.'],
 ] },
-{ p: 'B1', t: 'Fungi & Lichens', w: 2, pyq: ['IFoS-2025-B1-Q4a', 'IFoS-2015-B1-m13', 'CSE-2012-B1-m12', 'IFoS-2009-B1-m24', 'IFoS-2019-B1-m22', 'CSE-1989-B1-m32', 'IFoS-2001-B1-m20', 'CSE-2003-B1-m17', 'CSE-2000-B1-m18', 'CSE-1990-B1-m39', 'IFoS-2015-B1-m15', 'IFoS-2018-B1-Q3a', 'CSE-2004-B1-m20', 'CSE-2016-B1-m18', 'CSE-2024-B1-m25', 'CSE-2007-B1-m16', 'CSE-2014-B1-m14', 'CSE-1991-B1-m01', 'CSE-2001-B1-m02', 'CSE-1986-B1-m15'], q: [
+{ p: 'B1', t: 'Fungi & Lichens', w: 2, pyq: ['IFoS-2025-B1-Q4a', 'IFoS-2015-B1-m13', 'CSE-2012-B1-m12', 'IFoS-2009-B1-m24', 'IFoS-2019-B1-m22', 'CSE-1989-B1-m32', 'IFoS-2001-B1-m20', 'CSE-2003-B1-m17', 'CSE-2000-B1-m18', 'CSE-1990-B1-m39', 'IFoS-2015-B1-m15', 'CSE-2007-B1-m16', 'CSE-2014-B1-m14', 'CSE-1991-B1-m01', 'CSE-2001-B1-m02', 'CSE-1986-B1-m15'], q: [
   ['The immunosuppressant cyclosporin is obtained from the fungus:', ['*Tolypocladium inflatum*', '*Penicillium notatum*', '*Aspergillus flavus*', '*Saccharomyces cerevisiae*'], 0,
     'Used to prevent rejection in organ transplants.'],
 ] },
@@ -241,6 +239,8 @@
     'Recurrent apomixis (from unreduced cells) can repeat each generation.'],
   ['Diploid parthenogenesis, as in *Taraxacum*, arises from:', ['An unreduced egg in an embryo sac formed without meiosis', 'A reduced egg', 'Nucellar cells', 'Pollen'], 0,
     'Diplospory and apospory produce such unreduced embryo sacs.'],
+  ['The "bulbosum method" produces haploid barley through:', ['Elimination of *Hordeum bulbosum* chromosomes after crossing', 'Anther culture', 'Colchicine treatment', 'Irradiation of pollen'], 0,
+    'Wheat × maize crosses give wheat haploids in a similar way.'],
   ['In maize, in-vivo haploids are produced using:', ['Haploid-inducer lines (derived from Stock 6) as the pollen parent', 'Somatic hybridisation', 'Mutation breeding only', 'Grafting'], 0,
     'Haploids are then doubled to give doubled-haploid lines.'],
   ['Pseudogamy in some apomicts means that:', ['Pollination is still needed, usually for endosperm formation, though the embryo is not fertilised', 'Pollen is never produced', 'The embryo forms from pollen', 'Seeds form without any endosperm'], 0,
@@ -251,10 +251,6 @@
     'Androgenesis is development from the male gametophyte (e.g., anther culture).'],
   ['Doubled haploids are valuable in breeding because they:', ['Give completely homozygous lines in one generation', 'Are always sterile', 'Increase heterozygosity', 'Cannot be used in crosses'], 0,
     'They save several generations of selfing.'],
-] },
-{ p: 'B1', t: 'Embryology & Palynology', w: 3, pyq: ['IFoS-2025-B1-Q5a', 'IFoS-2000-B1-m18', 'CSE-1994-B1-m21', 'IFoS-2018-B1-Q5e', 'CSE-2024-B1-m07', 'IFoS-2015-B1-m03', 'CSE-2022-B1-m05', 'CSE-2016-B1-m05', 'CSE-2019-B1-m03', 'IFoS-2022-B1-m26', 'CSE-2017-B1-m19', 'CSE-2015-B1-m27', 'CSE-1994-B1-m36', 'CSE-1996-B1-m34', 'CSE-2021-B1-m15', 'IFoS-2024-B1-m12', 'IFoS-2011-B1-m13', 'CSE-2026-B1-m25', 'CSE-2020-B1-m05', 'CSE-2022-B1-m04', 'CSE-2025-B1-m04', 'CSE-2026-B1-m27', 'CSE-2011-B1-Q2c'], q: [
-  ['The "bulbosum method" produces haploid barley through:', ['Elimination of *Hordeum bulbosum* chromosomes after crossing', 'Anther culture', 'Colchicine treatment', 'Irradiation of pollen'], 0,
-    'Wheat × maize crosses give wheat haploids in a similar way.'],
 ] },
 { p: 'B1', t: 'Embryology & Palynology', w: 3, pyq: ['IFoS-2025-B1-Q5b', 'CSE-2020-B1-m09', 'IFoS-2014-B1-m08', 'CSE-1989-B1-m12'], q: [
   ['Microspores are formed from microspore mother cells by:', ['Meiosis, producing tetrads', 'Mitosis only', 'Fusion', 'Budding'], 0,

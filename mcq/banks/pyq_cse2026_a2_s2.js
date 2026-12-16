@@ -196,6 +196,8 @@
     'In heavy-rainfall areas, planting is done towards the end of the monsoon.'],
   ['Banding the trunk with polythene sheets in December controls mango mealy bug (*Drosicha mangiferae*) by:', ['Stopping nymphs from climbing up the tree', 'Killing adults on leaves', 'Attracting natural enemies', 'Poisoning the roots'], 0,
     'Nymphs hatch in soil in winter and crawl up trunks; summer ploughing exposes eggs.'],
+  ['Mango hoppers damage the crop mainly by:', ['Sucking sap from inflorescences, causing flower drop, and secreting honeydew that leads to sooty mould', 'Boring into the stone', 'Eating the roots', 'Rotting fruits in storage'], 0,
+    'Sprays at the panicle emergence stage are critical.'],
   ['Mango fruit fly (*Bactrocera dorsalis*) is monitored and controlled with traps containing:', ['Methyl eugenol', 'Gossyplure', 'Neem oil only', 'Copper sulphate'], 0,
     'Methyl eugenol attracts male flies; field sanitation of fallen fruit also helps.'],
   ['The mango stone weevil is a major concern for exports because it:', ['Develops inside the stone and is a quarantine pest for importing countries', 'Causes leaf spots', 'Only attacks roots', 'Is a fungus'], 0,
@@ -208,10 +210,6 @@
 { p: 'A2', t: 'Horticulture — Fruits & Vegetables', w: 3, pyq: ['CSE-2026-A2-Q7a', 'CSE-2007-A2-m09', 'IFoS-2000-A2-m08', 'CSE-2020-A2-m07', 'CSE-2001-A2-m10', 'CSE-1995-A2-m06', 'CSE-1991-A2-m10', 'CSE-1989-A2-m16', 'CSE-1991-A2-m08', 'CSE-2012-A2-m09', 'IFoS-2017-A2-Q8a', 'CSE-2001-A2-m16', 'IFoS-2012-A2-m16', 'IFoS-2003-A2-m18', 'CSE-1989-A2-m15', 'CSE-2003-A2-m07', 'CSE-1990-A2-m11', 'IFoS-2011-A2-m17', 'CSE-2001-A2-m11', 'CSE-2004-A2-m08', 'CSE-2000-A2-m19', 'IFoS-2021-A2-m02'], q: [
   ['The conventional spacing for mango orchards is about:', ['10 m × 10 m', '2 m × 2 m', '30 m × 30 m', '1 m × 1 m'], 0,
     'Dwarf varieties like Amrapali can be planted at much closer spacing.'],
-] },
-{ p: 'A2', t: 'Horticulture — Fruits & Vegetables', w: 3, pyq: ['CSE-2026-A2-Q7a', 'CSE-2007-A2-m09', 'IFoS-2000-A2-m08', 'CSE-2020-A2-m07', 'CSE-2001-A2-m10', 'CSE-1995-A2-m06', 'CSE-1991-A2-m10', 'CSE-1989-A2-m16', 'CSE-1991-A2-m08', 'CSE-2012-A2-m09', 'IFoS-2020-A2-m19', 'IFoS-2012-A2-m15', 'IFoS-2010-A2-m12', 'CSE-2002-A2-m07', 'CSE-2000-A2-m20', 'CSE-2017-A2-m11', 'CSE-2007-A2-m06', 'CSE-1999-A2-m05', 'CSE-2013-A2-m09', 'CSE-1999-A2-m07', 'CSE-2011-A2-m29', 'CSE-2001-A2-m27', 'IFoS-2003-A2-m29', 'IFoS-2001-A2-m27'], q: [
-  ['Mango hoppers damage the crop mainly by:', ['Sucking sap from inflorescences, causing flower drop, and secreting honeydew that leads to sooty mould', 'Boring into the stone', 'Eating the roots', 'Rotting fruits in storage'], 0,
-    'Sprays at the panicle emergence stage are critical.'],
 ] },
 { p: 'A2', t: 'Food Security & Nutrition', w: 2, pyq: ['CSE-2026-A2-Q7b', 'CSE-2022-A2-m26', 'CSE-2022-A2-m27', 'CSE-1989-A2-m04', 'CSE-1989-A2-m05'], q: [
   ['According to PLFS 2023–24, about ___ of India’s workforce is employed in agriculture and allied activities.', ['46%', '15%', '70%', '25%'], 0,
@@ -294,14 +292,12 @@
     'Grown in Himachal Pradesh, Kashmir, the Nilgiris, Pune and Bengaluru areas.'],
   ['Support nets are laid in carnation beds to:', ['Keep the tall stems straight', 'Keep birds away', 'Shade the plants', 'Hold irrigation pipes'], 0,
     'Several layers of netting are raised as the crop grows.'],
+  ['For distant markets, standard carnations are harvested at the:', ['"Paint-brush" stage, when petals just show above the calyx', 'Fully open stage', 'Tight green bud stage with no colour', 'Seed-set stage'], 0,
+    'Bud-cut flowers are opened later in solutions.'],
   ['Carnation vase life is improved by pulsing with silver thiosulphate (STS) because carnation is:', ['Highly sensitive to ethylene', 'Insensitive to ethylene', 'A bulbous plant', 'A tropical fruit'], 0,
     'STS blocks ethylene action; sugar and biocides are also used in holding solutions.'],
   ['Carnation belongs to the genus:', ['*Dianthus* (*D. caryophyllus*)', '*Rosa*', '*Gerbera*', '*Chrysanthemum*'], 0,
     'Family Caryophyllaceae.'],
-] },
-{ p: 'A2', t: 'Floriculture & Landscaping', w: 2, pyq: ['CSE-2026-A2-Q8b', 'IFoS-2022-A2-m14', 'IFoS-2020-A2-m20', 'CSE-2012-A2-m10', 'CSE-2011-A2-m11', 'IFoS-2010-A2-m14', 'IFoS-2017-A2-Q5a', 'CSE-2016-A2-m08', 'CSE-2016-A2-m10', 'CSE-2015-A2-m17', 'IFoS-2015-A2-m16', 'CSE-2023-A2-m07', 'CSE-2015-A2-m09', 'CSE-2003-A2-m06', 'CSE-2001-A2-m12', 'IFoS-2003-A2-m14', 'IFoS-2003-A2-m16', 'IFoS-2003-A2-m17', 'CSE-2022-A2-m09', 'CSE-1996-A2-m13', 'CSE-2009-A2-m10', 'CSE-2019-A2-m12', 'CSE-1999-A2-m12', 'IFoS-2021-A2-m27', 'CSE-2020-A2-m28', 'IFoS-2016-A2-m28', 'CSE-2018-A2-m17'], q: [
-  ['For distant markets, standard carnations are harvested at the:', ['"Paint-brush" stage, when petals just show above the calyx', 'Fully open stage', 'Tight green bud stage with no colour', 'Seed-set stage'], 0,
-    'Bud-cut flowers are opened later in solutions.'],
 ] },
 { p: 'A2', t: 'Post-harvest & Food Processing', w: 2, pyq: ['CSE-2026-A2-Q8c', 'CSE-1997-A2-m12', 'CSE-1997-A2-m13', 'CSE-2023-A2-m05'], q: [
   ['PM Kisan SAMPADA Yojana is an umbrella scheme for:', ['Food processing infrastructure such as food parks, cold chains and agro-processing clusters', 'Crop insurance', 'Direct income support', 'Soil health cards'], 0,

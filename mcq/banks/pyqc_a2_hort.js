@@ -9,6 +9,8 @@
     'Tropical Indian types bulb under shorter days.'],
   ['Fruit set in tomato is poor when temperatures exceed about:', ['32 °C', '15 °C', '20 °C', '10 °C'], 0,
     'The optimum is about 21–24 °C.'],
+  ['Arka Rakshak, a tomato hybrid from IIHR, is notable for:', ['Resistance to leaf curl virus, bacterial wilt and early blight', 'Seedlessness', 'Purple colour', 'Long shelf life only'], 0,
+    'Determinate varieties need no staking; indeterminate ones are staked.'],
   ['Cauliflower curds are kept white by:', ['Blanching — tying the inner leaves over the curd', 'Spraying ethephon', 'Full sun exposure', 'Removing leaves'], 0,
     'Snowball types are late, cool-season cauliflowers.'],
   ['"Whiptail" of cauliflower is caused by deficiency of:', ['Molybdenum', 'Boron', 'Zinc', 'Calcium'], 0,
@@ -27,6 +29,10 @@
     'Poovan and Nendran are AAB; Monthan is ABB.'],
   ['Banana is best planted with:', ['Sword suckers or tissue-culture plantlets', 'Water suckers', 'Seeds', 'Leaf cuttings'], 0,
     'Sword suckers have narrow leaves and a strong corm.'],
+  ['Banana bunchy top virus is spread by:', ['The banana aphid *Pentalonia nigronervosa*', 'Whiteflies', 'Mealybugs', 'Nematodes'], 0,
+    'Infected plants have bunched, narrow upright leaves.'],
+  ['Panama wilt of banana is caused by:', ['*Fusarium oxysporum* f. sp. *cubense*', '*Ralstonia solanacearum*', '*Mycosphaerella*', 'A virus'], 0,
+    'Tropical Race 4 threatens Cavendish worldwide.'],
   ['Black sigatoka of banana is caused by:', ['*Mycosphaerella* (*Pseudocercospora*) *fijiensis*', '*Fusarium*', 'Banana bract mosaic virus', '*Erwinia*'], 0,
     'It causes leaf streaks and early leaf death.'],
   ['Bananas suffer chilling injury below about:', ['12 °C', '25 °C', '30 °C', '0 °C only'], 0,
@@ -37,10 +43,6 @@
     'Male trees may bear some fruit after reversal.'],
   ['Papain is obtained from:', ['The latex of unripe papaya fruits', 'Papaya seeds', 'Ripe pulp', 'Leaves only'], 0,
     'Papaya ring spot virus is the major disease, spread by aphids.']
-] },
-{ p: 'A2', t: 'Horticulture — Fruits & Vegetables', w: 2, pyq: ['IFoS-2021-A2-m11', 'IFoS-2020-A2-m17', 'CSE-2024-A2-m10', 'IFoS-2021-A2-m12', 'CSE-2014-A2-m10', 'CSE-1991-A2-m08', 'CSE-2011-A2-m13', 'IFoS-2000-A2-m10', 'CSE-2000-A2-m11', 'CSE-1992-A2-m15', 'CSE-1992-A2-m14', 'CSE-2004-A2-m07', 'IFoS-2000-A2-m13', 'CSE-2003-A2-m04', 'CSE-2013-A2-m11', 'CSE-2000-A2-m17', 'CSE-2000-A2-m16', 'CSE-2001-A2-m09', 'CSE-2015-A2-m10', 'IFoS-2014-A2-m09', 'CSE-2009-A2-m09', 'CSE-2012-A2-m20'], q: [
-  ['Panama wilt of banana is caused by:', ['*Fusarium oxysporum* f. sp. *cubense*', '*Ralstonia solanacearum*', '*Mycosphaerella*', 'A virus'], 0,
-    'Tropical Race 4 threatens Cavendish worldwide.'],
 ] },
 { p: 'A2', t: 'Horticulture — Fruits & Vegetables', w: 3, pyq: ['IFoS-2021-A2-m10', 'CSE-2011-A2-m08', 'CSE-2013-A2-m13', 'CSE-1995-A2-m08', 'CSE-2018-A2-m06', 'IFoS-2004-A2-m15', 'CSE-2025-A2-m07', 'CSE-2016-A2-m09', 'IFoS-2003-A2-m09', 'CSE-1998-A2-m08', 'CSE-2010-A2-m02', 'CSE-1993-A2-m11', 'CSE-2001-A2-m17', 'CSE-2011-A2-m07', 'CSE-1990-A2-m12', 'CSE-2023-A2-m13', 'CSE-1998-A2-m03', 'IFoS-2011-A2-m10', 'IFoS-2006-A2-m09', 'IFoS-2005-A2-m07'], q: [
   ['Fruit plants are usually propagated vegetatively because:', ['Seedlings are not true to type and take longer to bear', 'Seeds never germinate', 'It is cheaper always', 'Vegetative plants never get disease'], 0,
@@ -101,14 +103,12 @@
     'Ashwagandha, isabgol and safed musli are major cultivated medicinals.'],
   ['Sarpagandha (*Rauvolfia serpentina*) is used for:', ['High blood pressure and insomnia, from root alkaloids such as reserpine', 'Malaria', 'Diabetes only', 'Cough'], 0,
     'Wild collection has made it threatened.'],
+  ['Blister blight of tea is caused by:', ['*Exobasidium vexans*', '*Cephaleuros parasiticus*', '*Phytophthora*', '*Colletotrichum*'], 0,
+    'Red rust of tea is caused by the alga *Cephaleuros*.'],
   ['Aromatic plants are distinguished from medicinal plants by:', ['Their essential oils used in perfumes, flavours and aromatherapy', 'Having no chemicals', 'Being always trees', 'Being annual weeds'], 0,
     'Many plants are both.'],
   ['India\'s cashew industry relies partly on:', ['Imported raw cashew nuts from Africa for processing', 'Only domestic nuts', 'Exports of raw nuts', 'Cashew apple only'], 0,
     'India is a top processor and exporter of kernels.']
-] },
-{ p: 'A2', t: 'Plantation, Spice & Medicinal Crops', w: 2, pyq: ['CSE-2022-A2-m10', 'CSE-2011-A2-m12', 'CSE-2006-A2-m09', 'CSE-2009-A2-m07', 'CSE-2017-A2-m09', 'CSE-2011-A2-m10', 'IFoS-2000-A2-m13', 'CSE-2003-A2-m04', 'CSE-2013-A2-m11', 'CSE-2000-A2-m17', 'CSE-2000-A2-m16', 'CSE-2001-A2-m09', 'CSE-2015-A2-m10', 'IFoS-2014-A2-m09', 'CSE-2009-A2-m09', 'CSE-2012-A2-m20'], q: [
-  ['Blister blight of tea is caused by:', ['*Exobasidium vexans*', '*Cephaleuros parasiticus*', '*Phytophthora*', '*Colletotrichum*'], 0,
-    'Red rust of tea is caused by the alga *Cephaleuros*.'],
 ] },
 { p: 'A2', t: 'Horticulture — Fruits & Vegetables', w: 2, pyq: ['CSE-2023-A2-m06', 'CSE-2007-A2-m07', 'CSE-2005-A2-m08', 'CSE-1998-A2-m09', 'CSE-1994-A2-m07', 'CSE-2026-A2-Q7b', 'CSE-2021-A2-m08', 'CSE-2019-A2-m09'], q: [
   ['Guava is valued for growing on:', ['Poor, saline or alkaline soils where many fruits fail', 'Only rich alluvium', 'Waterlogged soils', 'Peat soils'], 0,

@@ -33,6 +33,8 @@
     'The phenotypic and genotypic ratios are the same.'],
   ['The ABO blood groups, where both *Iᴬ* and *Iᴮ* are expressed together, show:', ['Codominance', 'Incomplete dominance', 'Complete dominance', 'Linkage'], 0,
     'Both alleles show fully in the heterozygote.'],
+  ['Mendel’s work was rediscovered in 1900 by:', ['Hugo de Vries, Carl Correns and Erich von Tschermak', 'Morgan, Sturtevant and Bridges', 'Watson and Crick', 'Bateson and Punnett'], 0,
+    'Bateson later coined the word "genetics".'],
   ['A major exception to the law of independent assortment is:', ['Linkage of genes on the same chromosome', 'Dominance', 'Segregation', 'Mutation'], 0,
     'Sutton and Boveri placed Mendel’s factors on chromosomes (1902–03).']
 ] },
@@ -335,6 +337,8 @@
     'NBPGR runs in vitro and cryo gene banks.'],
   ['Recalcitrant seeds are typical of:', ['Large-seeded tropical trees from moist habitats', 'Desert annuals', 'Weeds of cereals', 'Grasses only'], 0,
     'Their seeds are shed moist and germinate quickly.'],
+  ['The Svalbard Global Seed Vault stores:', ['Duplicate samples of orthodox seeds', 'Recalcitrant seeds', 'Live plants', 'Pollen only'], 0,
+    'It is kept at about −18 °C inside permafrost.']
 ] },
 { p: 'A2', t: 'Crop Physiology & Growth Regulators', w: 3, pyq: ['IFoS-2018-A2-Q4d', 'CSE-1989-A2-m23', 'CSE-1997-A2-m15', 'CSE-1989-A2-m21', 'CSE-1995-A2-m12', 'CSE-1991-A2-m14'], q: [
   ['The yield components of wheat are:', ['Productive ears per m², grains per ear and 1,000-grain weight', 'Plant height and leaf colour', 'Root length and nodules', 'Pods per plant and oil content'], 0,

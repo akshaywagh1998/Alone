@@ -71,6 +71,8 @@
     'T. O. Diener discovered the first, potato spindle tuber viroid (PSTVd), in 1971.'],
   ['Potato spindle tuber disease produces:', ['Elongated, spindle-shaped tubers with prominent eyes and erect, stunted foliage', 'Black hearts in tubers', 'White powdery leaves', 'Galls on roots'], 0,
     'It spreads by contact, cutting knives, seed tubers and true seed.'],
+  ['Banana bunchy top disease is spread by:', ['The banana aphid *Pentalonia nigronervosa* and infected suckers', 'Whiteflies', 'Leafhoppers', 'Soil nematodes'], 0,
+    'Leaves become narrow, erect and bunched, with dark green "Morse code" streaks; uproot infected clumps.'],
   ['Cauliflower mosaic virus, type member of caulimoviruses, is notable because:', ['It has double-stranded DNA, replicates via reverse transcription, and its 35S promoter is used in plant transgenics', 'It is a single-stranded RNA virus spread by seed', 'It is a viroid', 'It infects only bacteria'], 0,
     'It is transmitted by aphids.'],
   ['Phytoplasmas (once called mycoplasma-like organisms) are:', ['Wall-less prokaryotes living in phloem, spread by leafhoppers and sensitive to tetracycline', 'Viruses with protein coats', 'Fungi in the xylem', 'Nematodes'], 0,
@@ -85,10 +87,6 @@
     'They are naturally transmitted by vectors, seed, pollen, vegetative propagation and contact.'],
   ['Symptoms typical of virus diseases are:', ['Mosaic, mottling, vein clearing, leaf curl, ring spots and stunting, with no visible signs of the pathogen', 'White powdery growth on leaves', 'Rust pustules', 'Bacterial ooze'], 0,
     'Fungi and bacteria often show signs such as spores, mycelium or ooze.']
-] },
-{ p: 'A2', t: 'Crop Diseases & Nematodes', w: 2, pyq: ['CSE-2011-A2-m25', 'CSE-2011-A2-m26', 'CSE-1995-A2-m21', 'CSE-1989-A2-m13', 'CSE-1991-A2-m03', 'IFoS-2012-A2-m25', 'CSE-1991-A2-m06', 'IFoS-2021-A2-m13', 'IFoS-2021-A2-m11', 'IFoS-2020-A2-m17', 'CSE-2024-A2-m10', 'IFoS-2021-A2-m12', 'CSE-2014-A2-m10', 'CSE-1991-A2-m08', 'CSE-2011-A2-m13', 'IFoS-2000-A2-m10', 'CSE-2000-A2-m11', 'CSE-1992-A2-m15', 'CSE-1992-A2-m14', 'CSE-2004-A2-m07'], q: [
-  ['Banana bunchy top disease is spread by:', ['The banana aphid *Pentalonia nigronervosa* and infected suckers', 'Whiteflies', 'Leafhoppers', 'Soil nematodes'], 0,
-    'Leaves become narrow, erect and bunched, with dark green "Morse code" streaks; uproot infected clumps.'],
 ] },
 { p: 'A2', t: 'Crop Diseases & Nematodes', w: 3, pyq: ['CSE-2016-A2-m25', 'CSE-2014-A2-m25', 'CSE-2004-A2-m06', 'CSE-2009-A2-m11', 'CSE-2023-A2-m23', 'IFoS-2012-A2-m26', 'CSE-1993-A2-m34', 'IFoS-2002-A2-m17', 'CSE-1993-A2-m38', 'CSE-1990-A2-m32', 'IFoS-2005-A2-m30'], q: [
   ['A plant disease epidemic (epiphytotic) is:', ['A sudden, widespread increase of a disease in a host population over a large area', 'A disease always present at low levels in an area', 'A disease of a single plant', 'A disease caused only by viruses'], 0,
@@ -213,9 +211,13 @@
     'Control the insects and spray starch (about 2%), which peels off with the mould.'],
   ['Guava wilt is caused by soil-borne fungi such as:', ['*Fusarium oxysporum* f. sp. *psidii*', '*Puccinia psidii*', '*Erysiphe*', 'A virus'], 0,
     'Remove affected trees, improve drainage, apply organic amendments and use tolerant rootstocks.'],
+  ['Blister blight of tea is caused by:', ['*Exobasidium vexans*, favoured by cool, cloudy, wet monsoon weather', '*Cephaleuros*', '*Colletotrichum*', 'A bacterium'], 0,
+    'Translucent spots on young leaves become blisters; copper fungicides at short intervals control it.'],
   ['Red rust of tea is caused by:', ['A parasitic green alga, *Cephaleuros*', 'A rust fungus', 'A bacterium', 'A virus'], 0,
     'It attacks weak bushes; improving plant vigour and copper sprays help.'],
   ['Apple scab (*Venturia inaequalis*) starts each spring from:', ['Ascospores released from infected fallen leaves', 'Infected seeds', 'Insects', 'Soil nematodes'], 0,
     'Mills\' table predicts infection from leaf wetness and temperature; urea spray on fallen leaves speeds their decay.'],
+  ['Panama wilt of banana is caused by:', ['*Fusarium oxysporum* f. sp. *cubense*', '*Ralstonia solanacearum* only', 'Banana bunchy top virus', '*Mycosphaerella musicola*'], 0,
+    'Tropical race 4 (TR4) threatens Cavendish bananas; *Mycosphaerella* causes Sigatoka leaf spot.']
 ] }
 );

@@ -141,6 +141,8 @@
     'Button: *Agaricus*; oyster: *Pleurotus*; milky: *Calocybe*.'],
   ['A fungus used widely as a biocontrol agent against soil-borne pathogens is:', ['*Trichoderma*', '*Puccinia*', '*Ustilago*', '*Claviceps*'], 0,
     '*Beauveria* and *Metarhizium* are used against insects.'],
+  ['Lovastatin, a cholesterol-lowering drug, is from:', ['*Aspergillus terreus*', '*Saccharomyces*', '*Penicillium notatum*', '*Mucor*'], 0,
+    'Statins inhibit HMG-CoA reductase.'],
   ['Gibberellins were first found in the fungus:', ['*Gibberella fujikuroi*, causing bakanae of rice', '*Fusarium oxysporum*, causing wilt', '*Penicillium*', '*Pythium*'], 0,
     'Infected seedlings grow abnormally tall.'],
   ['Blue cheese gets its flavour from:', ['*Penicillium roquefortii*', '*Aspergillus flavus*', '*Rhizopus*', '*Saccharomyces*'], 0,

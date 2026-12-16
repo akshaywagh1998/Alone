@@ -251,14 +251,12 @@
     'The gas escapes largely through the rice plant’s aerenchyma.'],
   ['The largest source of methane in Indian agriculture is:', ['Enteric fermentation in ruminant livestock', 'Tractors', 'Pesticides', 'Irrigation pumps'], 0,
     'Rice cultivation is the second largest.'],
+  ['Alternate wetting and drying (AWD) in rice mainly reduces:', ['Methane emissions and water use', 'Yield', 'Nitrogen uptake', 'Grain quality'], 0,
+    'Direct-seeded rice also cuts methane emissions.'],
   ['Neem-coated urea reduces greenhouse emissions by:', ['Slowing nitrification, which lowers N₂O and nitrate losses', 'Releasing methane', 'Increasing volatilisation', 'Killing earthworms'], 0,
     'All urea in India has been neem-coated since 2015.'],
   ['The greenhouse gas with the highest global warming potential listed under the Kyoto Protocol is:', ['Sulphur hexafluoride (SF₆)', 'Methane', 'Carbon dioxide', 'Nitrous oxide'], 0,
     'It is used as an insulator in electrical switchgear.']
-] },
-{ p: 'A1', t: 'Environment, Organic & Natural Farming', w: 3, pyq: ['IFoS-2018-A1-Q3c', 'IFoS-2022-A1-m03', 'CSE-2018-A1-m01', 'IFoS-2016-A1-m03', 'CSE-2014-A1-m07', 'IFoS-2014-A1-m02', 'IFoS-2013-A1-m01', 'IFoS-2011-A1-m01', 'CSE-2021-A1-m02', 'CSE-2013-A1-m05', 'CSE-2019-A1-m02', 'CSE-2014-A1-m02', 'CSE-2019-A1-m13', 'IFoS-2016-A1-m12', 'IFoS-2005-A1-m07', 'IFoS-2004-A1-m05', 'CSE-1990-A1-m05', 'IFoS-2012-A1-m22', 'CSE-2017-A1-m07', 'CSE-2018-A1-m06', 'CSE-1989-A1-m14', 'CSE-1996-A1-m10', 'CSE-1996-A1-m09', 'CSE-1991-A1-m12', 'IFoS-2019-A1-m20'], q: [
-  ['Alternate wetting and drying (AWD) in rice mainly reduces:', ['Methane emissions and water use', 'Yield', 'Nitrogen uptake', 'Grain quality'], 0,
-    'Direct-seeded rice also cuts methane emissions.'],
 ] },
 { p: 'A1', t: 'Weed Science', w: 2, pyq: 'IFoS-2018-A1-Q3d', q: [
   ['Water hyacinth (*Eichhornia crassipes*) is a:', ['Free-floating aquatic weed', 'Submerged weed', 'Marginal grass', 'Terrestrial parasite'], 0,

@@ -45,6 +45,8 @@
     'Poor structure later hurts wheat root growth.'],
 ] },
 { p: 'A1', t: 'Crop Production', w: 3, pyq: ['CSE-2020-A1-m12', 'IFoS-2014-A1-m08', 'CSE-2001-A1-m08', 'CSE-2022-A1-m08', 'IFoS-2012-A1-m02', 'IFoS-2009-A1-m03', 'CSE-2002-A1-m03', 'CSE-2014-A1-m11', 'CSE-2010-A1-m08', 'CSE-2008-A1-m06', 'CSE-2001-A1-m06'], q: [
+  ['The rice–wheat cropping system of the Indo-Gangetic plains covers in India about:', ['10 million hectares', '1 million hectares', '50 million hectares', '100 million hectares'], 0,
+    'About 13.5 Mha across South Asia; it is central to food security.'],
   ['A major problem of the rice–wheat system is:', ['Falling groundwater tables and declining factor productivity', 'Too little rice straw', 'Excess soil organic matter', 'Low labour use'], 0,
     'Others: residue burning, zinc deficiency, herbicide-resistant *Phalaris minor*.'],
   ['Late planting of wheat after rice reduces yield mainly because:', ['High temperatures during grain filling shorten the season', 'Days become shorter', 'Rainfall rises', 'Soil becomes acidic'], 0,

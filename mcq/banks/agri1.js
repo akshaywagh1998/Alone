@@ -13,6 +13,8 @@
     'About 10 million ha in India. Problems: falling water tables, residue burning, *Phalaris minor*, soil health decline — hence calls for diversification.'],
 ] },
 { p: 'A1', t: 'Crop Production', w: 3, q: [
+  ['For wheat, the most critical stage for irrigation is:', ['Crown root initiation (about 20–25 days after sowing)', 'Tillering', 'Milk stage', 'Dough stage'], 0,
+    'Missing the CRI irrigation cuts yield the most. Other critical stages: jointing, flowering, milk and dough.'],
   ['ICRISAT, which works on sorghum, pearl millet, chickpea, pigeonpea and groundnut, is at:', ['Patancheru, Hyderabad', 'Los Baños, Philippines', 'Ibadan, Nigeria', 'Texcoco, Mexico'], 0,
     'IRRI is at Los Baños; IITA at Ibadan; CIMMYT (maize and wheat) at Texcoco, Mexico.'],
   ['Geocarpy — pods developing underground after "pegging" — is seen in:', ['Groundnut', 'Soybean', 'Chickpea', 'Mustard'], 0,
@@ -43,6 +45,8 @@
     'Little profile development. Khadar (new alluvium) and bhangar (old alluvium).'],
   ['Among these clay minerals, the highest cation exchange capacity is shown by:', ['Montmorillonite', 'Kaolinite', 'Illite', 'Chlorite'], 0,
     'CEC (cmol/kg): montmorillonite 80–120 (expanding 2:1); illite 10–40 (K fixes the layers); chlorite 10–40; kaolinite 3–15 (1:1, non-expanding). Vermiculite is higher still (100–150).'],
+  ['The C : N ratio of stable soil humus is about:', ['10 : 1', '40 : 1', '80 : 1', '1 : 1'], 0,
+    'Materials with C:N above ~30 (straw 80:1, sawdust 400:1) immobilise soil N during decomposition.'],
   ['The Soil Health Card scheme was launched in 2015 at:', ['Suratgarh, Rajasthan', 'Pusa, New Delhi', 'Anand, Gujarat', 'Ludhiana, Punjab'], 0,
     'Cards report 12 parameters: N, P, K, S, Zn, Fe, Cu, Mn, B, pH, EC and organic carbon, with fertiliser advice.'],
 ] },
@@ -69,6 +73,8 @@
     'Wischmeier and Smith. R = rainfall erosivity; LS = slope length and steepness; C = cover management; P = conservation practice.'],
   ['The Central Soil Salinity Research Institute (CSSRI) is located at:', ['Karnal', 'Jodhpur', 'Dehradun', 'Bhopal'], 0,
     'CAZRI is at Jodhpur; the Indian Institute of Soil and Water Conservation at Dehradun; the Indian Institute of Soil Science at Bhopal.'],
+  ['Bio-drainage uses:', ['Fast-transpiring trees such as *Eucalyptus* to lower a high water table', 'Subsurface drain pipes', 'Earthworms to improve porosity', 'Microbes to break down salts'], 0,
+    'Used in canal-command waterlogged areas (e.g., IGNP Rajasthan). Trees are planted in strips along canals.'],
   ['The order of water-erosion stages as severity increases is:', ['Splash → sheet → rill → gully', 'Gully → rill → sheet → splash', 'Rill → splash → gully → sheet', 'Sheet → gully → splash → rill'], 0,
     'Gullies on a large scale form ravines (e.g., Chambal). Controlled with check dams, gully plugs and vegetation.'],
   ['Shelterbelts and windbreaks are mainly used to control:', ['Wind erosion and desiccation in arid areas', 'Waterlogging', 'Soil acidity', 'Salinity by leaching'], 0,
@@ -85,6 +91,8 @@
     'RSC = (CO₃²⁻ + HCO₃⁻) − (Ca²⁺ + Mg²⁺). Below 1.25 safe; 1.25–2.5 marginal. Sodium adsorption ratio (SAR) is the other sodicity index.'],
   ['The highest field application efficiency is usually achieved with:', ['Drip irrigation', 'Sprinkler irrigation', 'Border flooding', 'Furrow irrigation'], 0,
     'Drip ≈ 90% or more, sprinkler ≈ 70–80%, surface methods ≈ 40–60%. Drip also allows fertigation.'],
+  ['Alternate wetting and drying (AWD) in rice:', ['Saves water and reduces methane emissions without major yield loss', 'Increases methane emissions', 'Requires continuous submergence', 'Is used only in upland rice'], 0,
+    'A field water tube shows when water drops about 15 cm below the surface; then re-flood. Keep flooding at flowering.'],
 ] },
 { p: 'A1', t: 'Dryland Farming & Watershed Management', w: 2, q: [
   ['"Dry farming" refers to crop production in areas receiving annual rainfall of:', ['Less than 750 mm', '750–1150 mm', 'More than 1150 mm', 'Less than 250 mm only'], 0,
@@ -133,7 +141,11 @@
 { p: 'A1', t: 'Environment, Organic & Natural Farming', w: 2, q: [
   ['Zero Budget Natural Farming, based on Jeevamrutha and Beejamrutha, was popularised by:', ['Subhash Palekar', 'Masanobu Fukuoka', 'Albert Howard', 'Rudolf Steiner'], 0,
     'A National Mission on Natural Farming was approved in 2024. Fukuoka wrote *The One-Straw Revolution*; Howard developed Indore composting; Steiner founded biodynamic farming.'],
+  ['The earthworm most used for vermicomposting is:', ['*Eisenia fetida*', '*Pheretima posthuma*', '*Lumbricus terrestris*', '*Megascolex* sp.'], 0,
+    'An epigeic (surface-dwelling) red worm; *Eudrilus eugeniae* is also used. *Pheretima* and *Lumbricus* live deeper in soil.'],
   ['The "4 per 1000" initiative (COP21, 2015) aims to:', ['Raise soil organic carbon stocks by 0.4% a year', 'Cut fertiliser use by 4 kg per 1,000 kg of grain', 'Plant 4 trees per 1,000 m²', 'Reduce methane by 4% per decade'], 0,
     'Increasing soil carbon could offset a large share of annual CO₂ emissions and improve soil health and food security.'],
+  ['The PUSA decomposer, developed by IARI to curb stubble burning, is a:', ['Microbial (fungal) consortium that speeds up in-situ decomposition of paddy straw', 'Machine that bales straw', 'Chemical defoliant', 'Seed drill for wheat'], 0,
+    'Machines such as the Happy Seeder and Super Seeder sow wheat through residue without burning.'],
 ] }
 );

@@ -151,6 +151,8 @@
     'Harvesting at the right stage and recutting stems help.'],
   ['Recutting flower stems under water helps because it:', ['Removes air bubbles (embolism) that block water uptake', 'Adds nutrients', 'Kills ethylene', 'Changes flower colour'], 0,
     'A slanting cut also increases the uptake area.'],
+  ['Standard carnations for distant markets are harvested at the:', ['"Paint-brush" stage, when petals just show colour', 'Fully open stage', 'Seed stage', 'Tight green bud with no colour'], 0,
+    'Roses are cut at the tight bud stage; gladiolus when one to two basal florets show colour.'],
   ['Pre-harvest growing conditions affect vase life because:', ['Light, nutrition (especially calcium) and water supply determine stored sugars and tissue strength', 'They have no effect', 'Only post-harvest handling matters', 'Only flower colour matters'], 0,
     'Excess nitrogen gives soft stems with poor keeping quality.'],
   ['A flower relatively less sensitive to ethylene is:', ['Chrysanthemum', 'Carnation', 'Orchid', 'Sweet pea'], 0,

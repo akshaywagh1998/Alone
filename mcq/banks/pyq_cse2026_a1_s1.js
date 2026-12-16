@@ -296,6 +296,8 @@
 { p: 'A1', t: 'Soil Fertility, Fertilisers & INM', w: 3, pyq: 'CSE-2026-A1-Q4c', q: [
   ['A main reason available P rises when soils are flooded is:', ['Reduction of ferric phosphates to more soluble ferrous forms', 'Loss of phosphorus to the air', 'Increase in soil oxygen', 'Formation of calcium phosphate'], 0,
     'Under anaerobic conditions Fe³⁺ is reduced to Fe²⁺, releasing phosphate bound to iron (e.g., strengite).'],
+  ['After submergence, the pH of both acid and alkaline soils tends to move towards:', ['Neutral (about 6.5–7)', 'pH 4', 'pH 10', 'It never changes'], 0,
+    'Acid soils rise (reduction consumes H⁺); alkaline soils fall (CO₂ build-up). Near-neutral pH favours P availability.'],
   ['Occluded phosphorus becomes available on flooding because:', ['The iron-oxide coatings enclosing it are reduced and dissolved', 'Microbes fix it from the air', 'It is converted into nitrate', 'Rice roots secrete phosphorus'], 0,
     'Occluded P is locked inside Fe oxide coatings and is normally unavailable.'],
   ['In calcareous soils, flooding increases P availability partly because:', ['Accumulating CO₂ lowers pH and dissolves calcium phosphates', 'Calcium is washed away completely', 'Soil temperature rises above 50 °C', 'Oxygen increases'], 0,
@@ -312,9 +314,5 @@
     'Freshly formed amorphous Fe oxides have very high P-sorption capacity.'],
   ['The thin surface layer of a flooded soil that stays oxidised is typically:', ['A few millimetres to about 1 cm thick', 'About 1 metre thick', 'The entire plough layer', 'Absent in all flooded soils'], 0,
     'Oxygen diffusing from floodwater keeps Fe³⁺ there, while the layer below is reduced.'],
-] },
-{ p: 'A1', t: 'Soil Fertility, Fertilisers & INM', w: 3, pyq: ['CSE-2026-A1-Q4c', 'CSE-2022-A1-m24', 'IFoS-2020-A1-m27', 'CSE-2015-A1-m21', 'CSE-2017-A1-m16', 'IFoS-2004-A1-m12', 'CSE-2003-A1-m09', 'CSE-1995-A1-m14', 'CSE-1998-A1-m12', 'CSE-2015-A1-m16', 'CSE-1992-A1-m11', 'IFoS-2019-A1-m01'], q: [
-  ['After submergence, the pH of both acid and alkaline soils tends to move towards:', ['Neutral (about 6.5–7)', 'pH 4', 'pH 10', 'It never changes'], 0,
-    'Acid soils rise (reduction consumes H⁺); alkaline soils fall (CO₂ build-up). Near-neutral pH favours P availability.'],
 ] }
 );

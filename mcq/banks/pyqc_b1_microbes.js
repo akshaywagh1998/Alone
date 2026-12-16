@@ -133,6 +133,8 @@
     'It is corrected with zinc sulphate.']
 ] },
 { p: 'B1', t: 'Plant Pathology', w: 3, pyq: ['IFoS-2023-B1-m18', 'CSE-2020-B1-m21', 'IFoS-2019-B1-m23', 'CSE-1998-B1-m23', 'CSE-1997-B1-m17', 'CSE-1996-B1-m29', 'CSE-1993-B1-m24', 'CSE-1990-B1-m42', 'CSE-1998-B1-m22', 'CSE-1997-B1-m18', 'CSE-1991-B1-m32', 'CSE-2025-B1-m23', 'IFoS-2021-B1-m26', 'IFoS-2012-B1-m23'], q: [
+  ['Late blight of potato is caused by:', ['*Phytophthora infestans*', '*Alternaria solani*', '*Synchytrium endobioticum*', '*Ralstonia solanacearum*'], 0,
+    'It caused the Irish famine of 1845–47.'],
   ['Late blight spreads fastest in:', ['Cool, humid, cloudy weather', 'Hot, dry weather', 'Frost', 'Drought'], 0,
     'White downy growth appears on the lower leaf surface; tubers also rot. Mancozeb and metalaxyl are used.'],
   ['Early blight of potato is caused by:', ['*Alternaria solani*', '*Phytophthora infestans*', '*Streptomyces scabies*', '*Fusarium*'], 0,
@@ -151,10 +153,6 @@
     'Leaf-miner control also helps.'],
   ['Common scab of potato is caused by:', ['*Streptomyces scabies*', '*Alternaria solani*', '*Phytophthora*', '*Pythium*'], 0,
     'It is worse in dry, alkaline soils.']
-] },
-{ p: 'B1', t: 'Plant Pathology', w: 3, pyq: ['IFoS-2023-B1-m18', 'CSE-2020-B1-m21', 'IFoS-2019-B1-m23', 'CSE-1998-B1-m23', 'CSE-1997-B1-m17', 'CSE-1996-B1-m29', 'CSE-1993-B1-m24', 'CSE-1990-B1-m42', 'CSE-1998-B1-m22', 'CSE-1997-B1-m18', 'CSE-1991-B1-m32', 'CSE-2025-B1-m23', 'IFoS-2021-B1-m26', 'IFoS-2012-B1-m23', 'CSE-2011-B1-m07', 'IFoS-2013-B1-m16', 'IFoS-2013-B1-m20', 'IFoS-2009-B1-m18', 'CSE-1995-B1-m19', 'CSE-1993-B1-m15', 'CSE-1992-B1-m22', 'CSE-1991-B1-m18', 'CSE-1990-B1-m24', 'CSE-1989-B1-m18', 'CSE-1995-B1-m35', 'CSE-1989-B1-m33', 'CSE-1989-B1-m35', 'IFoS-2006-B1-m23', 'CSE-2009-B1-m03'], q: [
-  ['Late blight of potato is caused by:', ['*Phytophthora infestans*', '*Alternaria solani*', '*Synchytrium endobioticum*', '*Ralstonia solanacearum*'], 0,
-    'It caused the Irish famine of 1845–47.'],
 ] },
 { p: 'B1', t: 'Plant Pathology', w: 2, pyq: ['IFoS-2015-B1-m18', 'CSE-1996-B1-m28', 'CSE-1994-B1-m31', 'CSE-1990-B1-m40', 'CSE-2018-B1-m24', 'CSE-2013-B1-m17', 'CSE-2003-B1-m19', 'CSE-1992-B1-m29', 'CSE-2019-B1-m23', 'CSE-2013-B1-m18', 'CSE-1992-B1-m30', 'CSE-1990-B1-m44', 'IFoS-2023-B1-m21', 'IFoS-2004-B1-m15'], q: [
   ['Tundu (yellow ear rot) of wheat results from:', ['The bacterium *Rathayibacter tritici* carried by the nematode *Anguina tritici*', 'A rust fungus', 'A virus', 'Zinc deficiency'], 0,

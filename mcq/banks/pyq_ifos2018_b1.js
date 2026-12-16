@@ -93,6 +93,8 @@
 { p: 'B1', t: 'Gymnosperms', w: 2, pyq: ['IFoS-2018-B1-Q1e', 'CSE-2014-B1-m20', 'IFoS-2013-B1-m31', 'IFoS-2011-B1-m24', 'IFoS-2005-B1-m23', 'IFoS-2003-B1-m20', 'IFoS-2024-B1-m17'], q: [
   ['Coralloid roots are found in:', ['*Cycas*', '*Pinus*', '*Gnetum*', '*Ephedra*'], 0,
     'They occur in all cycads, including *Zamia* and *Encephalartos*.'],
+  ['Coralloid roots harbour:', ['Cyanobacteria such as *Anabaena* and *Nostoc*', '*Rhizobium*', '*Frankia*', 'Ectomycorrhizal fungi'], 0,
+    '*Frankia* forms nodules in *Casuarina* and *Alnus*.'],
   ['Coralloid roots grow:', ['Upwards towards the soil surface (apogeotropic)', 'Deep down (positively geotropic)', 'Horizontally at great depth', 'From the stem as aerial roots'], 0,
     'Growing near the surface gives the cyanobiont access to light and air.'],
   ['Their branching pattern is:', ['Repeatedly dichotomous, giving a coral-like cluster', 'Racemose', 'Absent', 'Whorled'], 0,
@@ -109,10 +111,6 @@
     'Precoralloid roots become coralloid once the cyanobiont invades.'],
   ['Coralloid roots lack:', ['Root hairs', 'A cortex', 'Vascular tissue', 'An epidermis'], 0,
     'They are specialised for symbiosis, not absorption.']
-] },
-{ p: 'B1', t: 'Gymnosperms', w: 2, pyq: ['IFoS-2018-B1-Q1e', 'CSE-2014-B1-m20', 'IFoS-2013-B1-m31', 'IFoS-2011-B1-m24', 'IFoS-2005-B1-m23', 'IFoS-2003-B1-m20', 'IFoS-2024-B1-m17', 'CSE-2011-B1-m07', 'IFoS-2013-B1-m16', 'IFoS-2013-B1-m20', 'IFoS-2009-B1-m18', 'CSE-1995-B1-m19', 'CSE-1993-B1-m15', 'CSE-1992-B1-m22', 'CSE-1991-B1-m18', 'CSE-1990-B1-m24', 'CSE-1989-B1-m18', 'CSE-1995-B1-m35', 'CSE-1989-B1-m33', 'CSE-1989-B1-m35', 'IFoS-2006-B1-m23', 'CSE-2009-B1-m03'], q: [
-  ['Coralloid roots harbour:', ['Cyanobacteria such as *Anabaena* and *Nostoc*', '*Rhizobium*', '*Frankia*', 'Ectomycorrhizal fungi'], 0,
-    '*Frankia* forms nodules in *Casuarina* and *Alnus*.'],
 ] },
 { p: 'B1', t: 'Plant Pathology', w: 3, pyq: ['IFoS-2018-B1-Q2a', 'CSE-2012-B1-m14', 'IFoS-2022-B1-m21', 'CSE-2021-B1-m23', 'CSE-2015-B1-m20', 'CSE-1993-B1-m28', 'IFoS-2016-B1-Q5a'], q: [
   ['Loose smut of wheat is caused by:', ['*Ustilago segetum* var. *tritici* (*U. nuda tritici*)', '*Tilletia caries*', '*Ustilago hordei*', '*Urocystis agropyri*'], 0,
@@ -183,6 +181,8 @@
 { p: 'B1', t: 'Microbiology', w: 2, pyq: ['IFoS-2018-B1-Q3a', 'CSE-2004-B1-m20', 'CSE-2016-B1-m18', 'CSE-2024-B1-m25'], q: [
   ['Recombinant human insulin (1982) was first produced commercially in:', ['*Escherichia coli*', '*Bacillus thuringiensis*', '*Aspergillus niger*', 'Plant cells'], 0,
     'The A and B chains were made separately and then joined.'],
+  ['Cyclosporin A, an immunosuppressant used in organ transplants, comes from the fungus:', ['*Tolypocladium inflatum*', '*Monascus purpureus*', '*Aspergillus niger*', '*Rhizopus*'], 0,
+    'It prevents rejection by suppressing T-cells.'],
   ['Cholesterol-lowering statins were first obtained from:', ['Fungi such as *Monascus purpureus* and *Aspergillus terreus*', '*Streptococcus*', '*Escherichia coli*', 'Yeast'], 0,
     'Lovastatin inhibits HMG-CoA reductase.'],
   ['Streptokinase, used to dissolve blood clots, is produced by:', ['*Streptococcus*', '*Streptomyces*', '*Penicillium*', '*Trichoderma*'], 0,
@@ -407,6 +407,8 @@
     'At this stage the microspore can still switch to embryogenic growth.'],
   ['Gynogenic haploids are obtained by culturing:', ['Unfertilised ovaries or ovules', 'Anthers', 'Root tips', 'Leaves'], 0,
     'This is used in onion and sugar beet.'],
+  ['The "bulbosum method" for haploid barley works by:', ['Elimination of *Hordeum bulbosum* chromosomes after crossing with *H. vulgare*', 'Anther culture', 'Colchicine treatment', 'Irradiated pollen'], 0,
+    'Wheat × maize crosses give wheat haploids in the same way.'],
   ['Haploids are useful in mutation studies because:', ['Recessive mutations show immediately, with no dominant allele to mask them', 'They are larger', 'They are more fertile', 'They are polyploid'], 0,
     'Selection for recessive traits is quick.'],
   ['A major problem in anther culture of cereals (rice, wheat, barley) is:', ['A high proportion of albino plantlets', 'Too many green plants', 'Polyploidy only', 'No response at all'], 0,

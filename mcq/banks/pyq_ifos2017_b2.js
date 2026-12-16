@@ -53,6 +53,8 @@
     'This is why they are sometimes called selfish chromosomes.'],
   ['In maize, B chromosomes accumulate because:', ['They undergo non-disjunction at the second pollen mitosis, and the sperm carrying them preferentially fertilises the egg', 'They are lost at meiosis', 'They are needed for fertility', 'They are carried by chloroplasts'], 0,
     'This combination is their drive mechanism.'],
+  ['Large numbers of B chromosomes usually:', ['Reduce vigour and fertility', 'Increase yield', 'Have no effect at all', 'Make plants polyploid'], 0,
+    'A few Bs are usually harmless.'],
   ['The number of B chromosomes:', ['Varies between individuals of the same population', 'Is fixed in a species', 'Is always two', 'Is always zero in plants'], 0,
     'Some cells or tissues may lack them.'],
   ['In maize genetics, B–A translocations have been used to:', ['Locate genes on particular chromosome arms', 'Make hybrids', 'Produce haploids only', 'Control pests'], 0,
@@ -151,8 +153,12 @@
     'Cech worked on self-splicing *Tetrahymena* rRNA; Altman on RNase P.'],
   ['The peptidyl transferase activity of the ribosome is carried out by:', ['The large-subunit rRNA (23S in bacteria)', 'A ribosomal protein', 'tRNA', 'mRNA'], 0,
     'This makes the ribosome itself a ribozyme.'],
+  ['The Miller–Urey experiment (1953) showed that:', ['Amino acids can form from simple gases in a simulated early atmosphere', 'DNA can replicate without enzymes', 'Cells arise spontaneously', 'RNA is unstable'], 0,
+    'Energy was supplied by electric sparks.'],
   ['Evidence that RNA came before DNA includes the fact that:', ['Deoxyribonucleotides are made from ribonucleotides by ribonucleotide reductase', 'DNA is less stable', 'RNA has thymine', 'DNA makes RNA without enzymes'], 0,
     'The building blocks of DNA are made from those of RNA.'],
+  ['DNA replaced RNA as the main genetic material because DNA is:', ['More stable — no 2′-OH, and thymine allows repair of cytosine deamination', 'More catalytic', 'Single-stranded', 'Shorter'], 0,
+    'Stable storage allowed genomes to grow larger.'],
   ['Viroids, which may be relics of the RNA world, are:', ['Small, circular, non-coding RNAs that infect plants without any protein coat', 'DNA viruses', 'Bacteria', 'Prions'], 0,
     'Diener described potato spindle tuber viroid in 1971.'],
   ['Coenzymes such as ATP, NAD⁺, FAD and coenzyme A contain ribonucleotides. They are seen as:', ['Molecular fossils of an RNA-based metabolism', 'Recent inventions', 'Proteins', 'Lipids'], 0,
@@ -161,10 +167,6 @@
     'It shows that information can flow from RNA to DNA.'],
   ['Spiegelman’s experiments with Qβ replicase showed that:', ['RNA molecules can evolve in a test tube under selection', 'DNA cannot mutate', 'Proteins can replicate', 'RNA cannot be copied'], 0,
     'Faster-replicating short RNAs took over ("Spiegelman’s monster").']
-] },
-{ p: 'B2', t: 'Molecular Biology', w: 2, pyq: ['IFoS-2017-B2-Q3a', 'IFoS-2025-B2-Q3c', 'CSE-2024-B2-m15', 'IFoS-2019-B2-m19', 'CSE-2018-B2-m17', 'CSE-2015-B2-m16', 'CSE-2012-B2-m20', 'IFoS-2012-B2-m18', 'CSE-2005-B2-m07', 'CSE-2001-B2-m15', 'CSE-1995-B2-m17', 'IFoS-2016-B2-m15', 'IFoS-2006-B2-m05', 'IFoS-2001-B2-m04', 'IFoS-2000-B2-m03', 'CSE-1999-B2-m03', 'CSE-1986-B2-m06', 'CSE-1996-B2-m04', 'CSE-2023-B2-m21', 'CSE-2018-B2-m19', 'CSE-2014-B2-m16', 'CSE-2013-B2-Q4b'], q: [
-  ['The Miller–Urey experiment (1953) showed that:', ['Amino acids can form from simple gases in a simulated early atmosphere', 'DNA can replicate without enzymes', 'Cells arise spontaneously', 'RNA is unstable'], 0,
-    'Energy was supplied by electric sparks.'],
 ] },
 { p: 'B2', t: 'Genetics', w: 2, pyq: ['IFoS-2017-B2-Q3b', 'CSE-2025-B2-m13', 'CSE-2024-B2-m13', 'IFoS-2020-B2-m14', 'IFoS-2017-B2-Q1b', 'IFoS-2014-B2-m19', 'CSE-2013-B2-m14', 'CSE-2012-B2-m12', 'IFoS-2009-B2-m10', 'CSE-2000-B2-m10', 'IFoS-2001-B2-m11', 'CSE-2001-B2-m11', 'CSE-1996-B2-m05', 'IFoS-2003-B2-m19', 'IFoS-2010-B2-m18', 'IFoS-2006-B2-m11', 'IFoS-2012-B2-m06', 'IFoS-2003-B2-m09', 'IFoS-2005-B2-m04'], q: [
   ['Papaya plants occur in three sex forms:', ['Male, female and hermaphrodite', 'Male and female only', 'Hermaphrodite only', 'Monoecious only'], 0,
@@ -253,6 +255,8 @@
     'The PPV&FR Authority was set up in 2005.'],
   ['TRIPS Article 27.3(b) requires WTO members to protect plant varieties by:', ['Patents, an effective sui generis system, or both', 'Only patents', 'Only trade secrets', 'Nothing'], 0,
     'India chose a sui generis system (PPV&FR).'],
+  ['UPOV is the:', ['International Union for the Protection of New Varieties of Plants (1961)', 'UN Office for Plants', 'World Seed Bank', 'Indian patent office'], 0,
+    'India is not a UPOV member.'],
   ['Under the PPV&FR Act, farmers may:', ['Save, use, sow, resow, exchange, share and sell their farm produce, including seed, but not branded seed', 'Only buy seed', 'Not save any seed', 'Sell branded seed of protected varieties'], 0,
     'This farmers’ right is unique to India’s law.'],
   ['Under section 24(6) of the PPV&FR Act, what is the maximum total validity after renewal for newly registered varieties, excluding extant varieties?', ['Fifteen years for other crops and eighteen years for trees and vines, from registration', 'Five years for all', 'Fifty years', 'For ever'], 0,
@@ -339,6 +343,8 @@
     'In its strict form it is now considered an oversimplification.'],
 ] },
 { p: 'B2', t: 'Photosynthesis & Respiration', w: 3, pyq: ['IFoS-2017-B2-Q6a', 'CSE-2001-B2-m14', 'IFoS-2007-B2-m22', 'CSE-1994-B2-m21', 'CSE-1992-B2-m20', 'IFoS-2021-B2-m25', 'IFoS-2021-B2-m26', 'CSE-2025-B2-m21', 'CSE-2012-B2-m29', 'IFoS-2010-B2-m24'], q: [
+  ['The Calvin cycle is called autocatalytic because:', ['It regenerates its CO₂ acceptor (RuBP), and extra triose phosphate can be used to build up more of it', 'It needs no ATP', 'It makes its own enzymes', 'It runs in the dark only'], 0,
+    'This lets the cycle speed up when light increases.'],
   ['The lag (induction) period of photosynthesis when a leaf is moved from dark to light reflects:', ['The autocatalytic build-up of Calvin cycle intermediates', 'Stomatal closure', 'Chlorophyll synthesis', 'Respiration'], 0,
     'The cycle must first refill its pools.'],
   ['For every three CO₂ fixed, the Calvin cycle yields a net:', ['One triose phosphate, while five of six are used to regenerate RuBP', 'Three glucose', 'Six triose phosphates', 'Nothing'], 0,
@@ -357,10 +363,6 @@
     'In cool climates C₃ plants can be as efficient or more so.'],
   ['At full sunlight, photosynthesis in C₄ plants:', ['Rarely reaches light saturation, unlike C₃ plants', 'Saturates at low light', 'Stops', 'Equals respiration'], 0,
     'This gives C₄ crops their high yield potential.']
-] },
-{ p: 'B2', t: 'Photosynthesis & Respiration', w: 3, pyq: ['IFoS-2017-B2-Q6a', 'CSE-2001-B2-m14', 'IFoS-2007-B2-m22', 'CSE-1994-B2-m21', 'CSE-1992-B2-m20', 'IFoS-2021-B2-m25', 'IFoS-2021-B2-m26', 'CSE-2025-B2-m21', 'CSE-2012-B2-m29', 'IFoS-2010-B2-m24', 'IFoS-2015-B2-m03', 'IFoS-2007-B2-m19', 'IFoS-2019-B2-m22', 'CSE-2012-B2-m13', 'IFoS-2010-B2-m14', 'CSE-2017-B2-m01', 'CSE-2006-B2-m04', 'CSE-1986-B2-m08', 'CSE-1986-B2-m09', 'CSE-1986-B2-m10', 'CSE-2020-B2-m14', 'CSE-2016-B2-m14', 'CSE-1995-B2-m08', 'CSE-1994-B2-m10'], q: [
-  ['The Calvin cycle is called autocatalytic because:', ['It regenerates its CO₂ acceptor (RuBP), and extra triose phosphate can be used to build up more of it', 'It needs no ATP', 'It makes its own enzymes', 'It runs in the dark only'], 0,
-    'This lets the cycle speed up when light increases.'],
 ] },
 { p: 'B2', t: 'Plant Hormones & Development', w: 3, pyq: ['IFoS-2017-B2-Q6b', 'CSE-2021-B2-m23', 'CSE-2007-B2-m12', 'CSE-1996-B2-m16', 'CSE-1994-B2-m22', 'CSE-1989-B2-m22', 'IFoS-2019-B2-m07', 'IFoS-2002-B2-m06', 'IFoS-2004-B2-m09', 'IFoS-2011-B2-Q7b'], q: [
   ['IBA and NAA are widely used in horticulture to:', ['Promote rooting of cuttings', 'Break seed dormancy', 'Ripen fruits', 'Increase sugar content'], 0,

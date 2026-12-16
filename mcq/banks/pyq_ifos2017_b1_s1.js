@@ -369,21 +369,17 @@
     'Retaining the embryo gives the name "embryophytes".'],
   ['The earliest evidence of land plants is:', ['Cryptospores from the Ordovician (about 470 million years ago)', 'Angiosperm pollen from the Cretaceous', 'Coal from the Carboniferous', 'Seeds from the Devonian'], 0,
     'These spores resemble those of liverworts.'],
+  ['The earliest known vascular plant fossil is:', ['*Cooksonia* (Silurian)', '*Pinus*', '*Archaefructus*', '*Glossopteris*'], 0,
+    'It had simple dichotomous axes with terminal sporangia.'],
   ['The Rhynie chert of Scotland preserves early Devonian land plants such as:', ['*Rhynia* and *Aglaophyton*', '*Pinus* and *Cedrus*', 'Mosses only', 'Flowering plants'], 0,
     'Its cells are preserved in fine detail.'],
   ['In *Coleochaete*, the zygote is retained on the parent and nourished through transfer cells. This is seen as:', ['A model for the origin of embryo retention in land plants', 'Proof that algae have seeds', 'A form of parasitism', 'An unrelated feature'], 0,
     'Linda Graham stressed its importance.'],
   ['In bryophytes, the dominant, free-living generation is the:', ['Gametophyte', 'Sporophyte', 'Embryo', 'Protonema only'], 0,
     'In vascular plants the sporophyte dominates.'],
-  ['The ancestral land-plant life cycle, as in bryophytes, is best described as:', ['A dominant haploid gametophyte with a dependent diploid sporophyte', 'A diploid-only cycle', 'A haploid-only cycle', 'Two independent diploid generations'], 0,
-    'The sporophyte became dominant later, in vascular plants.']
-] },
-{ p: 'B1', t: 'Bryophytes', w: 2, pyq: ['IFoS-2017-B1-Q4d', 'IFoS-2014-B1-m16', 'CSE-1991-B1-m16', 'CSE-1992-B1-m19', 'CSE-2011-B1-m10', 'CSE-2001-B1-m18', 'CSE-1988-B1-m26', 'CSE-1988-B1-m25', 'IFoS-2024-B1-m26', 'IFoS-2013-B1-m40', 'CSE-2006-B1-m25', 'CSE-2006-B1-m24', 'CSE-1985-B1-m01', 'CSE-1992-B1-m01', 'CSE-2016-B1-m02', 'IFoS-2003-B1-m03', 'CSE-1990-B1-m03', 'IFoS-2016-B1-m09', 'CSE-2011-B1-m09', 'CSE-2004-B1-m13'], q: [
-  ['The earliest known vascular plant fossil is:', ['*Cooksonia* (Silurian)', '*Pinus*', '*Archaefructus*', '*Glossopteris*'], 0,
-    'It had simple dichotomous axes with terminal sporangia.'],
-] },
-{ p: 'B1', t: 'Bryophytes', w: 2, pyq: ['IFoS-2017-B1-Q4d', 'IFoS-2014-B1-m16', 'CSE-1991-B1-m16', 'CSE-1992-B1-m19', 'CSE-2011-B1-m10', 'CSE-2001-B1-m18', 'CSE-1988-B1-m26', 'CSE-1988-B1-m25', 'IFoS-2024-B1-m26', 'IFoS-2013-B1-m40', 'CSE-2006-B1-m25', 'CSE-2006-B1-m24', 'CSE-1985-B1-m01', 'CSE-1992-B1-m01', 'CSE-2016-B1-m02', 'IFoS-2003-B1-m03', 'CSE-1990-B1-m03', 'IFoS-2016-B1-m09', 'CSE-2011-B1-m09', 'CSE-2004-B1-m13'], q: [
   ['The interpolation (antithetic) theory holds that the sporophyte:', ['Is a new phase inserted between gametophyte generations', 'Is a modified gametophyte', 'Evolved from fungi', 'Is haploid'], 0,
     'The homologous theory treats both generations as modified versions of the same plant body.'],
+  ['The ancestral land-plant life cycle, as in bryophytes, is best described as:', ['A dominant haploid gametophyte with a dependent diploid sporophyte', 'A diploid-only cycle', 'A haploid-only cycle', 'Two independent diploid generations'], 0,
+    'The sporophyte became dominant later, in vascular plants.']
 ] }
 );

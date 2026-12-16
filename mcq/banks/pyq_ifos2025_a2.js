@@ -123,6 +123,8 @@
     'Apomixis research aims to fix hybrid vigour.'],
 ] },
 { p: 'A2', t: 'Plant Breeding Methods', w: 3, pyq: ['IFoS-2025-A2-Q2a', 'CSE-2023-A2-m11', 'IFoS-2023-A2-m24', 'CSE-1999-A2-m11', 'CSE-2022-A2-m05', 'CSE-2017-A2-m06', 'CSE-2005-A2-m02', 'CSE-1997-A2-m09', 'CSE-1993-A2-m07', 'CSE-1992-A2-m04'], q: [
+  ['Mendel’s laws were rediscovered in 1900 by:', ['de Vries, Correns and von Tschermak', 'Darwin and Wallace', 'Morgan and Sturtevant', 'Watson and Crick'], 0,
+    'Mendel had published in 1866.'],
   ['The "Vilmorin isolation principle" (1856), testing single plants by their progeny, was used in:', ['Sugar beet', 'Wheat', 'Rice', 'Maize'], 0,
     'An early form of progeny testing that raised beet sugar content.'],
   ['The first transgenic plants (tobacco with a kanamycin-resistance gene) were produced in:', ['1983', '1953', '1996', '2010'], 0,
@@ -142,10 +144,6 @@
   ['Genetic engineering differs from conventional breeding mainly in that it can:', ['Transfer genes across species barriers', 'Use only crossing', 'Only select existing plants', 'Never change DNA'], 0,
     'Genome editing now allows precise changes without foreign DNA.'],
 ] },
-{ p: 'A2', t: 'Plant Breeding Methods', w: 3, pyq: ['IFoS-2025-A2-Q2a', 'CSE-2023-A2-m11', 'IFoS-2023-A2-m24', 'CSE-1999-A2-m11', 'CSE-2022-A2-m05', 'CSE-2017-A2-m06', 'CSE-2005-A2-m02', 'CSE-1997-A2-m09', 'CSE-1993-A2-m07', 'CSE-1992-A2-m04', 'IFoS-2018-A2-Q1b', 'IFoS-2003-A2-m20'], q: [
-  ['Mendel’s laws were rediscovered in 1900 by:', ['de Vries, Correns and von Tschermak', 'Darwin and Wallace', 'Morgan and Sturtevant', 'Watson and Crick'], 0,
-    'Mendel had published in 1866.'],
-] },
 { p: 'A2', t: 'Plant Breeding Methods', w: 3, pyq: ['IFoS-2025-A2-Q2b', 'CSE-2024-A2-m05', 'IFoS-2023-A2-m11', 'IFoS-2020-A2-m12', 'CSE-2019-A2-m04', 'CSE-2017-A2-m02', 'CSE-2015-A2-m04', 'CSE-2015-A2-m06', 'IFoS-2012-A2-m12', 'IFoS-2010-A2-m09', 'CSE-2001-A2-m03', 'CSE-2000-A2-m10', 'CSE-1993-A2-m06', 'IFoS-2011-A2-m15'], q: [
   ['NBPGR, India’s national agency for plant genetic resources, was established in:', ['1976', '1905', '1947', '2002'], 0,
     'It handles exploration, introduction, quarantine and conservation.'],
@@ -153,6 +151,8 @@
     'Active collections are kept at about 4 °C for medium-term use and distribution.'],
   ['A "core collection" is:', ['A small subset (about 10%) of a collection that captures most (about 70%) of its diversity', 'All accessions of a gene bank', 'Only wild relatives', 'Only elite varieties'], 0,
     'Concept of Frankel and Brown (1984), to make evaluation manageable.'],
+  ['The Svalbard Global Seed Vault, opened in 2008, stores:', ['Safety back-up duplicates of seeds from gene banks worldwide', 'Only Norwegian crops', 'Living plants', 'DNA sequences only'], 0,
+    'It is built into permafrost rock in Norway.'],
   ['Genetic erosion refers to:', ['Loss of genetic diversity, e.g., when landraces are replaced by a few modern varieties', 'Soil erosion', 'Mutation', 'Hybridisation'], 0,
     'Collecting and conserving landraces counters it.'],
   ['Pre-breeding means:', ['Transferring useful genes from wild or unadapted germplasm into usable breeding lines', 'Breeding before sowing', 'Seed treatment', 'Selecting only elite lines'], 0,
@@ -165,10 +165,6 @@
     'Registration recognises the developers of novel germplasm.'],
   ['Using conserved germplasm effectively requires mainly:', ['Characterisation and evaluation of accessions for useful traits', 'Keeping it unused', 'Destroying duplicates', 'Selling it abroad'], 0,
     'Evaluation data guide breeders to useful sources.'],
-] },
-{ p: 'A2', t: 'Plant Breeding Methods', w: 3, pyq: ['IFoS-2025-A2-Q2b', 'CSE-2024-A2-m05', 'IFoS-2023-A2-m11', 'IFoS-2020-A2-m12', 'CSE-2019-A2-m04', 'CSE-2017-A2-m02', 'CSE-2015-A2-m04', 'CSE-2015-A2-m06', 'IFoS-2012-A2-m12', 'IFoS-2010-A2-m09', 'CSE-2001-A2-m03', 'CSE-2000-A2-m10', 'CSE-1993-A2-m06', 'IFoS-2011-A2-m15', 'IFoS-2018-A2-Q4c', 'CSE-2010-A2-m21'], q: [
-  ['The Svalbard Global Seed Vault, opened in 2008, stores:', ['Safety back-up duplicates of seeds from gene banks worldwide', 'Only Norwegian crops', 'Living plants', 'DNA sequences only'], 0,
-    'It is built into permafrost rock in Norway.'],
 ] },
 { p: 'A2', t: 'Crop Physiology & Growth Regulators', w: 2, pyq: ['IFoS-2025-A2-Q2c', 'CSE-2023-A2-m20', 'CSE-1991-A2-m25', 'CSE-2018-A2-m16', 'CSE-2015-A2-m20', 'IFoS-2015-A2-m21', 'CSE-1995-A2-m14', 'CSE-2011-A2-m23', 'CSE-1990-A2-m27', 'IFoS-2023-A2-m28', 'CSE-2013-A2-m25', 'CSE-1991-A2-m26', 'IFoS-2022-A2-m25', 'CSE-2022-A2-m17', 'IFoS-2014-A2-m14', 'CSE-1996-A2-m22', 'CSE-2007-A2-m11'], q: [
   ['Which is a C₄ crop?', ['Pearl millet', 'Wheat', 'Rice', 'Chickpea'], 0,
@@ -219,6 +215,8 @@
     'They slow epidemics by diluting susceptible tissue.'],
   ['KML 7406, released in India in 1981, is a:', ['Multiline wheat variety', 'Hybrid maize', 'Bt cotton', 'Rice mutant'], 0,
     'Based on Kalyan Sona with different rust-resistance genes.'],
+  ['Painter (1951) classified insect-resistance mechanisms as:', ['Non-preference (antixenosis), antibiosis and tolerance', 'Escape, avoidance and death', 'Vertical, horizontal and diagonal', 'Hypersensitivity only'], 0,
+    'Antibiosis harms the insect’s growth or survival; tolerance lets the plant yield despite attack.'],
   ['Screening for disease resistance often uses "spreader rows" of:', ['A highly susceptible variety to ensure plenty of inoculum', 'A resistant variety', 'A weed', 'Bare soil'], 0,
     'Hot-spot locations and artificial epiphytotics are also used.'],
   ['Adult-plant resistance genes such as *Lr34*/*Yr18* in wheat are valued because they:', ['Give durable, partial ("slow-rusting") resistance to several rusts', 'Give complete immunity to all races', 'Work only in seedlings', 'Cause yield loss'], 0,
@@ -233,10 +231,6 @@
     'Useful for airborne rusts that move across regions.'],
   ['Brown planthopper resistance in rice is controlled by several *Bph* genes, with donors such as:', ['PTB 33 and other traditional varieties', 'IR8 only', 'Wheat varieties', 'Maize inbreds'], 0,
     'New biotypes can overcome single genes, so multiple genes are combined.'],
-] },
-{ p: 'A2', t: 'Crop Diseases & Nematodes', w: 2, pyq: ['IFoS-2025-A2-Q3b', 'IFoS-2020-A2-m14', 'CSE-2019-A2-m07', 'CSE-2016-A2-m06', 'CSE-1992-A2-m06', 'IFoS-2023-A2-m01', 'CSE-2019-A2-m16', 'IFoS-2015-A2-m17', 'IFoS-2013-A2-m19', 'CSE-2007-A2-m14', 'CSE-2005-A2-m11', 'CSE-1995-A2-m13', 'IFoS-2020-A2-m21', 'IFoS-2019-A2-m14', 'IFoS-2022-A2-m20', 'CSE-2010-A2-m12', 'IFoS-2024-A2-m20', 'CSE-2023-A2-m12', 'CSE-2001-A2-m21', 'CSE-1993-A2-m19', 'CSE-1989-A2-m25', 'CSE-2017-A2-m18', 'CSE-2010-A2-m10', 'CSE-2003-A2-m12', 'IFoS-2024-A2-m19', 'IFoS-2015-A2-m11', 'CSE-2012-A2-m04', 'CSE-2000-A2-m05', 'IFoS-2016-A2-m11', 'IFoS-2002-A2-m06', 'CSE-2013-A2-m06', 'IFoS-2019-A2-m20', 'CSE-1995-A2-m26', 'IFoS-2013-A2-m31', 'IFoS-2000-A2-m17', 'IFoS-2009-A2-m11', 'CSE-2004-A2-m22', 'CSE-2004-A2-m21', 'IFoS-2016-A2-m24', 'CSE-2013-A2-m33', 'CSE-1996-A2-m05', 'IFoS-2011-A2-m06'], q: [
-  ['Painter (1951) classified insect-resistance mechanisms as:', ['Non-preference (antixenosis), antibiosis and tolerance', 'Escape, avoidance and death', 'Vertical, horizontal and diagonal', 'Hypersensitivity only'], 0,
-    'Antibiosis harms the insect’s growth or survival; tolerance lets the plant yield despite attack.'],
 ] },
 { p: 'A2', t: 'Cell Biology & Genetics', w: 2, pyq: ['IFoS-2025-A2-Q3c', 'IFoS-2021-A2-m05', 'CSE-2019-A2-m06', 'IFoS-2018-A2-Q1b', 'CSE-2018-A2-m02', 'CSE-2016-A2-m01', 'CSE-2015-A2-m08', 'CSE-2006-A2-m04', 'CSE-1998-A2-m02', 'CSE-1997-A2-m06', 'CSE-2023-A2-m03', 'CSE-1994-A2-m03', 'CSE-1994-A2-m01', 'CSE-1994-A2-m02', 'CSE-2000-A2-m03', 'CSE-2003-A2-m01'], q: [
   ['Incomplete dominance is shown by flower colour in *Mirabilis jalapa*, where red × white gives:', ['Pink F₁ and a 1 : 2 : 1 F₂ ratio', 'Red F₁ and 3 : 1 F₂', 'White F₁ only', 'Red and white spots on the same flower'], 0,

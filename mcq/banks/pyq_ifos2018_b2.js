@@ -15,6 +15,8 @@
     'Ada and Donald Olins imaged the "beads" in the same period.'],
   ['Heterochromatin, compared with euchromatin, is:', ['More condensed, largely transcriptionally inactive and late-replicating', 'Less condensed and highly active', 'Free of histones', 'Found only in bacteria'], 0,
     'Constitutive heterochromatin surrounds centromeres and telomeres.'],
+  ['Acetylation of histone tails by histone acetyltransferases generally:', ['Loosens chromatin and activates transcription', 'Condenses chromatin and silences genes', 'Degrades DNA', 'Removes the histones'], 0,
+    'Histone deacetylases (HDACs) reverse this and repress genes.'],
   ['Higher-order chromatin loops are anchored to the nuclear scaffold at:', ['Scaffold or matrix attachment regions (SARs/MARs)', 'Telomeres only', 'Ribosomes', 'Plasmodesmata'], 0,
     'Each loop is roughly 40–90 kb long.'],
   ['Overall, DNA in a metaphase chromosome is compacted roughly:', ['10,000-fold', 'Seven-fold', 'Forty-fold', 'Two-fold'], 0,

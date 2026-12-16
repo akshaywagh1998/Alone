@@ -175,6 +175,8 @@
     'Aphids are the main foliar pests of wheat; seed treatment helps against termites.']
 ] },
 { p: 'A2', t: 'Insect Pests & IPM', w: 2, pyq: ['IFoS-2020-A2-m19', 'IFoS-2012-A2-m15', 'IFoS-2010-A2-m12', 'CSE-2002-A2-m07', 'CSE-2000-A2-m20', 'CSE-2017-A2-m11', 'CSE-2007-A2-m06', 'CSE-1999-A2-m05', 'CSE-2013-A2-m09', 'CSE-1999-A2-m07', 'CSE-2011-A2-m29', 'CSE-2001-A2-m27', 'IFoS-2003-A2-m29', 'IFoS-2001-A2-m27'], q: [
+  ['Mango hoppers damage the crop mainly by:', ['Sucking sap from inflorescences, causing flower drop and sooty mould on honeydew', 'Boring into the stone', 'Eating roots', 'Making galls on leaves'], 0,
+    'Sprays are timed at panicle emergence.'],
   ['Mango mealybug (*Drosicha mangiferae*) nymphs are stopped from climbing trees by:', ['Banding the trunk with polythene sheet and grease in December–January', 'Flooding the orchard', 'Pruning roots', 'Spraying urea'], 0,
     'Raking soil around the trunk exposes eggs.'],
   ['The mango stone weevil is a quarantine concern because:', ['The larva develops inside the seed with no outer sign on the fruit', 'It kills the tree within a week', 'It spreads viruses', 'It attacks only leaves'], 0,
@@ -227,6 +229,8 @@
     'Hibernation and aestivation are responses to cold and heat as they happen.'],
   ['A key pest is one that:', ['Occurs every year at levels above the economic injury level and needs regular control', 'Appears only once in many years', 'Never causes economic loss', 'Is a beneficial insect'], 0,
     'Occasional and potential pests cross the EIL only sometimes or under changed conditions.'],
+  ['R. H. Painter grouped the mechanisms of host-plant resistance to insects as:', ['Non-preference (antixenosis), antibiosis and tolerance', 'Avoidance, escape and death', 'Mimicry, camouflage and repellence', 'Vertical, horizontal and diagonal'], 0,
+    'Kogan renamed non-preference as antixenosis.'],
   ['Antibiosis as a resistance mechanism means the plant:', ['Harms the insect\'s growth, survival or reproduction after it feeds', 'Is avoided by the insect', 'Grows despite damage', 'Matures before the pest arrives'], 0,
     'E.g. DIMBOA in maize against corn borer.'],
   ['Bollgard II Bt cotton expresses:', ['Two Bt genes, *cry1Ac* and *cry2Ab*', 'Only *cry1Ac*', 'A herbicide tolerance gene only', 'A virus coat protein'], 0,

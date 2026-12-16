@@ -93,6 +93,8 @@
     'The Act followed the 1958 Kerala food-poisoning tragedy (parathion-contaminated wheat flour).'],
 ] },
 { p: 'A2', t: 'Crop Diseases & Nematodes', w: 2, q: [
+  ['Molya disease of wheat and barley in Rajasthan is caused by:', ['Cereal cyst nematode *Heterodera avenae*', 'Root-knot nematode *Meloidogyne incognita*', 'Ear-cockle nematode *Anguina tritici*', '*Fusarium* wilt'], 0,
+    'Patchy stunting and yellowing. Managed by summer ploughing, rotation with non-cereals and resistant varieties (e.g., Raj MR 1 barley).'],
   ['Tundu (yellow ear rot) of wheat results from the association of *Anguina tritici* with:', ['The bacterium *Rathayibacter* (*Clavibacter*) *tritici*', 'The fungus *Tilletia indica*', 'Wheat streak mosaic virus', '*Puccinia striiformis*'], 0,
     'Galls (cockles) mixed with seed spread the nematode; sieving and brine flotation of seed remove them.'],
   ['*Trichoderma* species are used as biocontrol agents mainly through:', ['Mycoparasitism, antibiosis and competition against soil-borne pathogens', 'Nitrogen fixation', 'Killing insects by toxins', 'Producing plant hormones only'], 0,

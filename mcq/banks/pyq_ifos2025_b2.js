@@ -199,6 +199,8 @@
     'This is positive control; the repressor gives negative control.'],
   ['In eukaryotes, enhancers are:', ['DNA sequences that increase transcription and can act at a distance and in either orientation', 'RNA molecules', 'Parts of the ribosome', 'Only found in introns'], 0,
     'They bind activator proteins that interact with the promoter complex.'],
+  ['Histone acetylation generally:', ['Loosens chromatin and promotes transcription', 'Condenses chromatin and silences genes', 'Degrades DNA', 'Stops replication'], 0,
+    'DNA methylation of promoters usually silences genes.'],
   ['RNA interference (RNAi), recognised by the 2006 Nobel Prize to Fire and Mello, silences genes by:', ['Small RNAs guiding degradation or blocking of complementary mRNA', 'Mutating DNA', 'Deleting chromosomes', 'Blocking replication'], 0,
     'siRNAs and miRNAs act through RISC.'],
   ['Riboswitches regulate gene expression by:', ['An mRNA region changing shape when it binds a small metabolite', 'Protein repressors binding DNA', 'Histone modification', 'DNA methylation'], 0,
@@ -209,10 +211,6 @@
     'Imprinting is linked to DNA methylation differences.'],
   ['In positive control of an operon:', ['A regulatory protein must bind to switch transcription on', 'A repressor switches transcription off', 'No protein is involved', 'Transcription is always on'], 0,
     'In negative control, a repressor must be removed for transcription.'],
-] },
-{ p: 'B2', t: 'Molecular Biology', w: 3, pyq: ['IFoS-2025-B2-Q3a', 'CSE-2019-B2-m08', 'CSE-2021-B2-m20', 'CSE-2012-B2-m23', 'CSE-2011-B2-m21', 'CSE-2006-B2-m14', 'IFoS-2022-B2-m22', 'CSE-2018-B2-m18', 'CSE-2014-B2-m15', 'CSE-1987-B2-m14', 'IFoS-2019-B2-m21', 'CSE-1986-B2-m18', 'CSE-2010-B2-m17', 'CSE-2011-B2-m22', 'CSE-1992-B2-m14', 'CSE-1989-B2-m14', 'CSE-2020-B2-m21', 'CSE-1993-B2-m08', 'CSE-2019-B2-m18', 'CSE-2002-B2-m10', 'CSE-2010-B2-m18', 'IFoS-2005-B2-m15', 'IFoS-2018-B2-Q1a', 'IFoS-2023-B2-m08', 'IFoS-2021-B2-m01', 'CSE-1987-B2-m01', 'CSE-2019-B2-m05', 'CSE-2013-B2-m01', 'CSE-2025-B2-m03', 'CSE-2017-B2-m06', 'IFoS-2019-B2-m03', 'CSE-2016-B2-m07', 'CSE-1985-B2-m02', 'CSE-2021-B2-m03', 'IFoS-2007-B2-m01', 'CSE-1998-B2-m01', 'IFoS-2009-B2-m11', 'IFoS-2007-B2-m20', 'IFoS-2007-B2-m21', 'CSE-2009-B2-m04', 'CSE-1999-B2-m10', 'IFoS-2005-B2-m01'], q: [
-  ['Histone acetylation generally:', ['Loosens chromatin and promotes transcription', 'Condenses chromatin and silences genes', 'Degrades DNA', 'Stops replication'], 0,
-    'DNA methylation of promoters usually silences genes.'],
 ] },
 { p: 'B2', t: 'Molecular Biology', w: 3, pyq: ['IFoS-2025-B2-Q3a', 'CSE-2019-B2-m08', 'CSE-2021-B2-m20', 'CSE-2012-B2-m23', 'CSE-2011-B2-m21', 'CSE-2006-B2-m14', 'IFoS-2022-B2-m22', 'CSE-2018-B2-m18', 'CSE-2014-B2-m15', 'CSE-1987-B2-m14', 'IFoS-2019-B2-m21', 'CSE-1986-B2-m18', 'CSE-2010-B2-m17', 'CSE-2011-B2-m22', 'CSE-1992-B2-m14', 'CSE-1989-B2-m14', 'CSE-2020-B2-m21', 'CSE-1993-B2-m08', 'CSE-2019-B2-m18', 'CSE-2002-B2-m10', 'CSE-2010-B2-m18', 'IFoS-2005-B2-m15', 'IFoS-2018-B2-Q1c', 'IFoS-2013-B2-m15', 'CSE-2011-B2-m23', 'CSE-2021-B2-m18', 'CSE-2010-B2-m20', 'IFoS-2021-B2-m06', 'IFoS-2010-B2-m02'], q: [
   ['Alternative splicing allows:', ['One gene to produce several different proteins', 'Genes to move between chromosomes', 'Faster DNA replication', 'Removal of exons only'], 0,
@@ -247,6 +245,8 @@
     'They shared the 1989 Nobel Prize in Chemistry.'],
   ['The finding that peptide bond formation in ribosomes is catalysed by rRNA supports the RNA world because:', ['Protein synthesis itself is carried out by RNA', 'Ribosomes contain DNA', 'Proteins make rRNA', 'Ribosomes lack RNA'], 0,
     'Proteins may have been added to ribosomes later.'],
+  ['DNA may have replaced RNA as the genetic material because DNA:', ['Is more stable (no 2′-OH) and uses thymine, which allows repair of cytosine deamination', 'Is less stable', 'Can catalyse reactions better', 'Uses uracil'], 0,
+    'Deaminated cytosine becomes uracil, which is easily recognised as damage in DNA.'],
   ['Common cofactors such as ATP, NAD, FAD and coenzyme A are seen as "molecular fossils" of the RNA world because:', ['They contain ribonucleotide parts', 'They are proteins', 'They contain DNA', 'They are lipids'], 0,
     'They may be relics of RNA-based metabolism.'],
   ['The transition from RNA to DNA genomes needed an enzyme like:', ['Reverse transcriptase', 'RNA polymerase only', 'Restriction endonuclease', 'Ligase only'], 0,
@@ -259,10 +259,6 @@
     'Viroids are naked RNA replicated by host enzymes.'],
   ['A key weakness of RNA as a long-term genetic store is that it is:', ['Chemically less stable because of its 2′-hydroxyl group', 'Double-stranded always', 'Unable to pair bases', 'Too large to replicate'], 0,
     'The 2′-OH makes RNA prone to hydrolysis.'],
-] },
-{ p: 'B2', t: 'Evolution', w: 1, pyq: ['IFoS-2025-B2-Q3c', 'IFoS-2017-B2-Q3a', 'CSE-2024-B2-m15', 'IFoS-2019-B2-m19', 'CSE-2018-B2-m17', 'CSE-2015-B2-m16', 'CSE-2012-B2-m20', 'IFoS-2012-B2-m18', 'CSE-2005-B2-m07', 'CSE-2001-B2-m15', 'CSE-1995-B2-m17', 'IFoS-2016-B2-m15'], q: [
-  ['DNA may have replaced RNA as the genetic material because DNA:', ['Is more stable (no 2′-OH) and uses thymine, which allows repair of cytosine deamination', 'Is less stable', 'Can catalyse reactions better', 'Uses uracil'], 0,
-    'Deaminated cytosine becomes uracil, which is easily recognised as damage in DNA.'],
 ] },
 { p: 'B2', t: 'Plant Hormones & Development', w: 3, pyq: ['IFoS-2025-B2-Q4a', 'IFoS-2024-B2-m02', 'CSE-2022-B2-m08', 'CSE-2020-B2-m06', 'IFoS-2016-B2-m04', 'CSE-2010-B2-m03', 'CSE-2024-B2-m01', 'CSE-2021-B2-m05', 'IFoS-2021-B2-m07', 'CSE-2019-B2-m03', 'IFoS-2009-B2-m12', 'CSE-2016-B2-m22', 'CSE-2011-B2-m29', 'IFoS-2020-B2-m07', 'IFoS-2022-B2-m07', 'IFoS-2013-B2-m13', 'CSE-1988-B2-m09', 'IFoS-2006-B2-m12', 'CSE-2026-B2-m04'], q: [
   ['The brassinosteroid receptor BRI1 is a:', ['Leucine-rich repeat receptor kinase at the plasma membrane', 'Nuclear steroid receptor', 'G-protein-coupled receptor', 'Ion channel'], 0,
@@ -319,6 +315,8 @@
     'Second-division segregation patterns reveal crossovers between gene and centromere.'],
   ['Genetic maps differ from physical maps in that genetic maps are based on:', ['Recombination frequencies', 'Base-pair distances', 'Chromosome banding only', 'Protein sizes'], 0,
     'Recombination rates vary along chromosomes, so the two maps do not match exactly.'],
+  ['Fluorescence in situ hybridisation (FISH) is used to:', ['Locate DNA sequences physically on chromosomes', 'Measure recombination frequency', 'Sequence proteins', 'Count cells'], 0,
+    'A labelled probe binds its target sequence on chromosome spreads.'],
   ['Positive interference means that:', ['One crossover reduces the chance of another nearby', 'Crossovers always occur together', 'No crossovers occur', 'Recombination exceeds 50%'], 0,
     'Coefficient of coincidence is then less than 1.'],
   ['Human genes were first assigned to chromosomes using:', ['Somatic-cell hybrids (human–mouse) that lose human chromosomes', 'Pedigree analysis of plants', 'Tetrad analysis', 'Pure-line selection'], 0,
@@ -331,10 +329,6 @@
 { p: 'B2', t: 'Genetics', w: 3, pyq: ['IFoS-2025-B2-Q4c', 'CSE-2024-B2-m12', 'IFoS-2020-B2-m17', 'CSE-2007-B2-m06', 'IFoS-2003-B2-m17', 'CSE-2001-B2-m09', 'CSE-1992-B2-m10', 'CSE-2002-B2-m08', 'CSE-1989-B2-m13', 'CSE-2025-B2-m11', 'CSE-2013-B2-m18', 'CSE-1999-B2-m09', 'IFoS-2018-B2-Q3a', 'IFoS-2020-B2-m03', 'IFoS-2019-B2-m20', 'CSE-1996-B2-m10', 'CSE-2023-B2-m13', 'IFoS-2021-B2-m19', 'CSE-2006-B2-m09', 'IFoS-2000-B2-m16', 'CSE-1995-B2-m13', 'CSE-1993-B2-m11', 'CSE-1991-B2-m10', 'CSE-2016-B2-m16', 'CSE-2011-B2-m15', 'CSE-2020-B2-m19', 'CSE-2021-B2-m15', 'IFoS-2010-B2-m12', 'CSE-1993-B2-m12', 'CSE-2025-B2-m10', 'CSE-1985-B2-m12', 'CSE-2010-B2-m19', 'IFoS-2023-B2-m10', 'IFoS-2012-B2-m05', 'IFoS-2022-B2-m16', 'CSE-1998-B2-m05'], q: [
   ['The maximum recombination frequency observed between two genes is:', ['50%', '100%', '25%', '75%'], 0,
     'Genes far apart on a chromosome behave as if unlinked.'],
-] },
-{ p: 'B2', t: 'Genetics', w: 3, pyq: ['IFoS-2025-B2-Q4c', 'CSE-2024-B2-m12', 'IFoS-2020-B2-m17', 'CSE-2007-B2-m06', 'IFoS-2003-B2-m17', 'CSE-2001-B2-m09', 'CSE-1992-B2-m10', 'CSE-2002-B2-m08', 'CSE-1989-B2-m13', 'CSE-2025-B2-m11', 'CSE-2013-B2-m18', 'CSE-1999-B2-m09', 'CSE-2026-B2-m05', 'CSE-2016-B2-Q1d', 'CSE-2011-B2-Q8b', 'CSE-2011-B2-Q8c', 'CSE-2026-B2-m03', 'CSE-2026-B2-m14', 'CSE-2026-B2-m12'], q: [
-  ['Fluorescence in situ hybridisation (FISH) is used to:', ['Locate DNA sequences physically on chromosomes', 'Measure recombination frequency', 'Sequence proteins', 'Count cells'], 0,
-    'A labelled probe binds its target sequence on chromosome spreads.'],
 ] },
 { p: 'B2', t: 'Plant Hormones & Development', w: 3, pyq: ['IFoS-2025-B2-Q5b', 'CSE-2022-B2-m28', 'CSE-2020-B2-m27', 'IFoS-2002-B2-m20', 'CSE-2015-B2-m22', 'IFoS-2009-B2-m20', 'CSE-2023-B2-m24', 'IFoS-2023-B2-m22', 'IFoS-2019-B2-m26', 'CSE-2018-B2-m23', 'CSE-1990-B2-m20', 'CSE-2013-B2-m21', 'CSE-2024-B2-m25', 'IFoS-2019-B2-m25', 'CSE-1989-B2-m09', 'IFoS-2015-B2-m08', 'CSE-1993-B2-m13', 'CSE-2011-B2-m02'], q: [
   ['Which is a day-neutral plant?', ['Tomato', 'Wheat', '*Xanthium*', 'Chrysanthemum'], 0,
@@ -395,14 +389,12 @@
     'The Act (amended 2023) links IPR to access and benefit sharing.'],
   ['The 1997 US patent on "basmati rice lines and grains" granted to RiceTec was:', ['Largely challenged and narrowed after India objected', 'Upheld in full', 'Never granted', 'Granted to India'], 0,
     'A well-known biopiracy controversy.'],
+  ['UPOV is:', ['An international union for protection of new plant varieties (breeders’ rights)', 'A UN food agency', 'A seed bank', 'A GI registry'], 0,
+    'India is not a member; its PPV&FR Act also protects farmers’ rights.'],
   ['Farmers’ rights under India’s PPV&FR Act include the right to:', ['Save, use, sow, exchange and sell farm-saved seed (not branded seed of protected varieties)', 'Sell branded seed of any protected variety', 'Patent traditional varieties abroad', 'Avoid all seed laws'], 0,
     'Farmers can also register traditional varieties and receive rewards for conservation.'],
   ['Biopiracy refers to:', ['Commercial use or patenting of biological resources or traditional knowledge without consent or benefit sharing', 'Stealing seeds from a shop', 'Illegal logging only', 'Poaching animals only'], 0,
     'The CBD and Nagoya Protocol aim to prevent it.'],
-] },
-{ p: 'B2', t: 'Plant Geography, Forests & Biodiversity', w: 3, pyq: ['IFoS-2025-B2-Q5d', 'IFoS-2023-B2-m18', 'CSE-2022-B2-m11', 'IFoS-2011-B2-Q8b', 'IFoS-2017-B2-Q5b', 'IFoS-2007-B2-m11', 'IFoS-2001-B2-m08', 'IFoS-2022-B2-m03', 'CSE-2020-B2-m03', 'CSE-2019-B2-m01', 'IFoS-2019-B2-m02', 'CSE-2026-B2-m33'], q: [
-  ['UPOV is:', ['An international union for protection of new plant varieties (breeders’ rights)', 'A UN food agency', 'A seed bank', 'A GI registry'], 0,
-    'India is not a member; its PPV&FR Act also protects farmers’ rights.'],
 ] },
 { p: 'B2', t: 'Ecology & Ecosystems', w: 3, pyq: ['IFoS-2025-B2-Q5e', 'CSE-1985-B2-m15', 'IFoS-2024-B2-m11', 'IFoS-2023-B2-m15', 'CSE-2005-B2-m02', 'CSE-1993-B2-m06', 'CSE-2017-B2-m09', 'CSE-2022-B2-m13', 'IFoS-2000-B2-m10', 'CSE-2020-B2-m12', 'CSE-2010-B2-m10', 'CSE-2001-B2-m07', 'IFoS-2010-B2-m10', 'IFoS-2007-B2-m14', 'CSE-2026-B2-m20'], q: [
   ['Anammox is:', ['Anaerobic oxidation of ammonium with nitrite, releasing N₂', 'Aerobic nitrification', 'Nitrogen fixation', 'Ammonification of proteins'], 0,

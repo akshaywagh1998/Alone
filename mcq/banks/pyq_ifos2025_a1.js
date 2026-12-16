@@ -51,6 +51,8 @@
     'Growth stops below the minimum and above the maximum.'],
   ['If Tmax is 30 °C and Tmin is 20 °C with a base temperature of 10 °C, the growing degree days for that day are:', ['15', '25', '10', '5'], 0,
     'GDD = (Tmax + Tmin)/2 − Tbase = 25 − 10 = 15.'],
+  ['Edaphic factors are those related to:', ['Soil', 'Climate', 'Topography', 'Living organisms'], 0,
+    'E.g., soil depth, texture, pH, fertility and drainage.'],
   ['Physiographic (topographic) factors affect crops mainly through:', ['Altitude, slope and aspect, which change temperature, moisture and erosion', 'Pest attack', 'Market prices', 'Seed quality'], 0,
     'South-facing slopes in the Himalaya are warmer and drier.'],
   ['Strong winds harm crops mainly by:', ['Causing lodging and increasing water loss', 'Increasing photosynthesis', 'Reducing evaporation', 'Adding nutrients'], 0,
@@ -63,10 +65,6 @@
     'Duration controls photoperiodic responses.'],
   ['Allelopathy from crop residues or weeds is an example of:', ['A biotic (chemical) interaction affecting crops', 'A climatic factor', 'An edaphic factor only', 'A physiographic factor'], 0,
     'E.g., residues of sunflower or sorghum can inhibit the next crop.'],
-] },
-{ p: 'A1', t: 'Agro-climatic Zones & Cropping Systems', w: 3, pyq: ['IFoS-2025-A1-Q1c', 'IFoS-2017-A1-Q1b', 'CSE-2024-A1-m01', 'IFoS-2021-A1-m02', 'IFoS-2003-A1-m02', 'CSE-1997-A1-m01', 'CSE-1994-A1-m01', 'CSE-2013-A1-m01', 'IFoS-2005-A1-m01', 'CSE-1993-A1-m01', 'IFoS-2020-A1-m03', 'CSE-2021-A1-m05', 'CSE-2014-A1-m05', 'IFoS-2012-A1-m01', 'CSE-2014-A1-m01', 'CSE-2014-A1-m04', 'CSE-2023-A1-m02', 'IFoS-2003-A1-m03', 'CSE-2001-A1-m04', 'IFoS-2005-A1-m11', 'IFoS-2011-A1-m09'], q: [
-  ['Edaphic factors are those related to:', ['Soil', 'Climate', 'Topography', 'Living organisms'], 0,
-    'E.g., soil depth, texture, pH, fertility and drainage.'],
 ] },
 { p: 'A1', t: 'Crop Production', w: 3, pyq: ['IFoS-2025-A1-Q1d', 'CSE-2014-A1-m23'], q: [
   ['Short-duration varieties help in drylands mainly by:', ['Completing the life cycle within the limited period of soil moisture', 'Needing more water', 'Growing taller', 'Producing more straw'], 0,
@@ -149,14 +147,12 @@
     'The rhizosphere has far more microbes than bulk soil (high R:S ratio).'],
   ['The "priming effect" in soil refers to:', ['Faster decomposition of native organic matter after adding fresh organic material', 'Seed priming', 'Liming effect', 'Nitrogen fixation'], 0,
     'Fresh inputs stimulate microbes that also attack older organic matter.'],
+  ['The earthy smell of moist soil comes mainly from geosmin produced by:', ['Actinomycetes such as *Streptomyces*', 'Earthworms', 'Plant roots', 'Nitrifying bacteria'], 0,
+    'Actinomycetes are also sources of many antibiotics.'],
   ['Soil organic matter raises cation exchange capacity mainly because humus:', ['Has a very large surface area with many negatively charged groups', 'Is positively charged', 'Is inert', 'Contains sand'], 0,
     'Humus CEC can exceed 200 cmol/kg.'],
   ['Soil respiration (CO₂ evolution) is a measure of:', ['Biological activity of soil organisms and roots', 'Soil texture', 'Soil pH', 'Bulk density'], 0,
     'It rises with temperature, moisture and fresh organic inputs.'],
-] },
-{ p: 'A1', t: 'Soil Fertility, Fertilisers & INM', w: 3, pyq: ['IFoS-2025-A1-Q2b', 'IFoS-2021-A1-m03', 'CSE-2016-A1-m01', 'CSE-2009-A1-m04', 'CSE-1998-A1-m01', 'IFoS-2010-A1-m21', 'IFoS-2015-A1-m18', 'CSE-2008-A1-m09', 'IFoS-2011-A1-m24', 'IFoS-2019-A1-m24', 'CSE-2014-A1-m24', 'IFoS-2024-A1-m28'], q: [
-  ['The earthy smell of moist soil comes mainly from geosmin produced by:', ['Actinomycetes such as *Streptomyces*', 'Earthworms', 'Plant roots', 'Nitrifying bacteria'], 0,
-    'Actinomycetes are also sources of many antibiotics.'],
 ] },
 { p: 'A1', t: 'Environment, Organic & Natural Farming', w: 2, pyq: ['IFoS-2025-A1-Q2c', 'CSE-2025-A1-m02', 'IFoS-2022-A1-m04', 'CSE-2021-A1-m03', 'CSE-2019-A1-m04', 'CSE-2016-A1-m02', 'CSE-2010-A1-m02', 'CSE-2013-A1-m03', 'IFoS-2013-A1-m02', 'IFoS-2010-A1-m01', 'IFoS-2020-A1-m02', 'CSE-2020-A1-m02', 'CSE-2023-A1-m01', 'CSE-2020-A1-m01', 'CSE-2024-A1-m03', 'CSE-1996-A1-m02', 'CSE-1999-A1-m03', 'CSE-1995-A1-m01', 'CSE-2013-A1-m02', 'IFoS-2016-A1-m02', 'IFoS-2014-A1-m05', 'CSE-1990-A1-m04', 'CSE-1989-A1-m09', 'IFoS-2023-A1-m24'], q: [
   ['Rising atmospheric CO₂ ("CO₂ fertilisation") benefits which crops more?', ['C₃ crops such as wheat, rice and pulses', 'C₄ crops such as maize and sorghum', 'Both equally', 'Neither'], 0,
@@ -425,10 +421,14 @@
     'Moisture in the pegging zone is vital for pod formation.'],
   ['For sorghum, the critical stages for irrigation are:', ['Booting and flowering (with grain filling)', 'Germination only', 'Harvest', 'Seedling only'], 0,
     'Sorghum otherwise tolerates drought well.'],
+  ['For chickpea, one irrigation is best given at:', ['Pre-flowering or pod development', 'Sowing only', 'Harvest', 'Germination only'], 0,
+    'Excess irrigation causes excessive vegetative growth.'],
   ['The critical phase for irrigating sugarcane is the:', ['Formative (tillering) phase', 'Ripening phase', 'Harvesting phase', 'Germination only'], 0,
     'Stress then reduces tiller number and final cane yield.'],
   ['For cotton, the most critical stages for irrigation are:', ['Flowering and boll development', 'Germination only', 'Picking', 'Seedling'], 0,
     'Stress causes shedding of squares and bolls.'],
+  ['For sunflower, irrigation is critical at:', ['Star-bud, flowering and seed-filling stages', 'Germination only', 'Harvest only', 'Pre-sowing'], 0,
+    'Seed filling needs good moisture for oil content.'],
   ['For mustard, irrigation is most beneficial at:', ['Pre-flowering (branching) and pod-filling stages', 'Harvest', 'Germination only', 'Seedling stage only'], 0,
     'One or two irrigations are usually enough.'],
   ['For potato, the critical stages for irrigation are:', ['Stolon formation, tuber initiation and tuber bulking', 'Planting only', 'Dehaulming', 'Harvest'], 0,
@@ -439,14 +439,6 @@
 { p: 'A1', t: 'Water Management & Irrigation', w: 3, pyq: ['IFoS-2025-A1-Q5e', 'IFoS-2024-A1-m24', 'IFoS-2012-A1-m23', 'CSE-2025-A1-m06', 'IFoS-2018-A1-Q8c'], q: [
   ['For rice, the most critical stages for water stress are:', ['Panicle initiation and flowering', 'Maturity only', 'Nursery only', 'Tillering only'], 0,
     'Stress at flowering causes spikelet sterility.'],
-] },
-{ p: 'A1', t: 'Water Management & Irrigation', w: 3, pyq: ['IFoS-2025-A1-Q5e', 'IFoS-2024-A1-m24', 'IFoS-2012-A1-m23', 'CSE-2025-A1-m06', 'IFoS-2017-A1-Q2a', 'CSE-2024-A1-m22'], q: [
-  ['For chickpea, one irrigation is best given at:', ['Pre-flowering or pod development', 'Sowing only', 'Harvest', 'Germination only'], 0,
-    'Excess irrigation causes excessive vegetative growth.'],
-] },
-{ p: 'A1', t: 'Water Management & Irrigation', w: 3, pyq: ['IFoS-2025-A1-Q5e', 'IFoS-2024-A1-m24', 'IFoS-2012-A1-m23', 'CSE-2025-A1-m06', 'IFoS-2017-A1-Q2d'], q: [
-  ['For sunflower, irrigation is critical at:', ['Star-bud, flowering and seed-filling stages', 'Germination only', 'Harvest only', 'Pre-sowing'], 0,
-    'Seed filling needs good moisture for oil content.'],
 ] },
 { p: 'A1', t: 'Agricultural Extension', w: 2, pyq: ['IFoS-2025-A1-Q6a', 'CSE-2021-A1-m13', 'CSE-2019-A1-m17'], q: [
   ['mKrishi, a mobile agro-advisory platform, was developed by:', ['Tata Consultancy Services (TCS)', 'ITC', 'ICAR only', 'IFFCO'], 0,

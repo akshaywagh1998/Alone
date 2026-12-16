@@ -111,6 +111,8 @@
     'The immature embryo is cultured on a nutrient medium.'],
   ['The first interspecific hybrid obtained through embryo culture was:', ['*Linum perenne* × *L. austriacum* (Laibach, 1925)', 'Triticale', 'Pomato', '*Brassica napus*'], 0,
     'Hannig (1904) had first cultured crucifer embryos.'],
+  ['Haploid barley is produced by the "bulbosum method", in which:', ['Chromosomes of *Hordeum bulbosum* are lost from the hybrid embryo, which is then rescued', 'Pollen is cultured', 'Seeds are irradiated', 'Protoplasts are fused'], 0,
+    'Wheat × maize crosses work similarly.'],
   ['Very young (proembryo) stages are hard to culture because they:', ['Are heterotrophic and need complex media', 'Are autotrophic', 'Are too large', 'Lack cells'], 0,
     'Mature embryos grow on simple media.'],
   ['Coconut milk is added to some culture media because it:', ['Is liquid endosperm with cytokinins such as zeatin', 'Is a source of agar', 'Kills microbes', 'Adds colour'], 0,

@@ -49,6 +49,8 @@
     'Carboxylation and oxygenation compete for the same active site.'],
   ['The photorespiratory (C₂) cycle runs through:', ['Chloroplast, peroxisome and mitochondrion', 'Chloroplast only', 'Nucleus and cytosol', 'Vacuole and Golgi'], 0,
     'This compartmentation is a classic exam point.'],
+  ['In peroxisomes during photorespiration, glycolate is converted to:', ['Glyoxylate and then glycine', 'Serine directly', 'Sucrose', 'Malate'], 0,
+    'H₂O₂ formed is destroyed by catalase.'],
   ['In mitochondria, two glycine molecules give:', ['Serine, CO₂ and NH₃', 'Glucose', 'Malate and ATP', 'Glutamate'], 0,
     'This is where photorespiratory CO₂ is released.'],
   ['Photorespiration increases at high temperature because:', ['O₂ solubility relative to CO₂ rises and RuBisCO favours oxygenation', 'Light falls', 'CO₂ rises', 'Stomata open wider'], 0,

@@ -13,6 +13,8 @@
     'A Southern blot only shows that the gene is present.'],
   ['Southern, northern and western blots detect respectively:', ['DNA, RNA and protein', 'RNA, DNA and lipid', 'Protein, DNA and RNA', 'Lipid, protein and DNA'], 0,
     'E. M. Southern devised DNA blotting in 1975.'],
+  ['Fluorescence in situ hybridisation (FISH) is used to:', ['Locate specific DNA sequences on chromosomes with fluorescent probes', 'Measure enzyme activity', 'Sequence proteins', 'Count stomata'], 0,
+    'It helps identify chromosomes and genome composition in hybrids.'],
   ['Compared with morphological markers, molecular markers are:', ['Numerous, unaffected by environment and scorable at any growth stage', 'Few and environment-dependent', 'Visible only in flowers', 'Always dominant'], 0,
     'They support marker-assisted selection, mapping and diversity studies.'],
   ['Messenger RNA leaves the nucleus:', ['Through nuclear pore complexes, after capping, splicing and polyadenylation', 'By diffusing through the nuclear membrane', 'Only during mitosis', 'Through mitochondria'], 0,

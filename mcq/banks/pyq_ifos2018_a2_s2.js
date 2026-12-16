@@ -217,14 +217,12 @@
     'Fusarium wilt is favoured by warm, light, acid soils.'],
   ['A useful measure against bacterial wilt in brinjal is:', ['Grafting onto resistant rootstocks such as *Solanum torvum*', 'Spraying fungicides', 'Heavy nitrogen', 'Waterlogging the field'], 0,
     'Resistant varieties and crop rotation also help.'],
+  ['Arka Rakshak, an IIHR tomato hybrid, resists:', ['Leaf curl virus, bacterial wilt and early blight', 'Fusarium wilt only', 'Late blight only', 'Nematodes only'], 0,
+    'It was the first triple disease-resistant tomato hybrid in India.'],
   ['Fusarium wilt of vegetables is managed by:', ['Soil solarisation, *Trichoderma*, fungicide drenching and resistant varieties', 'Antibiotics', 'Insecticides', 'Deep flooding only'], 0,
     'Fusarium survives for years in the soil as chlamydospores.'],
   ['Bacterial wilt of cucurbits, spread by cucumber beetles, is caused by:', ['*Erwinia tracheiphila*', '*Ralstonia solanacearum*', '*Fusarium oxysporum*', '*Pythium*'], 0,
     'Controlling the beetles prevents the disease.']
-] },
-{ p: 'A2', t: 'Crop Diseases & Nematodes', w: 3, pyq: ['IFoS-2018-A2-Q7a', 'IFoS-2022-A2-m10', 'IFoS-2021-A2-m11', 'CSE-2019-A2-m09', 'CSE-2019-A2-m11', 'CSE-2019-A2-m12', 'IFoS-2019-A2-m07', 'CSE-2009-A2-m14', 'IFoS-2003-A2-m14', 'IFoS-2003-A2-m15', 'IFoS-2003-A2-m17', 'CSE-2002-A2-m06', 'CSE-2020-A2-m08', 'CSE-2013-A2-m15', 'CSE-2005-A2-m09', 'CSE-1993-A2-m12', 'CSE-2006-A2-m05', 'CSE-2007-A2-m05', 'CSE-1990-A2-m13', 'CSE-1992-A2-m09', 'CSE-1995-A2-m07', 'IFoS-2023-A2-m20', 'IFoS-2005-A2-m11', 'CSE-2006-A2-m09'], q: [
-  ['Arka Rakshak, an IIHR tomato hybrid, resists:', ['Leaf curl virus, bacterial wilt and early blight', 'Fusarium wilt only', 'Late blight only', 'Nematodes only'], 0,
-    'It was the first triple disease-resistant tomato hybrid in India.'],
 ] },
 { p: 'A2', t: 'Insect Pests & IPM', w: 3, pyq: ['IFoS-2018-A2-Q7b', 'CSE-2015-A2-m29', 'IFoS-2010-A2-m25'], q: [
   ['A parasitoid is an insect that:', ['Develops in or on a single host and eventually kills it, while the adult lives free', 'Eats many prey in its lifetime', 'Feeds only on plants', 'Lives with its host without harming it'], 0,

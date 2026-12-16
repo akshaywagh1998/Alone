@@ -185,13 +185,11 @@
     'Wounding can produce extra (traumatic) ducts.'],
   ['The wood of *Gnetum* is unusual among gymnosperms because it has:', ['Vessels, and in some species successive cambia', 'No tracheids', 'No rays', 'Sieve tubes in the xylem'], 0,
     '*G. ula* stems show several rings of vascular tissue.'],
+  ['Early wood differs from late wood in having:', ['Wider, thinner-walled tracheids', 'Narrow, thick-walled tracheids', 'Vessels', 'No cells'], 0,
+    'The sharp change at the end of late wood marks an annual ring.'],
   ['Gymnosperm wood is called "softwood" because it is:', ['Non-porous, lacking vessels', 'Always physically soft', 'Without lignin', 'Rich in fibres'], 0,
     'Dicot "hardwood" is porous with vessels; balsa is a soft hardwood.'],
   ['Ray tracheids and ray parenchyma together form the:', ['Heterogeneous rays of *Pinus*', 'Phloem of *Cycas*', 'Cortex of *Gnetum*', 'Pith of *Ginkgo*'], 0,
     'Ray tracheids have bordered pits; *Pinus* ray tracheids are dentate.']
-] },
-{ p: 'B1', t: 'Gymnosperms', w: 2, pyq: ['IFoS-2025-B1-m05', 'IFoS-2003-B1-m21', 'CSE-1994-B1-m26', 'IFoS-2005-B1-m23', 'IFoS-2013-B1-m06', 'CSE-2005-B1-m04', 'IFoS-2003-B1-m08', 'CSE-1998-B1-m10', 'CSE-1992-B1-m08', 'CSE-2010-B1-m08', 'CSE-1989-B1-m07', 'CSE-1992-B1-m11', 'CSE-2025-B1-m14', 'IFoS-2009-B1-m05', 'CSE-1994-B1-m10', 'CSE-2016-B1-m06', 'CSE-1989-B1-m06', 'IFoS-2001-B1-m03', 'CSE-1993-B1-m13', 'CSE-1992-B1-m24', 'CSE-1994-B1-m20', 'IFoS-2016-B1-Q5f', 'IFoS-2016-B1-Q5b'], q: [
-  ['Early wood differs from late wood in having:', ['Wider, thinner-walled tracheids', 'Narrow, thick-walled tracheids', 'Vessels', 'No cells'], 0,
-    'The sharp change at the end of late wood marks an annual ring.'],
 ] }
 );
