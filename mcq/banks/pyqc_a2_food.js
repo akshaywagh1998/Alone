@@ -110,6 +110,10 @@
   ['Among common fruits, an outstanding source of vitamin C is:', ['Aonla (Indian gooseberry)', 'Banana', 'Grape', 'Apple'], 0,
     'Aonla has several hundred mg of vitamin C per 100 g; guava is also rich.']
 ] },
+{ p: 'A2', t: 'Food Security & Nutrition', w: 2, pyq: ['CSE-1995-A2-m34', 'CSE-2025-A2-m26', 'IFoS-2003-A2-m33', 'CSE-2014-A2-m29', 'CSE-2023-A2-m24', 'CSE-2021-A2-m22', 'IFoS-2015-A2-m30', 'IFoS-2011-A2-m14', 'IFoS-2015-A2-m10', 'IFoS-2015-A2-m06', 'IFoS-2011-A2-m26', 'IFoS-2010-A2-m27', 'IFoS-2017-A2-Q8b', 'IFoS-2023-A2-m19', 'IFoS-2001-A2-m34'], q: [
+  ['Eating cereals with pulses improves protein quality because:', ['Cereals are low in lysine and pulses low in methionine, so they complement each other', 'Both are rich in fat', 'Pulses lack all amino acids', 'Cereals contain no protein'], 0,
+    'Dal–rice and roti–dal are traditional complementary meals.'],
+] },
 { p: 'A2', t: 'Post-harvest & Food Processing', w: 2, pyq: ['CSE-2026-A2-Q8c', 'CSE-2022-A2-m28', 'IFoS-2012-A2-m29', 'CSE-1995-A2-m30', 'IFoS-2003-A2-m32', 'IFoS-2003-A2-m31', 'IFoS-2003-A2-m34', 'CSE-2018-A2-m28', 'IFoS-2016-A2-m29', 'CSE-2010-A2-m29', 'IFoS-2023-A2-m05', 'CSE-1997-A2-m04', 'CSE-1989-A2-m01', 'CSE-1993-A2-m05', 'CSE-1989-A2-m02'], q: [
   ['Major causes of post-harvest losses of fruits and vegetables in India are:', ['High perishability, rough handling, lack of cold chain and storage, and poor transport', 'Excessive processing', 'Too many cold stores', 'Low production'], 0,
     'Grading, proper packaging, pre-cooling and cold chains reduce losses.'],

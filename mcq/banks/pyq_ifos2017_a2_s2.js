@@ -284,10 +284,6 @@
   ['Stunting in children is measured by:', ['Low height-for-age', 'Low weight-for-height', 'Low weight-for-age', 'High BMI'], 0,
     'Wasting is low weight-for-height; underweight is low weight-for-age.'],
 ] },
-{ p: 'A2', t: 'Food Security & Nutrition', w: 3, pyq: ['IFoS-2017-A2-Q8b', 'IFoS-2023-A2-m19', 'IFoS-2001-A2-m34', 'CSE-1995-A2-m34', 'CSE-2025-A2-m26', 'IFoS-2003-A2-m33', 'CSE-2014-A2-m29', 'CSE-2023-A2-m24', 'CSE-2021-A2-m22', 'IFoS-2015-A2-m30', 'IFoS-2011-A2-m14', 'IFoS-2015-A2-m10', 'IFoS-2015-A2-m06', 'IFoS-2011-A2-m26', 'IFoS-2010-A2-m27'], q: [
-  ['Combining cereals and pulses improves protein quality because:', ['Cereals lack lysine and pulses lack methionine, so each makes up for the other', 'Both lack all amino acids', 'Pulses have no protein', 'Cereals have no protein'], 0,
-    'Dal–rice and khichdi are good examples.'],
-] },
 { p: 'A2', t: 'Floriculture & Landscaping', w: 2, pyq: ['IFoS-2017-A2-Q8c', 'IFoS-2004-A2-m06', 'IFoS-2004-A2-m05'], q: [
   ['Chrysanthemum is a:', ['Short-day plant of the family Asteraceae', 'Long-day plant of Rosaceae', 'Day-neutral grass', 'Bulbous monocot'], 0,
     'It is called the "Queen of the East".'],

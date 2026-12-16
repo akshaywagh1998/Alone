@@ -38,7 +38,7 @@ Same-paper repeats were removed only when the surviving drill could carry their 
 | `pyq_ifos2017_a1_s1.js` | 170 | 163 | 7 |
 | `pyq_ifos2017_a1_s2.js` | 130 | 123 | 7 |
 | `pyq_ifos2017_a2_s1.js` | 140 | 133 | 7 |
-| `pyq_ifos2017_a2_s2.js` | 140 | 137 | 3 |
+| `pyq_ifos2017_a2_s2.js` | 140 | 136 | 4 |
 | `pyq_ifos2017_b1_s1.js` | 170 | 170 | 0 |
 | `pyq_ifos2017_b1_s2.js` | 150 | 143 | 7 |
 | `pyq_ifos2017_b2.js` | 220 | 209 | 11 |
@@ -63,7 +63,7 @@ Same-paper repeats were removed only when the surviving drill could carry their 
 | `pyqc_a1_weed.js` | 30 | 27 | 3 |
 | `pyqc_a2_breed.js` | 70 | 69 | 1 |
 | `pyqc_a2_dis.js` | 100 | 98 | 2 |
-| `pyqc_a2_food.js` | 90 | 78 | 12 |
+| `pyqc_a2_food.js` | 90 | 79 | 11 |
 | `pyqc_a2_gen.js` | 50 | 48 | 2 |
 | `pyqc_a2_hort.js` | 60 | 57 | 3 |
 | `pyqc_a2_misc.js` | 150 | 147 | 3 |
@@ -494,7 +494,7 @@ Same-paper repeats were removed only when the surviving drill could carry their 
 | 397 | `A2-175bkld` (survivor), `A2-rghs78` | Resolved | `A2-rghs78` | Same skill; retained unchanged and combined PYQ links. |
 | 398 | `A2-ci7s5u` (survivor), `A2-1v80yt0` | Resolved | `A2-1v80yt0` | Same skill; retained unchanged and combined PYQ links. |
 | 399 | `A2-bhvxxh` (survivor), `A2-x7d4za` | Resolved | `A2-x7d4za` | Same skill; retained unchanged and combined PYQ links. |
-| 400 | `A2-ggkyc1` (survivor), `A2-f8bmgc` | Resolved | `A2-f8bmgc` | Same skill; retained unchanged and combined PYQ links. |
+| 400 | `A2-ggkyc1`, `A2-f8bmgc` (survivor) | Resolved | `A2-ggkyc1` | Kept the wording that says amino acids are low, not absent; combined PYQ links. |
 | 401 | `B1-1b0ib1b` (survivor), `B1-1r8sob8` | Resolved | `B1-1r8sob8` | Same skill; retained unchanged and combined PYQ links. |
 | 402 | `B1-b9ucmq`, `A2-104v2lc` | Kept | — | Separate paper banks; no cross-paper links. |
 | 403 | `B1-1n1q176`, `A2-dzqut2` | Kept | — | Separate paper banks; no cross-paper links. |
