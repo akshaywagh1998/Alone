@@ -265,8 +265,8 @@
     'Good planning lowers running costs for decades.']
 ] },
 { p: 'A2', t: 'Food Security & Nutrition', w: 3, pyq: ['IFoS-2017-A2-Q8b', 'IFoS-2023-A2-m19', 'IFoS-2001-A2-m34'], q: [
-  ['Kwashiorkor is caused mainly by:', ['Protein deficiency with a relatively adequate calorie intake', 'Excess protein', 'Vitamin C deficiency', 'Iodine deficiency'], 0,
-    'Cicely Williams described it in Ghana in 1933.'],
+  ['Which finding in an undernourished child suggests kwashiorkor even when weight alone does not indicate severe wasting?', ['Bilateral pitting oedema', 'A goitre without oedema', 'Bleeding gums without oedema', 'Poor night vision without oedema'], 0,
+    'Bilateral pitting oedema is characteristic of kwashiorkor. Fluid retention can raise measured weight and mask wasting.'],
   ['Kwashiorkor is recognised by:', ['Oedema, "flaky-paint" skin, a moon face and a fatty liver', 'Severe wasting without oedema', 'Night blindness', 'Goitre'], 0,
     'The oedema can hide the underlying weight loss.'],
   ['Marasmus is caused by:', ['A severe deficiency of both energy and protein', 'Excess calories', 'Protein deficiency alone with enough calories', 'Iron deficiency'], 0,

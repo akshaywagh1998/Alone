@@ -19,7 +19,6 @@ window.IFOS_PYQ_TOPICS = ["Agroecology, Climate & Environment", "Agroforestry & 
   ["IFoS-2024-A1-m05", 15, "Differentiate between soil productivity and soil fertility. Explain the factors affecting soil productivity.", "v", 0],
   ["CSE-2023-A1-m01", 0, "Discuss the response of crop plants to rising temperature and carbon dioxide levels in relation to climate change, with suitable examples.", "v", 0],
   ["CSE-2023-A1-m02", 20, "What do you understand by agroecology? How does agroecology help in crop distribution and sustainable food production?", "v", 0],
-  ["IFoS-2023-A1-m01", 0, "examples.", "v", 0],
   ["IFoS-2023-A1-m02", 0, "Give an account of agricultural practices affecting sustainability of natural resources.", "v", 0],
   ["IFoS-2023-A1-m03", 0, "Describe the good cultivation practices for short-term initial control of weeds in crops.", "v", 0],
   ["IFoS-2023-A1-m04", 0, "Give an elaborate account of agronomic practices for managing the problems of environmental pollution.", "v", 0],
@@ -871,7 +870,8 @@ window.IFOS_PYQ_TOPICS = ["Agroecology, Climate & Environment", "Agroforestry & 
   ["IFoS-2023-A1-m22", 0, "Elaborate the strategy for increasing production of vegetable oil in India.", "v", 14],
   ["IFoS-2023-A1-m23", 0, "State the differences between green manuring and brown manuring, and write the advantages of brown manuring.", "v", 14],
   ["IFoS-2023-A1-m24", 0, "Discuss the effects of abiotic stresses on agricultural production.", "v", 14],
-  ["IFoS-2023-A1-m25", 0, "Give an account of merits and demerits of nanofertilizers with suitable", "v", 14],
+  // Q1(d), 2023 IFoS Agriculture I: the former m01 was the last word of m25.
+  ["IFoS-2023-A1-m25", 8, "Give an account of merits and demerits of nanofertilizers with suitable examples.", "v", 14],
   ["IFoS-2023-A1-m26", 10, "Describe the role of biofertilizers in success of integrated nutrient management and nutrient availability in India.", "v", 14],
   ["CSE-2022-A1-m23", 10, "How to enhance nitrogen use efficiency in transplanted rice?", "v", 14],
   ["IFoS-2022-A1-m24", 0, "Enumerate various types of nitrogenous fertilizers. Briefly describe the role and benefits of neem-coated urea and nano urea in improving nitrogen use efficiency.", "v", 14],
@@ -2152,8 +2152,8 @@ window.IFOS_PYQ_TOPICS = ["Agroecology, Climate & Environment", "Agroforestry & 
   ["CSE-2024-A2-m19", 0, "Explain the properties and functions of enzymes in plants.", "v", 10],
   ["CSE-2024-A2-m20", 20, "Describe the process of anaerobic respiration and explain the factors affecting respiration.", "v", 10],
   ["CSE-2024-A2-m21", 20, "Define water stress. Discuss the effects of water stress on anatomical and physiological changes in plant growth. Also discuss soil and weather based plant water stress indicators.", "v", 10],
-  ["IFoS-2024-A2-m22", 0, "Write in detail about different phases of growth and growth curve. Also explain the determinate and indeterminate types of growth in crops with suitable", "v", 10],
-  ["IFoS-2024-A2-m23", 0, "examples.", "v", 10],
+  // Q5(a), 2024 IFoS Agriculture II: the former m23 was the last word of m22.
+  ["IFoS-2024-A2-m22", 0, "Write in detail about different phases of growth and growth curve. Also explain the determinate and indeterminate types of growth in crops with suitable examples.", "v", 10],
   ["IFoS-2024-A2-m24", 0, "Write the symptoms and management of late blight and golden cyst nematode in potato.", "v", 10],
   ["IFoS-2024-A2-m25", 0, "Discuss the importance of fruits and vegetables in human nutrition.", "v", 10],
   ["IFoS-2024-A2-m26", 0, "Write the symptoms and management of shoot and fruit borer in brinjal and diamondback moth in cabbage.", "v", 10],
@@ -3083,7 +3083,7 @@ window.IFOS_PYQ_TOPICS = ["Agroecology, Climate & Environment", "Agroforestry & 
   ["CSE-1994-B1-m04", 0, "Explain the soral thpes in fems based on the order of development of Sporangia. What is phyletic slide?", "v", 20],
   ["CSE-1994-B1-m05", 0, "indicate the role of anatomy in angiosperm systematic.", "v", 20],
   ["CSE-1994-B1-m06", 0, "What is periderm? Explain its development in monocoty ledons.", "v", 20],
-  ["CSE-1994-B1-m07", 0, "Distinguish between", "v", 20],
+  // CSE-1994-B1-m07 omitted: comparison heading without verified subparts.
   ["CSE-1994-B1-m08", 0, "Polygonum and Oenothera types of embryo sac", "v", 20],
   ["CSE-1994-B1-m09", 0, "What is stomatal apparatus? Explain the different stomata types.", "v", 20],
   ["CSE-1994-B1-m10", 0, "Vessel less angiosperms", "v", 20],
@@ -3411,7 +3411,7 @@ window.IFOS_PYQ_TOPICS = ["Agroecology, Climate & Environment", "Agroforestry & 
   ["CSE-1994-B1-m17", 0, "Give the floral formula and draw the floral diagram a diandrous orchid.", "v", 21],
   ["CSE-1994-B1-m18", 0, "Manila hemp", "v", 21],
   ["CSE-1993-B1-m08", 0, "How would you differentiate between a leafy liverwort and a moss?", "v", 21],
-  ["CSE-1993-B1-m09", 0, "Write in brief about any four", "v", 21],
+  // CSE-1993-B1-m09 omitted: short-note instruction without verified topics.
   ["CSE-1993-B1-m10", 0, "Why international rules of botanical nomenclature are important and when were they propounded? What are the main principles governing these rules?", "v", 21],
   ["CSE-1993-B1-m11", 0, "Discuss the role of biosystematics in the understanding of the taxonomy of angiosperms.", "v", 21],
   ["CSE-1993-B1-m12", 0, "What is it useful in agro-forestry?", "v", 21],
@@ -3440,7 +3440,7 @@ window.IFOS_PYQ_TOPICS = ["Agroecology, Climate & Environment", "Agroforestry & 
   ["CSE-1990-B1-m19", 0, "Importance of the study of photochemistry in taxonomy.", "v", 21],
   ["CSE-1990-B1-m20", 0, "State the distinguishing characters of Rosaceous and the affinities of the taxon with Rannunculaceae and Leguminous. Mention five India fruit plants of the family.", "v", 21],
   ["CSE-1990-B1-m21", 0, "Place the following genera to their respective families and indicate their economic importance", "v", 21],
-  ["CSE-1989-B1-m11", 0, "Comment briefly on any three of the following", "v", 21],
+  // CSE-1989-B1-m11 omitted: short-note instruction without verified topics.
   ["CSE-1989-B1-m12", 0, "How many nuclei are ultimately formed in germinated angiosperm pollen? What is the fate of each of these nuclei?", "v", 21],
   ["CSE-1989-B1-m13", 0, "discuss the differences between the systems of classification of Engler and Hutchinson. Which of these system do you consider more phylogenetic? Give reasons.", "v", 21],
   ["CSE-1989-B1-m14", 0, "Distinguish between any three of the following pairs: Actinostele and Atactostele", "v", 21],
@@ -5293,7 +5293,7 @@ window.IFOS_PYQ_TOPICS = ["Agroecology, Climate & Environment", "Agroforestry & 
   ["IFoS-2010-B2-m18", 10, "Although Y chromosome of Drosophila is heterochromatic and remains “inactive”, lackof Y chromosome results in sterile males. How \\doe§ the mere presence of “inactive Y” chromosome make them fertile ? .", "v", 17],
   ["CSE-2010-B2-m13", 0, "Spontaneous mutations", "v", 17],
   ["CSE-2010-B2-m14", 0, "Normal distribution.", "v", 17],
-  ["CSE-2010-B2-m15", 0, "Distinguish between", "v", 17],
+  ["CSE-2010-B2-m15", 30, "Distinguish between: (i) Smooth and rough ER; (ii) Ribosomes and Peroxisomes; (iii) Membrane proteins in ion transport.", "v", 24],
   ["CSE-2010-B2-m16", 0, "How would you distinguish between enzymes and co-enzymes?", "v", 17],
   ["CSE-2009-B2-m04", 0, "Distinguish between Heterochromatin and Euchromatin.", "v", 17],
   ["IFoS-2009-B2-m09", 10, "Chi-square test", "v", 17],
@@ -5690,7 +5690,7 @@ window.IFOS_PYQ_TOPICS = ["Agroecology, Climate & Environment", "Agroforestry & 
   ["CSE-2015-B2-m21", 15, "Enumerate the salient features of water relations in crop plants.", "v", 33],
   ["CSE-2015-B2-m22", 0, "What are the characteristics of phytochrome induced responses in flowering of higher plants ? How do they control flowering ?", "v", 33],
   ["CSE-2015-B2-m23", 15, "Describe the mechanism of CO2 fixation in CAM plants.", "v", 33],
-  ["IFoS-2015-B2-m20", 0, "e984fc4f5a068a94 LF.5. EXAM-G3015 C-GEQ-O-CPUB BOTANY Paper - 11 ; Time Allowed : Three Hours | Maximum Marks : 200 Question Paper Specific Instructions Please read each of the following instructions carefully before attempting questions : ' There are EIGHT questions in all, out of which FIVE are to be attempted. I Questions no. 1 and 5 are compulsory. Out of the remaining SIX questions, THREE are to be att:émpted selecting at least ONE question from each of the two Sections A and B. Attempts of questions shall be counted in sequential order. Unless struck off, attempt of a question shall be counted even if attempted partly. Any page or portion of the page left blank in the Question-cum-Answer Booklet must be clearly struck off. All questions carry equal marks. The number of marks carried by a question/part is indicated against it. Answers must be written in ENGLISH only. ! Neat lsketches may be drawn, wherever required. ]", "v", 33],
+  // IFoS-2015-B2-m20 omitted: exam cover-page instructions, not a question.
   ["IFoS-2015-B2-m21", 20, "% ratio is not only a primary sex determining signal but has several major regulatory genes in function. Discuss what role do they play in sex differentiation, with suitable examples", "v", 33],
   ["IFoS-2015-B2-m22", 8, "\"Tricarboxylic acid cycle is an amphibolic process.\" Explain", "v", 33],
   ["IFoS-2015-B2-m23", 20, "Trace the physiological changes associated with the process of seed i germination. How 1is the process of germination regulated by t phytchormones ?", "v", 33],

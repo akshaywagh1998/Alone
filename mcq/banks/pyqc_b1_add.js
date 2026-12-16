@@ -24,7 +24,7 @@
 ] },
 { p: 'B1', t: 'Gymnosperms', w: 2, pyq: ['CSE-2026-B1-m11', 'CSE-2026-B1-m04', 'IFoS-2015-B1-Q4a', 'IFoS-2016-B1-Q5g'], q: [
   ['The geological time scale divides the Phanerozoic into the eras:', ['Palaeozoic, Mesozoic and Cenozoic', 'Archaean, Silurian and Jurassic', 'Cambrian, Devonian and Permian', 'Precambrian and Quaternary only'], 0,
-    'The Precambrian came before, with only algae and bacteria.'],
+    'The Precambrian preceded the Phanerozoic and included both early microbial life and multicellular organisms such as the Ediacaran biota.'],
   ['The earliest known vascular land plants, such as *Cooksonia*, appear in the:', ['Silurian period', 'Cretaceous period', 'Tertiary period', 'Permian period'], 0,
     'Early Devonian *Rhynia* is preserved in the Rhynie chert of Scotland.'],
   ['The Carboniferous is called the "Age of Pteridophytes" because:', ['Giant lycopods (*Lepidodendron*) and *Calamites* formed coal-forming swamp forests', 'Angiosperms dominated', 'Only algae existed', 'Gymnosperms first appeared then'], 0,

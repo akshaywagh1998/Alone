@@ -154,7 +154,7 @@
   ['Plants used in energy plantations for firewood include:', ['*Leucaena*, *Casuarina* and *Prosopis*', '*Tectona* and *Santalum*', '*Oryza* and *Triticum*', '*Coffea* and *Camellia*'], 0,
     'They grow fast and coppice well.']
 ] },
-{ p: 'B2', t: 'Molecular Biology', w: 1, pyq: ['IFoS-2015-B2-m03', 'IFoS-2007-B2-m19', 'IFoS-2019-B2-m22', 'CSE-2012-B2-m13', 'IFoS-2010-B2-m14', 'CSE-2017-B2-m01', 'CSE-2006-B2-m04', 'CSE-1986-B2-m08', 'CSE-1986-B2-m09', 'CSE-1986-B2-m10', 'CSE-2020-B2-m14', 'CSE-2016-B2-m14', 'CSE-1995-B2-m08', 'CSE-1994-B2-m10', 'CSE-2010-B2-m15', 'IFoS-2015-B2-m20'], q: [
+{ p: 'B2', t: 'Molecular Biology', w: 1, pyq: ['IFoS-2015-B2-m03', 'IFoS-2007-B2-m19', 'IFoS-2019-B2-m22', 'CSE-2012-B2-m13', 'IFoS-2010-B2-m14', 'CSE-2017-B2-m01', 'CSE-2006-B2-m04', 'CSE-1986-B2-m08', 'CSE-1986-B2-m09', 'CSE-1986-B2-m10', 'CSE-2020-B2-m14', 'CSE-2016-B2-m14', 'CSE-1995-B2-m08', 'CSE-1994-B2-m10'], q: [
   ['Prions should not be grouped with viruses because they:', ['Have no nucleic acid and are made only of protein', 'Have DNA and a capsid', 'Are bacteria', 'Need a plant host'], 0,
     'They resist UV and nucleases that destroy viruses.'],
   ['Prions multiply by:', ['Misfolded PrPˢᶜ converting normal PrPᶜ into the misfolded form', 'Copying their DNA', 'Reverse transcription', 'Binary fission'], 0,

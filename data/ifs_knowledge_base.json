@@ -173,7 +173,13 @@
               "id": "mcq_bot_04",
               "difficulty": "HARD",
               "type": "match_the_following",
-              "question": "Match List-I (Spore stage of *Puccinia graminis*) with List-II (Host and ploidy level):\nList-I:\nA. Urediniospore\nB. Aeciospore\nC. Basidiospore\nD. Teliospore\n\nList-II:\n1. Barberry (*Berberis*), Dikaryotic (n+n)\n2. Wheat (*Triticum*), Dikaryotic (n+n), repeating stage\n3. Soil/Debris, Karyogamy -> Diploid (2n)\n4. Epibasidium, Haploid (n)\n\nCodes:\n(a) A-2, B-1, C-4, D-3\n(b) A-1, B-2, C-3, D-4\n(c) A-2, B-4, C-1, D-3\n(d) A-3, B-1, C-4, D-2",
+              "question": "Match List-I (Spore stage of *Puccinia graminis*) with List-II (Host and ploidy level):\nList-I:\nA. Urediniospore\nB. Aeciospore\nC. Basidiospore\nD. Teliospore\n\nList-II:\n1. Barberry (*Berberis*), Dikaryotic (n+n)\n2. Wheat (*Triticum*), Dikaryotic (n+n), repeating stage\n3. Soil/Debris, Karyogamy -> Diploid (2n)\n4. Epibasidium, Haploid (n)",
+              "options": [
+                "(a) A-2, B-1, C-4, D-3",
+                "(b) A-1, B-2, C-3, D-4",
+                "(c) A-2, B-4, C-1, D-3",
+                "(d) A-3, B-1, C-4, D-2"
+              ],
               "answer": "(a)",
               "rationale": "Urediniospores (A-2) are repeating dikaryotic (n+n) spores on wheat that spread epidemic; Aeciospores (B-1) form in cluster cups on barberry underside and infect wheat (n+n); Basidiospores (C-4) are haploid (n) resulting from meiosis; Teliospores (D-3) are resting 2-celled spores where karyogamy converts n+n to 2n.",
               "distractor_breakdown": "Remember: Urediniospores = Wheat repeating cycle; Aeciospores = Bridge from Barberry to Wheat; Basidiospores = Meiotic haploids.",
@@ -655,7 +661,13 @@
               "id": "mcq_agri_01",
               "difficulty": "HARD",
               "type": "match_the_following",
-              "question": "Match the Soil Problem in List-I with its Diagnostic Chemical Criteria in List-II:\nList-I:\nA. Saline Soil\nB. Sodic (Alkali) Soil\nC. Saline-Sodic Soil\nD. Acid Soil\n\nList-II:\n1. pH > 8.5, EC < 4 dS/m, ESP > 15\n2. pH < 8.5, EC > 4 dS/m, ESP < 15\n3. pH variable, EC > 4 dS/m, ESP > 15\n4. pH < 5.5, high exchangeable Al3+\n\nCodes:\n(a) A-2, B-1, C-3, D-4\n(b) A-1, B-2, C-3, D-4\n(c) A-2, B-3, C-1, D-4\n(d) A-4, B-1, C-2, D-3",
+              "question": "Match the Soil Problem in List-I with its Diagnostic Chemical Criteria in List-II:\nList-I:\nA. Saline Soil\nB. Sodic (Alkali) Soil\nC. Saline-Sodic Soil\nD. Acid Soil\n\nList-II:\n1. pH > 8.5, EC < 4 dS/m, ESP > 15\n2. pH < 8.5, EC > 4 dS/m, ESP < 15\n3. pH variable, EC > 4 dS/m, ESP > 15\n4. pH < 5.5, high exchangeable Al3+",
+              "options": [
+                "(a) A-2, B-1, C-3, D-4",
+                "(b) A-1, B-2, C-3, D-4",
+                "(c) A-2, B-3, C-1, D-4",
+                "(d) A-4, B-1, C-2, D-3"
+              ],
               "answer": "(a)",
               "rationale": "Classic USDA Classification: Saline soil has EC > 4 dS/m, ESP < 15, pH < 8.5 (White alkali; excess neutral soluble salts). Sodic soil has EC < 4 dS/m, ESP > 15, pH > 8.5 (Black alkali; excess exchangeable sodium dispersing colloids). Saline-sodic combines EC > 4 and ESP > 15.",
               "distractor_breakdown": "Never confuse Saline (high EC, low ESP, white crust) with Sodic (high ESP > 15, high pH > 8.5, black dispersion).",
@@ -946,7 +958,13 @@
               "id": "mcq_agri_06",
               "difficulty": "MEDIUM",
               "type": "match_the_following",
-              "question": "Match the Seed Class in List-I with its official Certification Tag Color in List-II:\nList-I:\nA. Breeder Seed\nB. Foundation Seed\nC. Certified Seed\nD. Truthful Labelled Seed\n\nList-II:\n1. Azure Blue\n2. Golden Yellow\n3. Opal Green\n4. White\n\nCodes:\n(a) A-2, B-4, C-1, D-3\n(b) A-4, B-2, C-1, D-3\n(c) A-2, B-1, C-4, D-3\n(d) A-1, B-4, C-2, D-3",
+              "question": "Match the Seed Class in List-I with its official Certification Tag Color in List-II:\nList-I:\nA. Breeder Seed\nB. Foundation Seed\nC. Certified Seed\nD. Truthful Labelled Seed\n\nList-II:\n1. Azure Blue\n2. Golden Yellow\n3. Opal Green\n4. White",
+              "options": [
+                "(a) A-2, B-4, C-1, D-3",
+                "(b) A-4, B-2, C-1, D-3",
+                "(c) A-2, B-1, C-4, D-3",
+                "(d) A-1, B-4, C-2, D-3"
+              ],
               "answer": "(a)",
               "rationale": "Indian Seed Certification Standard: Breeder Seed = Golden Yellow tag; Foundation Seed = White tag; Certified Seed = Azure Blue tag; Truthful Labelled (TL) Seed = Opal Green tag.",
               "distractor_breakdown": "A favorite factual question in UPSC IFS Paper II. Remember: Gold -> White -> Blue -> Green.",

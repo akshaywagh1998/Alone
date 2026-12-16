@@ -17,8 +17,8 @@
     'The relative pronoun "who" refers to "those officers" (plural), so the verb is plural.'],
   ['Choose the correct option: "Scarcely had he reached the camp ___ it began to rain."', ['when', 'than', 'then', 'that'], 0,
     'Fixed pairs: scarcely/hardly…when; no sooner…than. Note the inversion "had he reached".'],
-  ['Choose the correct option: "He said that he ___ tired after the long patrol."', ['was', 'is', 'will be', 'has been'], 0,
-    'Sequence of tenses: a past reporting verb is followed by a past tense in the reported clause (unless it states a universal truth).'],
+  ['Backshift the present tense in "I am tired after the long patrol": He said that he ___ tired after the long patrol.', ['was', 'is', 'will be', 'has been'], 0,
+    'Backshifting changes "am" to "was" here. In ordinary reported speech, backshift is not always needed if the situation is still true or relevant.'],
   ['Choose the correct option: "Unless you work hard, you ___ fail."', ['will', 'will not', 'would not', 'do not'], 0,
     '"Unless" already means "if not", so no second negative: "Unless you work hard, you will fail."'],
   ['Choose the correct option: "The jury ___ divided in their opinions."', ['were', 'was', 'is', 'has'], 0,
@@ -124,7 +124,7 @@
   ['Which should be LEFT OUT of a précis?', ['Illustrations, examples and repetitions', 'The central idea', 'Key supporting arguments', 'The author’s conclusion'], 0, 'Keep the thesis, the main arguments and the conclusion; drop examples, figures of speech and repetition.'],
   ['A good title for a précis should be:', ['Short and express the central theme', 'A full sentence summarising all points', 'The first line of the passage', 'Humorous to attract attention'], 0, 'It can be a phrase — for example, "Forests as Water Towers".'],
   ['Read: "Forests regulate the water cycle. Their litter and roots hold rain, recharge aquifers and release water slowly, so streams flow even in the dry months. When catchments are cleared, floods and droughts both become more frequent."\nThe central idea is that forests:', ['Moderate water flow, reducing both floods and dry-season scarcity', 'Increase annual rainfall everywhere', 'Cause floods when they grow too dense', 'Are important only in the monsoon'], 0, 'The passage links forest cover to steadier stream flow; "increase rainfall" is not stated — do not import outside knowledge into comprehension answers.'],
-  ['In the same passage, the word "catchments" most nearly means:', ['Areas from which rainfall drains into a stream or river', 'Nets for catching fish', 'Dams built on rivers', 'Village ponds'], 0, 'A catchment (watershed) is the land draining to a common outlet. Infer meaning from context.'],
+  ['Read: "When catchments are cleared, floods and droughts both become more frequent." Here, "catchments" most nearly means:', ['Areas from which rainfall drains into a stream or river', 'Nets for catching fish', 'Dams built on rivers', 'Village ponds'], 0, 'A catchment (watershed) is the land draining to a common outlet. Infer meaning from context.'],
   ['In comprehension answers, you should generally:', ['Answer in your own words, based only on the passage', 'Copy long sentences from the passage', 'Add your own knowledge and examples', 'Write as long an answer as possible'], 0, 'Examiners reward understanding shown through paraphrase, and penalise lifting and irrelevance.'],
 ] }
 );

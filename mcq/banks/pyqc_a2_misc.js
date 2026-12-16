@@ -264,7 +264,7 @@
   ['IARI (the "Pusa Institute") was founded in 1905 at Pusa in Bihar and moved to New Delhi in:', ['1936', '1905', '1966', '1947'], 0,
     'It was central to India\'s Green Revolution.']
 ] },
-{ p: 'A2', t: 'Cell Biology & Genetics', w: 1, pyq: ['IFoS-2020-A2-m04', 'IFoS-2013-A2-m10', 'IFoS-2022-A2-m02', 'IFoS-2020-A2-m07', 'IFoS-2015-A2-m08', 'CSE-1993-A2-m02', 'CSE-1990-A2-m01', 'IFoS-2023-A2-m08', 'IFoS-2000-A2-m02', 'CSE-1992-A2-m28', 'CSE-1992-A2-m40', 'CSE-1989-A2-m37', 'IFoS-2024-A2-m23', 'CSE-1990-A2-m21', 'CSE-1993-A2-m20', 'CSE-1993-A2-m15', 'CSE-1990-A2-m18', 'IFoS-2005-A2-m25'], q: [
+{ p: 'A2', t: 'Cell Biology & Genetics', w: 1, pyq: ['IFoS-2020-A2-m04', 'IFoS-2013-A2-m10', 'IFoS-2022-A2-m02', 'IFoS-2020-A2-m07', 'IFoS-2015-A2-m08', 'CSE-1993-A2-m02', 'CSE-1990-A2-m01', 'IFoS-2023-A2-m08', 'IFoS-2000-A2-m02', 'CSE-1992-A2-m28', 'CSE-1992-A2-m40', 'CSE-1989-A2-m37', 'CSE-1990-A2-m21', 'CSE-1993-A2-m20', 'CSE-1993-A2-m15', 'CSE-1990-A2-m18', 'IFoS-2005-A2-m25'], q: [
   ['Mixed revision — an antibody differs from an antigen in that an antibody is:', ['An immunoglobulin made by the body in response to a foreign antigen', 'A foreign substance', 'A plant hormone', 'A virus'], 0,
     'ELISA uses antibodies to detect plant viruses in seed and planting material.'],
   ['Mixed revision — Quality Protein Maize owes its higher lysine and tryptophan to the:', ['*opaque-2* gene', '*Rht* gene', '*Sub1* gene', '*Bt* gene'], 0,

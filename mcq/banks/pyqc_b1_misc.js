@@ -44,7 +44,7 @@
   ['The father of Indian ecology is:', ['R. Misra', 'Birbal Sahni', 'P. Maheshwari', 'M. S. Swaminathan'], 0,
     'Ramdeo Misra built ecology teaching and research at BHU.']
 ] },
-{ p: 'B1', t: 'Plant Diversity', w: 1, pyq: ['CSE-1994-B1-m07', 'CSE-1993-B1-m09', 'CSE-1989-B1-m11', 'CSE-2011-B1-m07', 'IFoS-2013-B1-m16', 'IFoS-2013-B1-m20', 'IFoS-2009-B1-m18', 'CSE-1995-B1-m19', 'CSE-1993-B1-m15', 'CSE-1992-B1-m22', 'CSE-1991-B1-m18', 'CSE-1990-B1-m24', 'CSE-1989-B1-m18', 'CSE-1995-B1-m35', 'CSE-1989-B1-m33', 'CSE-1989-B1-m35', 'IFoS-2006-B1-m23', 'CSE-2009-B1-m03'], q: [
+{ p: 'B1', t: 'Plant Diversity', w: 1, pyq: ['CSE-2011-B1-m07', 'IFoS-2013-B1-m16', 'IFoS-2013-B1-m20', 'IFoS-2009-B1-m18', 'CSE-1995-B1-m19', 'CSE-1993-B1-m15', 'CSE-1992-B1-m22', 'CSE-1991-B1-m18', 'CSE-1990-B1-m24', 'CSE-1989-B1-m18', 'CSE-1995-B1-m35', 'CSE-1989-B1-m33', 'CSE-1989-B1-m35', 'IFoS-2006-B1-m23', 'CSE-2009-B1-m03'], q: [
   ['Mixed revision — the heterocyst of cyanobacteria is the site of:', ['Nitrogen fixation', 'Photosynthetic oxygen release', 'Spore formation', 'Food storage'], 0,
     'It lacks photosystem II.'],
   ['Mixed revision — the sporophyte of *Funaria* is:', ['Dependent on the gametophyte and differentiated into foot, seta and capsule', 'Free-living', 'Absent', 'Haploid'], 0,
