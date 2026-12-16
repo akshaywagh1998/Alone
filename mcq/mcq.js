@@ -80,7 +80,8 @@
     const set = Object.assign({}, DEFAULTS, s.set);
     set.targets = Object.assign({}, DEFAULTS.targets, s.set && s.set.targets);
     const pr = Object.assign({ att: [], right: 0, total: 0, cur: 0, best: 0 }, s.pr);
-    if (!Array.isArray(pr.att)) pr.att = [];
+    pr.att = Array.isArray(pr.att) ? pr.att.filter((id) => typeof id === 'string') : [];
+    ['right', 'total', 'cur', 'best'].forEach((k) => { pr[k] = Math.max(0, Math.floor(+pr[k]) || 0); }); // imported files are untrusted
     return { v: 1, set, q: s.q || {}, days: s.days || {}, mocks: s.mocks || [], pr };
   }
   function load() { try { return hydrate(JSON.parse(localStorage.getItem(KEY))); } catch (e) { volatile = true; return hydrate(null); } }
