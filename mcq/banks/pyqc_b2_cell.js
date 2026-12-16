@@ -44,7 +44,7 @@
   ['Mitochondria and chloroplasts resemble each other in having:', ['Double membranes, own DNA and ATP synthase driven by a proton gradient', 'Chlorophyll', 'Cristae and grana together', 'Single membranes'], 0,
     'Both make ATP by chemiosmosis.']
 ] },
-{ p: 'B2', t: 'Cell Biology', w: 3, pyq: ['CSE-2022-B2-m05', 'CSE-2019-B2-m09', 'CSE-2020-B2-m07', 'CSE-2010-B2-m05', 'CSE-2010-B2-m15', 'CSE-1990-B2-m01', 'CSE-2023-B2-m05', 'IFoS-2021-B2-m02', 'IFoS-2020-B2-m01', 'IFoS-2022-B2-m04', 'IFoS-2023-B2-m02', 'IFoS-2000-B2-m01', 'CSE-2014-B2-m05', 'CSE-2013-B2-m03', 'IFoS-2014-B2-m01', 'IFoS-2021-B2-m05', 'CSE-2012-B2-m01', 'IFoS-2012-B2-m03', 'CSE-1986-B2-m14', 'CSE-2015-B2-m10', 'IFoS-2004-B2-m01', 'IFoS-2007-B2-m02', 'IFoS-2003-B2-m07'], q: [
+{ p: 'B2', t: 'Cell Biology', w: 3, pyq: ['CSE-2022-B2-m05', 'CSE-2019-B2-m09', 'CSE-2020-B2-m07', 'CSE-2010-B2-m05', 'CSE-1990-B2-m01', 'CSE-2023-B2-m05', 'IFoS-2021-B2-m02', 'IFoS-2020-B2-m01', 'IFoS-2022-B2-m04', 'IFoS-2023-B2-m02', 'IFoS-2000-B2-m01', 'CSE-2014-B2-m05', 'CSE-2013-B2-m03', 'IFoS-2014-B2-m01', 'IFoS-2021-B2-m05', 'CSE-2012-B2-m01', 'IFoS-2012-B2-m03', 'CSE-1986-B2-m14', 'CSE-2015-B2-m10', 'IFoS-2004-B2-m01', 'IFoS-2007-B2-m02', 'IFoS-2003-B2-m07'], q: [
   ['Peroxisomes contain:', ['Oxidases that make H₂O₂ and catalase that breaks it down', 'Acid hydrolases only', 'Chlorophyll', 'DNA and ribosomes'], 0,
     'They have a single membrane.'],
   ['In photorespiration, peroxisomes convert:', ['Glycolate to glyoxylate and then glycine', 'Glucose to pyruvate', 'Fatty acids to sucrose', 'Nitrate to ammonia'], 0,

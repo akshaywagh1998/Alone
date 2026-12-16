@@ -5293,7 +5293,7 @@ window.IFOS_PYQ_TOPICS = ["Agroecology, Climate & Environment", "Agroforestry & 
   ["IFoS-2010-B2-m18", 10, "Although Y chromosome of Drosophila is heterochromatic and remains “inactive”, lackof Y chromosome results in sterile males. How \\doe§ the mere presence of “inactive Y” chromosome make them fertile ? .", "v", 17],
   ["CSE-2010-B2-m13", 0, "Spontaneous mutations", "v", 17],
   ["CSE-2010-B2-m14", 0, "Normal distribution.", "v", 17],
-  ["CSE-2010-B2-m15", 30, "Distinguish between: (i) Smooth and rough ER; (ii) Ribosomes and Peroxisomes; (iii) Membrane proteins in ion transport.", "v", 24],
+  // CSE-2010-B2-m15 omitted: comparison heading; subparts are already registered as m07, m05 and m06.
   ["CSE-2010-B2-m16", 0, "How would you distinguish between enzymes and co-enzymes?", "v", 17],
   ["CSE-2009-B2-m04", 0, "Distinguish between Heterochromatin and Euchromatin.", "v", 17],
   ["IFoS-2009-B2-m09", 10, "Chi-square test", "v", 17],
