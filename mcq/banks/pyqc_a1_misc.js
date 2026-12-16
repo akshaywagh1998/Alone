@@ -44,7 +44,7 @@
   ['A drawback of polyhouse farming is:', ['High initial investment and need for technical skill', 'No yield gain', 'Need for large land', 'Use only in deserts'], 0,
     'Pest build-up inside also needs management.']
 ] },
-{ p: 'A1', t: 'Farm Economics, Marketing & Policy', w: 1, pyq: ['IFoS-2013-A1-m28', 'CSE-2012-A1-m03', 'CSE-2012-A1-m04', 'IFoS-2005-A1-m12', 'IFoS-2013-A1-m19', 'IFoS-2012-A1-m07', 'IFoS-2015-A1-m05', 'IFoS-2023-A1-m01', 'CSE-2009-A1-m05'], q: [
+{ p: 'A1', t: 'Farm Economics, Marketing & Policy', w: 1, pyq: ['IFoS-2013-A1-m28', 'CSE-2012-A1-m03', 'CSE-2012-A1-m04', 'IFoS-2005-A1-m12', 'IFoS-2013-A1-m19', 'IFoS-2012-A1-m07', 'IFoS-2015-A1-m05', 'CSE-2009-A1-m05'], q: [
   ['Integrated pest management aims to:', ['Keep pests below the economic threshold using all suitable methods together', 'Eradicate all insects', 'Use only pesticides', 'Avoid all control'], 0,
     'It combines cultural, mechanical, biological and need-based chemical methods.'],
   ['The economic threshold level (ETL) is:', ['The pest density at which control should begin to prevent reaching the economic injury level', 'The highest pest level ever seen', 'Zero pests', 'The level at which crops die'], 0,

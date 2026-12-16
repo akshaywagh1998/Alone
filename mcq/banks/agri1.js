@@ -119,7 +119,7 @@
     'RSC = (CO₃²⁻ + HCO₃⁻) − (Ca²⁺ + Mg²⁺). Below 1.25 safe; 1.25–2.5 marginal. Sodium adsorption ratio (SAR) is the other sodicity index.'],
   ['The highest field application efficiency is usually achieved with:', ['Drip irrigation', 'Sprinkler irrigation', 'Border flooding', 'Furrow irrigation'], 0,
     'Drip ≈ 90% or more, sprinkler ≈ 70–80%, surface methods ≈ 40–60%. Drip also allows fertigation.'],
-  ['Pradhan Mantri Krishi Sinchayee Yojana (2015) uses the slogans:', ['"Har Khet Ko Pani" and "More Crop Per Drop"', '"Jai Jawan Jai Kisan"', '"Kisan Pehle"', '"Jal Hi Jeevan"'], 0,
+  ['Pradhan Mantri Krishi Sinchayee Yojana (2015) uses the slogans:', ['"Har Khet Ko Pani" and "Per Drop More Crop"', '"Jai Jawan Jai Kisan"', '"Kisan Pehle"', '"Jal Hi Jeevan"'], 0,
     'Components include Accelerated Irrigation Benefit Programme, watershed development and micro-irrigation.'],
   ['Alternate wetting and drying (AWD) in rice:', ['Saves water and reduces methane emissions without major yield loss', 'Increases methane emissions', 'Requires continuous submergence', 'Is used only in upland rice'], 0,
     'A field water tube shows when water drops about 15 cm below the surface; then re-flood. Keep flooding at flowering.'],
