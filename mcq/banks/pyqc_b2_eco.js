@@ -113,12 +113,8 @@
 { p: 'B2', t: 'Plant Geography, Forests & Biodiversity', w: 3, pyq: ['CSE-2023-B2-m10', 'CSE-2018-B2-m08', 'CSE-2013-B2-m05', 'CSE-2002-B2-m05', 'CSE-1995-B2-m10', 'CSE-2025-B2-m05', 'CSE-2021-B2-m08', 'CSE-2012-B2-m05', 'IFoS-2019-B2-m11', 'IFoS-2010-B2-m11', 'CSE-2014-B2-m06', 'CSE-2017-B2-m07', 'CSE-1991-B2-m07', 'CSE-1988-B2-m10', 'IFoS-2012-B2-m10', 'IFoS-2005-B2-m08'], q: [
   ['Which IUCN category is the most threatened among living wild species?', ['Critically Endangered', 'Endangered', 'Vulnerable', 'Near Threatened'], 0,
     'Order: EX, EW, CR, EN, VU, NT, LC; also DD and NE.'],
-  ['"Threatened" species in the IUCN Red List are those in:', ['Critically Endangered, Endangered and Vulnerable', 'Near Threatened and Least Concern', 'Extinct and Extinct in the Wild', 'Data Deficient'], 0,
-    'Near Threatened is close to qualifying but not threatened.'],
   ['IUCN Red List criteria A to E are based on:', ['Population decline, range size, small population size, very small population and extinction-risk analysis', 'Plant height', 'Economic value', 'Flower colour'], 0,
     'Each category has quantitative thresholds.'],
-  ['The Red Data Book of Indian Plants was published by:', ['The Botanical Survey of India (Nayar and Sastry)', 'The Forest Research Institute', 'ICAR', 'WWF'], 0,
-    'IUCN published the first Red Data Books in the 1960s.'],
   ['In the original Red Data Books, pink pages listed:', ['Critically endangered species', 'Recovered species', 'Extinct species', 'Common species'], 0,
     'Green pages listed species that had recovered.'],
   ['Biosphere reserves are designated under UNESCO\'s:', ['Man and the Biosphere (MAB) programme, started in 1971', 'Ramsar Convention', 'World Heritage Convention', 'CITES'], 0,

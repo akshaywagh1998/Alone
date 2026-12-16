@@ -27,8 +27,6 @@
     'Chitin is the typical wall polymer of true fungi.'],
   ['The vegetative hyphae of oomycetes are:', ['Diploid', 'Haploid', 'Dikaryotic', 'Triploid'], 0,
     'Meiosis occurs in the gametangia; true fungi are mostly haploid or dikaryotic.'],
-  ['Oomycete zoospores have:', ['Two heterokont flagella: an anterior tinsel and a posterior whiplash', 'One posterior whiplash flagellum', 'No flagella', 'Many equal flagella'], 0,
-    'Tinsel flagella with tripartite hairs mark the Stramenopiles.'],
   ['Current classification places Oomycota in:', ['Stramenopiles (Heterokonta), with brown algae and diatoms', 'Kingdom Fungi, with Ascomycota', 'Plantae', 'Monera'], 0,
     'The resemblance to fungi is convergent; molecular data link them to brown algae.'],
   ['Lysine is synthesised in oomycetes by:', ['The diaminopimelic acid (DAP) pathway, as in plants', 'The α-aminoadipic acid (AAA) pathway, as in true fungi', 'Both pathways equally', 'Neither pathway'], 0,
@@ -43,6 +41,10 @@
     'Early blight is caused by *Alternaria solani*, a true fungus.'],
   ['Metalaxyl, a phenylamide fungicide, is specifically effective against:', ['Oomycetes such as *Phytophthora*, *Pythium* and downy mildews', 'Rusts', 'Smuts', 'Powdery mildews'], 0,
     'Its narrow target range again shows how different oomycetes are from true fungi.']
+] },
+{ p: 'B1', t: 'Fungi & Lichens', w: 2, pyq: ['IFoS-2018-B1-Q1b', 'IFoS-2022-B1-m13', 'CSE-2023-B1-m17', 'CSE-2017-B1-m13', 'IFoS-2014-B1-m18', 'CSE-2011-B1-m12', 'IFoS-2012-B1-m35', 'IFoS-2020-B1-m10'], q: [
+  ['Oomycete zoospores have:', ['Two heterokont flagella: an anterior tinsel and a posterior whiplash', 'One posterior whiplash flagellum', 'No flagella', 'Many equal flagella'], 0,
+    'Tinsel flagella with tripartite hairs mark the Stramenopiles.'],
 ] },
 { p: 'B1', t: 'Algae', w: 2, pyq: 'IFoS-2018-B1-Q1c', q: [
   ['The photosynthetic pigments of Rhodophyta are:', ['Chlorophyll *a*, phycoerythrin and phycocyanin', 'Chlorophylls *a* and *b*', 'Chlorophylls *a* and *c* with fucoxanthin', 'Chlorophyll *b* only'], 0,
@@ -91,8 +93,6 @@
 { p: 'B1', t: 'Gymnosperms', w: 2, pyq: ['IFoS-2018-B1-Q1e', 'CSE-2014-B1-m20', 'IFoS-2013-B1-m31', 'IFoS-2011-B1-m24', 'IFoS-2005-B1-m23', 'IFoS-2003-B1-m20', 'IFoS-2024-B1-m17'], q: [
   ['Coralloid roots are found in:', ['*Cycas*', '*Pinus*', '*Gnetum*', '*Ephedra*'], 0,
     'They occur in all cycads, including *Zamia* and *Encephalartos*.'],
-  ['Coralloid roots harbour:', ['Cyanobacteria such as *Anabaena* and *Nostoc*', '*Rhizobium*', '*Frankia*', 'Ectomycorrhizal fungi'], 0,
-    '*Frankia* forms nodules in *Casuarina* and *Alnus*.'],
   ['Coralloid roots grow:', ['Upwards towards the soil surface (apogeotropic)', 'Deep down (positively geotropic)', 'Horizontally at great depth', 'From the stem as aerial roots'], 0,
     'Growing near the surface gives the cyanobiont access to light and air.'],
   ['Their branching pattern is:', ['Repeatedly dichotomous, giving a coral-like cluster', 'Racemose', 'Absent', 'Whorled'], 0,
@@ -109,6 +109,10 @@
     'Precoralloid roots become coralloid once the cyanobiont invades.'],
   ['Coralloid roots lack:', ['Root hairs', 'A cortex', 'Vascular tissue', 'An epidermis'], 0,
     'They are specialised for symbiosis, not absorption.']
+] },
+{ p: 'B1', t: 'Gymnosperms', w: 2, pyq: ['IFoS-2018-B1-Q1e', 'CSE-2014-B1-m20', 'IFoS-2013-B1-m31', 'IFoS-2011-B1-m24', 'IFoS-2005-B1-m23', 'IFoS-2003-B1-m20', 'IFoS-2024-B1-m17', 'CSE-2011-B1-m07', 'IFoS-2013-B1-m16', 'IFoS-2013-B1-m20', 'IFoS-2009-B1-m18', 'CSE-1995-B1-m19', 'CSE-1993-B1-m15', 'CSE-1992-B1-m22', 'CSE-1991-B1-m18', 'CSE-1990-B1-m24', 'CSE-1989-B1-m18', 'CSE-1995-B1-m35', 'CSE-1989-B1-m33', 'CSE-1989-B1-m35', 'IFoS-2006-B1-m23', 'CSE-2009-B1-m03'], q: [
+  ['Coralloid roots harbour:', ['Cyanobacteria such as *Anabaena* and *Nostoc*', '*Rhizobium*', '*Frankia*', 'Ectomycorrhizal fungi'], 0,
+    '*Frankia* forms nodules in *Casuarina* and *Alnus*.'],
 ] },
 { p: 'B1', t: 'Plant Pathology', w: 3, pyq: ['IFoS-2018-B1-Q2a', 'CSE-2012-B1-m14', 'IFoS-2022-B1-m21', 'CSE-2021-B1-m23', 'CSE-2015-B1-m20', 'CSE-1993-B1-m28', 'IFoS-2016-B1-Q5a'], q: [
   ['Loose smut of wheat is caused by:', ['*Ustilago segetum* var. *tritici* (*U. nuda tritici*)', '*Tilletia caries*', '*Ustilago hordei*', '*Urocystis agropyri*'], 0,
@@ -177,16 +181,8 @@
     'It extends light harvesting in green algae living at depth.']
 ] },
 { p: 'B1', t: 'Microbiology', w: 2, pyq: ['IFoS-2018-B1-Q3a', 'CSE-2004-B1-m20', 'CSE-2016-B1-m18', 'CSE-2024-B1-m25'], q: [
-  ['Microbes suit industrial production because they:', ['Grow fast, have a high surface-to-volume ratio, use cheap substrates and are easy to modify genetically', 'Grow slowly and are large', 'Cannot mutate', 'Need sunlight'], 0,
-    'Their products can also be scaled up in fermenters.'],
-  ['Citric acid is produced commercially by:', ['*Aspergillus niger*', '*Saccharomyces cerevisiae*', '*Penicillium chrysogenum*', '*Streptomyces griseus*'], 0,
-    'It is used as a food acidulant and preservative.'],
-  ['Streptomycin is obtained from:', ['*Streptomyces griseus*', '*Penicillium chrysogenum*', '*Bacillus subtilis*', '*Aspergillus niger*'], 0,
-    'Selman Waksman’s group discovered it in 1943.'],
   ['Recombinant human insulin (1982) was first produced commercially in:', ['*Escherichia coli*', '*Bacillus thuringiensis*', '*Aspergillus niger*', 'Plant cells'], 0,
     'The A and B chains were made separately and then joined.'],
-  ['Cyclosporin A, an immunosuppressant used in organ transplants, comes from the fungus:', ['*Tolypocladium inflatum*', '*Monascus purpureus*', '*Aspergillus niger*', '*Rhizopus*'], 0,
-    'It prevents rejection by suppressing T-cells.'],
   ['Cholesterol-lowering statins were first obtained from:', ['Fungi such as *Monascus purpureus* and *Aspergillus terreus*', '*Streptococcus*', '*Escherichia coli*', 'Yeast'], 0,
     'Lovastatin inhibits HMG-CoA reductase.'],
   ['Streptokinase, used to dissolve blood clots, is produced by:', ['*Streptococcus*', '*Streptomyces*', '*Penicillium*', '*Trichoderma*'], 0,
@@ -201,8 +197,6 @@
 { p: 'B1', t: 'Bryophytes', w: 2, pyq: ['IFoS-2018-B1-Q3b', 'CSE-2025-B1-m15', 'IFoS-2011-B1-m12', 'IFoS-2007-B1-m10', 'CSE-1995-B1-m13', 'IFoS-2023-B1-m10', 'IFoS-2012-B1-m17', 'CSE-2020-B1-m26', 'IFoS-2016-B1-Q6a'], q: [
   ['Bower’s theory of progressive sterilisation takes the most primitive bryophyte sporophyte to be that of:', ['*Riccia*', '*Funaria*', '*Anthoceros*', '*Polytrichum*'], 0,
     'In *Riccia* nearly all internal tissue is sporogenous.'],
-  ['The sporophyte of *Riccia* consists of:', ['A capsule only, with no foot or seta', 'Foot, seta and capsule', 'Foot and capsule', 'Seta only'], 0,
-    'Its wall layer is the only sterile tissue.'],
   ['In *Riccia*, a few sporogenous cells degenerate to act as:', ['Nurse cells that nourish the developing spores', 'Elaters', 'A columella', 'Seta cells'], 0,
     'This is the first sign of sterilisation of sporogenous tissue.'],
   ['The sporophyte of *Marchantia* has:', ['Foot, seta and capsule, with elaters among the spores', 'A capsule only', 'Foot and capsule, without elaters', 'A columella'], 0,
@@ -219,6 +213,10 @@
     'In *Riccardia* the elaterophore is apical.'],
   ['The opposing view — that *Riccia*’s simple sporophyte is a reduced form rather than a primitive one — was supported by:', ['Goebel, Church and Kashyap', 'F. O. Bower', 'W. Zimmermann', 'Charles Darwin'], 0,
     'It is called the theory of progressive reduction.']
+] },
+{ p: 'B1', t: 'Bryophytes', w: 2, pyq: ['IFoS-2018-B1-Q3b', 'CSE-2025-B1-m15', 'IFoS-2011-B1-m12', 'IFoS-2007-B1-m10', 'CSE-1995-B1-m13', 'IFoS-2023-B1-m10', 'IFoS-2012-B1-m17', 'CSE-2020-B1-m26', 'IFoS-2016-B1-Q6a', 'IFoS-2005-B1-m10', 'CSE-2012-B1-m09', 'IFoS-2010-B1-m21', 'IFoS-2004-B1-m12'], q: [
+  ['The sporophyte of *Riccia* consists of:', ['A capsule only, with no foot or seta', 'Foot, seta and capsule', 'Foot and capsule', 'Seta only'], 0,
+    'Its wall layer is the only sterile tissue.'],
 ] },
 { p: 'B1', t: 'Microbiology', w: 2, pyq: ['IFoS-2018-B1-Q3c', 'IFoS-2015-B1-m16', 'CSE-2022-B1-m19', 'IFoS-2016-B1-m19', 'CSE-2024-B1-m22', 'CSE-1993-B1-m25', 'IFoS-2019-B1-m20', 'CSE-1996-B1-m26', 'CSE-1987-B1-m19'], q: [
   ['The genome of tobacco mosaic virus is:', ['Single-stranded, positive-sense RNA of about 6,400 nucleotides', 'Double-stranded DNA', 'Single-stranded DNA', 'Double-stranded RNA'], 0,
@@ -273,8 +271,6 @@
     'The other megaspore mother cells degenerate.'],
   ['*Selaginella* microspores begin to germinate:', ['Inside the microsporangium, before being shed', 'Only after long dormancy', 'Never', 'Only on the megaspore wall'], 0,
     'Early germination shortens the gametophyte phase.'],
-  ['The gametophytes of *Selaginella* are:', ['Much reduced and endosporic, living on the food stored in the spore', 'Free-living and photosynthetic', 'Subterranean and mycorrhizal', 'Large and epiphytic'], 0,
-    'Seed plants carry this reduction further.'],
   ['*Selaginella* falls short of the true seed habit mainly because:', ['Its megasporangium has no integument and the embryo has no dormancy inside a seed coat', 'It is homosporous', 'It has no megaspores', 'Its fertilisation needs no water'], 0,
     'The megaspore is usually shed before fertilisation too.'],
   ['Fertilisation in *Selaginella* requires:', ['Water, for the motile biflagellate antherozoids', 'A pollen tube', 'Wind', 'Insects'], 0,
@@ -283,6 +279,12 @@
     'It is a classic example of convergent evolution.'],
   ['A fossil lycopod whose megasporangium was enclosed in an integument-like outgrowth is:', ['*Lepidocarpon*', '*Rhynia*', '*Calamites*', '*Psilophyton*'], 0,
     'It is the lycopod closest to a true seed.'],
+] },
+{ p: 'B1', t: 'Pteridophytes', w: 2, pyq: ['IFoS-2018-B1-Q4b', 'IFoS-2023-B1-m25', 'CSE-2022-B1-m28', 'IFoS-2020-B1-m27', 'CSE-2019-B1-m27', 'CSE-2010-B1-m28', 'CSE-2005-B1-m21', 'CSE-2004-B1-m23', 'CSE-2002-B1-m20', 'CSE-1986-B1-m30', 'CSE-2024-B1-m28', 'IFoS-2011-B1-m21', 'IFoS-2013-B1-m17', 'IFoS-2012-B1-m22', 'IFoS-2002-B1-m08', 'IFoS-2005-B1-m26', 'CSE-1994-B1-m39', 'CSE-1993-B1-m37', 'IFoS-2015-B1-m19', 'CSE-2012-B1-m27', 'CSE-2011-B1-m17', 'IFoS-2000-B1-m24', 'CSE-1987-B1-m23', 'IFoS-2003-B1-m26', 'CSE-2007-B1-m25', 'CSE-1995-B1-m39', 'IFoS-2001-B1-m24', 'CSE-1990-B1-m10', 'CSE-1995-B1-m17', 'IFoS-2002-B1-m10', 'IFoS-2000-B1-m13'], q: [
+  ['The gametophytes of *Selaginella* are:', ['Much reduced and endosporic, living on the food stored in the spore', 'Free-living and photosynthetic', 'Subterranean and mycorrhizal', 'Large and epiphytic'], 0,
+    'Seed plants carry this reduction further.'],
+] },
+{ p: 'B1', t: 'Pteridophytes', w: 2, pyq: ['IFoS-2018-B1-Q4b', 'IFoS-2023-B1-m25', 'CSE-2022-B1-m28', 'IFoS-2020-B1-m27', 'CSE-2019-B1-m27', 'CSE-2010-B1-m28', 'CSE-2005-B1-m21', 'CSE-2004-B1-m23', 'CSE-2002-B1-m20', 'CSE-1986-B1-m30', 'CSE-2024-B1-m28', 'IFoS-2011-B1-m21', 'IFoS-2013-B1-m17', 'IFoS-2012-B1-m22', 'IFoS-2002-B1-m08', 'IFoS-2005-B1-m26', 'CSE-1994-B1-m39', 'CSE-1993-B1-m37', 'IFoS-2015-B1-m19', 'CSE-2012-B1-m27', 'CSE-2011-B1-m17', 'IFoS-2000-B1-m24', 'CSE-1987-B1-m23', 'IFoS-2003-B1-m26', 'CSE-2007-B1-m25', 'CSE-1995-B1-m39', 'IFoS-2001-B1-m24', 'CSE-1990-B1-m10', 'CSE-1995-B1-m17', 'IFoS-2002-B1-m10', 'IFoS-2000-B1-m13'], q: [
   ['The ligule of *Selaginella* is:', ['A small membranous outgrowth on the upper side of each leaf base', 'A root', 'A sporangium', 'A rhizophore'], 0,
     'It is thought to keep young leaves and sporangia moist.']
 ] },
@@ -367,22 +369,20 @@
     'They are primary in origin.'],
   ['A cortical vascular system supplying the succulent cortex is well developed in:', ['Cacti such as *Opuntia*', 'Grasses', 'Conifers', 'Ferns'], 0,
     'The thick water-storing cortex needs its own supply.'],
-  ['Medullary (pith) bundles, by contrast, are found in:', ['*Boerhaavia*', '*Nyctanthes*', '*Calycanthus*', '*Helianthus*'], 0,
-    'They also occur in *Achyranthes* and *Piper*.'],
   ['Bicollateral vascular bundles, with phloem on both sides of the xylem, are characteristic of:', ['Cucurbitaceae', 'The cortical bundles of *Nyctanthes*', 'Monocot stems', 'Conifers'], 0,
     'The inner phloem faces the pith.'],
   ['A likely function of cortical bundles is to:', ['Supply the thick cortex and leaves and add support at the stem angles', 'Store starch only', 'Replace the stele', 'Form cork'], 0,
     'They supplement the normal vascular ring.']
 ] },
+{ p: 'B1', t: 'Plant Anatomy', w: 1, pyq: ['IFoS-2018-B1-Q5c', 'IFoS-2017-B1-Q8a', 'IFoS-2025-B1-Q6a', 'IFoS-2021-B1-m03', 'CSE-2020-B1-m03', 'CSE-2017-B1-m03', 'CSE-2003-B1-m04', 'CSE-2025-B1-m10', 'CSE-2019-B1-m06', 'CSE-2016-B1-m11', 'IFoS-2014-B1-m09', 'CSE-1999-B1-m08', 'CSE-1996-B1-m08', 'CSE-1988-B1-m09', 'CSE-2024-B1-m10', 'IFoS-2023-B1-m05', 'IFoS-2013-B1-m04', 'CSE-2012-B1-m02', 'IFoS-2011-B1-m04', 'IFoS-2007-B1-m04', 'IFoS-2001-B1-m03', 'CSE-1996-B1-m06', 'CSE-2007-B1-m05', 'CSE-1994-B1-m14', 'IFoS-2005-B1-m15', 'CSE-1996-B1-m16', 'IFoS-2005-B1-m17', 'IFoS-2005-B1-m16', 'CSE-1998-B1-m05', 'CSE-1987-B1-m03', 'CSE-2000-B1-m05', 'CSE-2007-B1-m09', 'CSE-1990-B1-m13', 'CSE-2015-B1-m08', 'IFoS-2016-B1-m02', 'IFoS-2010-B1-m09', 'CSE-2009-B1-m08', 'CSE-1994-B1-m11', 'IFoS-2020-B1-m08', 'CSE-1986-B1-m05', 'CSE-1998-B1-m11', 'IFoS-2005-B1-m18', 'IFoS-2007-B1-m13', 'IFoS-2005-B1-m19'], q: [
+  ['Medullary (pith) bundles, by contrast, are found in:', ['*Boerhaavia*', '*Nyctanthes*', '*Calycanthus*', '*Helianthus*'], 0,
+    'They also occur in *Achyranthes* and *Piper*.'],
+] },
 { p: 'B1', t: 'Economic Botany & Plant Resources', w: 2, pyq: ['IFoS-2018-B1-Q5d', 'CSE-2021-B1-m11'], q: [
   ['Botanical gardens contribute to plant conservation mainly through:', ['Ex situ conservation — living collections, seed banks and propagation', 'In situ conservation in natural habitats', 'Timber production', 'Recreation only'], 0,
     'They also support reintroduction into the wild.'],
-  ['The global network of botanic gardens for conservation is:', ['Botanic Gardens Conservation International (BGCI)', 'IUCN', 'FAO', 'CITES'], 0,
-    'BGCI was founded in 1987 and is based in Kew, UK.'],
   ['Under the Global Strategy for Plant Conservation (CBD), Target 8 aimed for at least 75% of threatened plants to be:', ['In ex situ collections, preferably in their country of origin', 'Traded internationally', 'Moved to new continents', 'Kept only as herbarium specimens'], 0,
     'This was the 2011–2020 target; botanic gardens were the main agents.'],
-  ['The Acharya Jagadish Chandra Bose Indian Botanic Garden at Howrah was founded in 1787 by:', ['Robert Kyd', 'William Roxburgh', 'Joseph Hooker', 'N. Wallich'], 0,
-    'It is known for its Great Banyan Tree.'],
   ['The Millennium Seed Bank, one of the largest ex situ plant collections, is run by:', ['Royal Botanic Gardens, Kew', 'The Svalbard vault only', 'NBPGR, New Delhi', 'The FAO'], 0,
     'It stores seeds of wild plant species.'],
   ['Rubber seedlings sent to Asia (Ceylon and Singapore) from 1876 were raised at:', ['Royal Botanic Gardens, Kew', 'The Indian Botanic Garden, Howrah', 'Peradeniya', 'Buitenzorg (Bogor)'], 0,
@@ -407,8 +407,6 @@
     'At this stage the microspore can still switch to embryogenic growth.'],
   ['Gynogenic haploids are obtained by culturing:', ['Unfertilised ovaries or ovules', 'Anthers', 'Root tips', 'Leaves'], 0,
     'This is used in onion and sugar beet.'],
-  ['The "bulbosum method" for haploid barley works by:', ['Elimination of *Hordeum bulbosum* chromosomes after crossing with *H. vulgare*', 'Anther culture', 'Colchicine treatment', 'Irradiated pollen'], 0,
-    'Wheat × maize crosses give wheat haploids in the same way.'],
   ['Haploids are useful in mutation studies because:', ['Recessive mutations show immediately, with no dominant allele to mask them', 'They are larger', 'They are more fertile', 'They are polyploid'], 0,
     'Selection for recessive traits is quick.'],
   ['A major problem in anther culture of cereals (rice, wheat, barley) is:', ['A high proportion of albino plantlets', 'Too many green plants', 'Polyploidy only', 'No response at all'], 0,
@@ -421,8 +419,6 @@
 { p: 'B1', t: 'Angiosperm Taxonomy', w: 3, pyq: 'IFoS-2018-B1-Q6a', q: [
   ['Cronquist’s system was set out in:', ['*An Integrated System of Classification of Flowering Plants* (1981)', '*Genera Plantarum* (1862–83)', '*Species Plantarum* (1753)', '*Die Natürlichen Pflanzenfamilien*'], 0,
     'Bentham and Hooker wrote *Genera Plantarum*; Engler and Prantl the last.'],
-  ['Cronquist divided the Magnoliophyta into two classes:', ['Magnoliopsida (dicots) and Liliopsida (monocots)', 'Gymnospermae and Angiospermae', 'Polypetalae and Gamopetalae', 'Eudicots and magnoliids'], 0,
-    'Division Magnoliophyta contains all flowering plants.'],
   ['Cronquist’s system has how many subclasses?', ['Eleven — six in dicots and five in monocots', 'Seven', 'Twenty', 'Three'], 0,
     'Dicots: Magnoliidae, Hamamelidae, Caryophyllidae, Dilleniidae, Rosidae, Asteridae.'],
   ['Cronquist regarded which subclass as the most primitive dicots?', ['Magnoliidae', 'Asteridae', 'Rosidae', 'Hamamelidae'], 0,
@@ -439,6 +435,10 @@
     'Wind-pollinated Hamamelidae was an artificial grouping.'],
   ['Cronquist thought angiosperms arose from:', ['Seed ferns (pteridosperms)', 'Gnetales', 'Bryophytes', 'Green algae directly'], 0,
     'The origin of angiosperms remains Darwin’s "abominable mystery".']
+] },
+{ p: 'B1', t: 'Angiosperm Taxonomy', w: 3, pyq: ['IFoS-2018-B1-Q6a', 'IFoS-2024-B1-m08', 'CSE-2023-B1-m10', 'IFoS-2023-B1-m07', 'IFoS-2022-B1-m07', 'IFoS-2021-B1-m08', 'IFoS-2019-B1-m06', 'IFoS-2017-B1-Q6a', 'CSE-2017-B1-m06', 'IFoS-2015-B1-m09', 'IFoS-2014-B1-m10', 'IFoS-2012-B1-m13', 'CSE-2007-B1-m07', 'IFoS-2006-B1-m06', 'CSE-2004-B1-m10', 'IFoS-2001-B1-m12', 'IFoS-2000-B1-m10', 'CSE-1996-B1-m09', 'CSE-1995-B1-m07', 'CSE-1990-B1-m17', 'CSE-1988-B1-m08', 'CSE-1986-B1-m11', 'CSE-1985-B1-m13', 'CSE-2024-B1-m09', 'CSE-2019-B1-m05', 'CSE-2018-B1-m06', 'CSE-2016-B1-m10', 'IFoS-2011-B1-m10', 'CSE-2005-B1-m06', 'CSE-2001-B1-m05', 'CSE-2014-B1-m10', 'CSE-2013-B1-m06', 'CSE-1989-B1-m13', 'IFoS-2002-B1-m05', 'IFoS-2002-B1-m11', 'CSE-2009-B1-m16'], q: [
+  ['Cronquist divided the Magnoliophyta into two classes:', ['Magnoliopsida (dicots) and Liliopsida (monocots)', 'Gymnospermae and Angiospermae', 'Polypetalae and Gamopetalae', 'Eudicots and magnoliids'], 0,
+    'Division Magnoliophyta contains all flowering plants.'],
 ] },
 { p: 'B1', t: 'Morphogenesis & Tissue Culture', w: 3, pyq: ['IFoS-2018-B1-Q6b', 'IFoS-2016-B1-m04', 'IFoS-2025-B1-m06', 'CSE-2021-B1-m25', 'CSE-2019-B1-m26', 'CSE-2015-B1-m24', 'IFoS-2013-B1-m35', 'IFoS-2010-B1-m37', 'IFoS-2002-B1-m23', 'IFoS-2000-B1-m23', 'CSE-1995-B1-m37', 'CSE-1989-B1-m36', 'CSE-1991-B1-m36', 'IFoS-2019-B1-m25', 'CSE-2022-B1-m25', 'IFoS-2022-B1-m24', 'CSE-1988-B1-m24', 'CSE-1996-B1-m33', 'CSE-2003-B1-m11', 'CSE-2026-B1-m24'], q: [
   ['Totipotency is:', ['The ability of a single cell to divide and regenerate a whole plant', 'The ability of a cell to divide only once', 'Loss of the nucleus', 'Programmed cell death'], 0,
@@ -457,10 +457,12 @@
     'A low ratio favours shoots; an intermediate ratio gives callus.'],
   ['The formation of callus from a differentiated explant involves:', ['Dedifferentiation', 'Redifferentiation', 'Senescence', 'Meiosis'], 0,
     'Callus cells then redifferentiate into organs or embryos.'],
-  ['Somatic embryos differ from adventitious shoots in being:', ['Bipolar, with both shoot and root poles', 'Unipolar', 'Always haploid', 'Formed from zygotes'], 0,
-    'They develop like zygotic embryos.'],
   ['A practical use of totipotency is:', ['Micropropagation of elite clones and regeneration of transgenic plants', 'Chemical weed control', 'Soil testing', 'Seed dormancy'], 0,
     'Protoplast fusion and somaclonal variation also depend on it.']
+] },
+{ p: 'B1', t: 'Morphogenesis & Tissue Culture', w: 3, pyq: ['IFoS-2018-B1-Q6b', 'IFoS-2016-B1-m04', 'IFoS-2025-B1-m06', 'CSE-2021-B1-m25', 'CSE-2019-B1-m26', 'CSE-2015-B1-m24', 'IFoS-2013-B1-m35', 'IFoS-2010-B1-m37', 'IFoS-2002-B1-m23', 'IFoS-2000-B1-m23', 'CSE-1995-B1-m37', 'CSE-1989-B1-m36', 'CSE-1991-B1-m36', 'IFoS-2019-B1-m25', 'CSE-2022-B1-m25', 'IFoS-2022-B1-m24', 'CSE-1988-B1-m24', 'CSE-1996-B1-m33', 'CSE-2003-B1-m11', 'CSE-2026-B1-m24', 'CSE-2020-B1-m23', 'IFoS-2020-B1-m25', 'CSE-2014-B1-m25', 'CSE-2013-B1-m20', 'IFoS-2009-B1-m30', 'CSE-2007-B1-m23', 'IFoS-2004-B1-m24', 'CSE-2004-B1-m22', 'CSE-1999-B1-m19', 'CSE-1996-B1-m35', 'CSE-1993-B1-m36', 'CSE-1991-B1-m37', 'CSE-1987-B1-m20', 'CSE-1986-B1-m29', 'CSE-2024-B1-m27', 'IFoS-2025-B1-m08', 'IFoS-2013-B1-m36', 'CSE-2016-B1-m24', 'IFoS-2000-B1-m22', 'CSE-1993-B1-m33', 'IFoS-2000-B1-m12', 'IFoS-2007-B1-m11'], q: [
+  ['Somatic embryos differ from adventitious shoots in being:', ['Bipolar, with both shoot and root poles', 'Unipolar', 'Always haploid', 'Formed from zygotes'], 0,
+    'They develop like zygotic embryos.'],
 ] },
 { p: 'B1', t: 'Embryology & Palynology', w: 2, pyq: ['IFoS-2018-B1-Q6c', 'IFoS-2003-B1-m07', 'CSE-1996-B1-m04', 'CSE-1990-B1-m04', 'CSE-1985-B1-m02', 'IFoS-2020-B1-m05', 'IFoS-2004-B1-m05', 'IFoS-2019-B1-m03', 'CSE-2013-B1-m03', 'CSE-2024-B1-m12', 'CSE-2022-B1-m09', 'CSE-1988-B1-m07', 'CSE-1995-B1-m22', 'CSE-2020-B1-m16', 'CSE-2018-B1-Q5c'], q: [
   ['In helobial endosperm, the first division of the primary endosperm nucleus is:', ['Followed by a wall, giving a large micropylar and a small chalazal chamber', 'Free-nuclear throughout', 'Followed by vertical walls only', 'Absent'], 0,
@@ -511,8 +513,6 @@
     'Cassia bark comes from *C. cassia*.'],
   ['Clove is obtained from:', ['*Syzygium aromaticum*, Myrtaceae — dried unopened flower buds', '*Piper nigrum*, Piperaceae — fruits', '*Elettaria cardamomum* — capsules', '*Crocus sativus* — stigmas'], 0,
     'Its main flavour compound is eugenol.'],
-  ['Saffron is obtained from:', ['*Crocus sativus*, Iridaceae — dried stigmas and style tops', '*Carthamus tinctorius*, Asteraceae — florets', '*Curcuma longa*, Zingiberaceae — rhizome', '*Bixa orellana* — seeds'], 0,
-    'Pampore (Kashmir) saffron has a GI tag.'],
   ['Nutmeg is obtained from:', ['*Myristica fragrans*, Myristicaceae — seed kernel', '*Cinnamomum verum* — bark', '*Syzygium aromaticum* — buds', '*Pimenta dioica* — berries'], 0,
     'Mace comes from the same fruit.'],
   ['Mace is:', ['The dried red aril around the nutmeg seed', 'Bark', 'A stigma', 'A flower bud'], 0,
@@ -528,11 +528,13 @@
   ['Myristicin, which can be toxic in large doses, is found in:', ['Nutmeg', 'Cardamom', 'Clove', 'Saffron'], 0,
     'It is a mild psychoactive compound.']
 ] },
+{ p: 'B1', t: 'Economic Botany & Plant Resources', w: 3, pyq: ['IFoS-2018-B1-Q7b', 'IFoS-2022-B1-m05', 'IFoS-2021-B1-m06', 'IFoS-2003-B1-m11', 'CSE-2003-B1-m09', 'IFoS-2019-B1-m07', 'CSE-1992-B1-m16', 'CSE-2018-B1-m10', 'IFoS-2009-B1-m23', 'CSE-1994-B1-m23', 'IFoS-2003-B1-m16'], q: [
+  ['Saffron is obtained from:', ['*Crocus sativus*, Iridaceae — dried stigmas and style tops', '*Carthamus tinctorius*, Asteraceae — florets', '*Curcuma longa*, Zingiberaceae — rhizome', '*Bixa orellana* — seeds'], 0,
+    'Pampore (Kashmir) saffron has a GI tag.'],
+] },
 { p: 'B1', t: 'Angiosperm Taxonomy', w: 2, pyq: ['IFoS-2018-B1-Q7c', 'CSE-2015-B1-m04', 'IFoS-2013-B1-m10', 'IFoS-2007-B1-m07', 'CSE-2003-B1-m07', 'IFoS-2001-B1-m05', 'CSE-1992-B1-m13', 'CSE-1996-B1-m12', 'CSE-2010-B1-m13', 'CSE-2026-B1-m20'], q: [
   ['An epicalyx is characteristic of:', ['Malvaceae (e.g., *Hibiscus*)', 'Solanaceae', 'Both families', 'Neither family'], 0,
     'It is a whorl of bracteoles below the calyx.'],
-  ['The stamens of Malvaceae are:', ['Monadelphous, forming a staminal column, with one-celled kidney-shaped anthers', 'Five, free and epipetalous', 'Diadelphous', 'Syngenesious'], 0,
-    'The one-celled (monothecous) anthers are a key feature.'],
   ['The stamens of Solanaceae are:', ['Five, epipetalous and alternating with the corolla lobes', 'Monadelphous in a column', 'Diadelphous', 'Numerous and free'], 0,
     'Anthers often open by apical pores (e.g., *Solanum*).'],
   ['The gynoecium of Solanaceae is:', ['Bicarpellary and syncarpous, set obliquely, with swollen axile placentas', 'Pentacarpellary', 'Monocarpellary', 'Inferior'], 0,
@@ -550,9 +552,11 @@
   ['In *Physalis* (Solanaceae), the calyx:', ['Enlarges and encloses the fruit like a lantern (accrescent)', 'Falls early', 'Is absent', 'Becomes a pappus'], 0,
     'A persistent calyx is typical of Solanaceae.']
 ] },
+{ p: 'B1', t: 'Angiosperm Taxonomy', w: 2, pyq: ['IFoS-2018-B1-Q7c', 'CSE-2015-B1-m04', 'IFoS-2013-B1-m10', 'IFoS-2007-B1-m07', 'CSE-2003-B1-m07', 'IFoS-2001-B1-m05', 'CSE-1992-B1-m13', 'CSE-1996-B1-m12', 'CSE-2010-B1-m13', 'CSE-2026-B1-m20', 'CSE-2015-B1-m07', 'CSE-2012-B1-m08', 'CSE-2010-B1-m12', 'IFoS-2009-B1-m14', 'CSE-1988-B1-m11', 'CSE-1985-B1-m07', 'CSE-1995-B1-m09', 'IFoS-2001-B1-m08', 'IFoS-2012-B1-m09', 'IFoS-2010-B1-m15', 'IFoS-2019-B1-m01', 'CSE-1991-B1-m06', 'IFoS-2025-B1-m01', 'IFoS-2006-B1-m05'], q: [
+  ['The stamens of Malvaceae are:', ['Monadelphous, forming a staminal column, with one-celled kidney-shaped anthers', 'Five, free and epipetalous', 'Diadelphous', 'Syngenesious'], 0,
+    'The one-celled (monothecous) anthers are a key feature.'],
+] },
 { p: 'B1', t: 'Economic Botany & Plant Resources', w: 2, pyq: ['IFoS-2018-B1-Q8a', 'IFoS-2022-B1-m06', 'CSE-2004-B1-m09'], q: [
-  ['Tea is obtained from:', ['*Camellia sinensis*, Theaceae — young leaves and buds', '*Coffea arabica*, Rubiaceae — seeds', '*Theobroma cacao* — seeds', '*Ilex paraguariensis* — leaves'], 0,
-    'Fine plucking takes "two leaves and a bud".'],
   ['The correct order of steps in making black tea is:', ['Withering → rolling → fermentation (oxidation) → drying (firing)', 'Steaming → rolling → drying', 'Drying → rolling → withering', 'Fermentation → withering → steaming'], 0,
     'Rolling breaks the cells so enzymes can act.'],
   ['"Fermentation" in tea processing is really:', ['Enzymatic oxidation of catechins by polyphenol oxidase', 'Alcoholic fermentation by yeast', 'Lactic acid fermentation', 'Bacterial decay'], 0,
@@ -572,11 +576,13 @@
   ['The first product in India to get a Geographical Indication (2004–05) was:', ['Darjeeling tea', 'Basmati rice', 'Mysore silk', 'Alphonso mango'], 0,
     'The Assam variety is *C. sinensis* var. *assamica*.']
 ] },
+{ p: 'B1', t: 'Economic Botany & Plant Resources', w: 2, pyq: ['IFoS-2018-B1-Q8a', 'IFoS-2022-B1-m06', 'CSE-2004-B1-m09', 'IFoS-2020-B1-m03', 'CSE-2019-B1-m08', 'IFoS-2019-B1-m08', 'IFoS-2012-B1-m32', 'IFoS-2010-B1-m28', 'CSE-1993-B1-m18', 'CSE-2016-B1-m14', 'IFoS-2023-B1-m11'], q: [
+  ['Tea is obtained from:', ['*Camellia sinensis*, Theaceae — young leaves and buds', '*Coffea arabica*, Rubiaceae — seeds', '*Theobroma cacao* — seeds', '*Ilex paraguariensis* — leaves'], 0,
+    'Fine plucking takes "two leaves and a bud".'],
+] },
 { p: 'B1', t: 'Angiosperm Taxonomy', w: 2, pyq: ['IFoS-2018-B1-Q8b', 'IFoS-2021-B1-m10', 'CSE-2015-B1-m07', 'CSE-2013-B1-m05', 'CSE-2012-B1-m08', 'IFoS-2011-B1-m06', 'CSE-2010-B1-m12', 'IFoS-2009-B1-m14', 'IFoS-2007-B1-m06', 'CSE-2003-B1-m08', 'CSE-1988-B1-m11', 'CSE-1987-B1-m10', 'CSE-1986-B1-m10', 'CSE-1985-B1-m07', 'CSE-2004-B1-m08', 'CSE-2000-B1-m10', 'CSE-2026-B1-m15', 'CSE-2011-B1-Q8b'], q: [
   ['In Asclepiadaceae, the gynostegium is formed by:', ['The fusion of stamens with the stigma head', 'Fused petals', 'Fused sepals', 'Fused bracts'], 0,
     'It is the central column of the flower.'],
-  ['A pollinium is:', ['The pollen of one anther cell held together as a waxy mass', 'A single pollen grain', 'A pollen tube', 'An empty anther'], 0,
-    'The whole mass is carried by one insect visit.'],
   ['A pollinarium (translator) consists of:', ['Two pollinia from adjacent anthers joined by arms to a central corpusculum', 'One pollinium', 'Four free pollen grains', 'A stamen and a petal'], 0,
     'The corpusculum clips onto an insect’s leg.'],
   ['In *Calotropis*, the corpusculum lies:', ['At the angle of the stigma head, between two adjacent anthers', 'On a petal', 'At the base of the ovary', 'On a sepal'], 0,
@@ -593,6 +599,10 @@
     'The latex is often toxic, e.g., in *Calotropis*.'],
   ['In APG classification, Asclepiadaceae is:', ['Merged into Apocynaceae as subfamily Asclepiadoideae', 'Merged into Solanaceae', 'Moved to the monocots', 'Kept as a separate order'], 0,
     'Molecular data showed it evolved within Apocynaceae.']
+] },
+{ p: 'B1', t: 'Angiosperm Taxonomy', w: 2, pyq: ['IFoS-2018-B1-Q8b', 'IFoS-2021-B1-m10', 'CSE-2015-B1-m07', 'CSE-2013-B1-m05', 'CSE-2012-B1-m08', 'IFoS-2011-B1-m06', 'CSE-2010-B1-m12', 'IFoS-2009-B1-m14', 'IFoS-2007-B1-m06', 'CSE-2003-B1-m08', 'CSE-1988-B1-m11', 'CSE-1987-B1-m10', 'CSE-1986-B1-m10', 'CSE-1985-B1-m07', 'CSE-2004-B1-m08', 'CSE-2000-B1-m10', 'CSE-2026-B1-m15', 'CSE-2011-B1-Q8b', 'IFoS-2023-B1-m08', 'CSE-2020-B1-m06', 'IFoS-2014-B1-m07', 'IFoS-2012-B1-m10', 'IFoS-2010-B1-m13', 'CSE-2004-B1-m07', 'IFoS-2003-B1-m09', 'CSE-1996-B1-m10', 'CSE-1996-B1-m11', 'CSE-1995-B1-m06', 'CSE-1995-B1-m09', 'CSE-1994-B1-m17', 'CSE-2018-B1-m09', 'CSE-2017-B1-m07', 'CSE-2016-B1-m08', 'CSE-2015-B1-m05', 'CSE-2013-B1-m04', 'CSE-1999-B1-m04', 'CSE-1999-B1-m05', 'CSE-1999-B1-m06', 'CSE-1999-B1-m07', 'CSE-2005-B1-m08', 'CSE-2005-B1-m09', 'CSE-2005-B1-m10', 'CSE-1990-B1-m21', 'CSE-1989-B1-m17', 'IFoS-2016-B1-m05', 'CSE-1991-B1-m03', 'CSE-1991-B1-m04', 'CSE-1998-B1-m12', 'CSE-2010-B1-m01', 'IFoS-2009-B1-m06', 'CSE-1997-B1-m21', 'CSE-1986-B1-m17', 'IFoS-2012-B1-m27'], q: [
+  ['A pollinium is:', ['The pollen of one anther cell held together as a waxy mass', 'A single pollen grain', 'A pollen tube', 'An empty anther'], 0,
+    'The whole mass is carried by one insect visit.'],
 ] },
 { p: 'B1', t: 'Economic Botany & Plant Resources', w: 2, pyq: ['IFoS-2018-B1-Q8c', 'IFoS-2021-B1-m19', 'IFoS-2015-B1-m11', 'CSE-2019-B1-m13', 'IFoS-2020-B1-m07', 'CSE-2016-B1-m13', 'CSE-2014-B1-m13', 'CSE-2009-B1-m18', 'CSE-2003-B1-m14', 'CSE-2022-B1-m14', 'IFoS-2013-B1-m22'], q: [
   ['The idea of "petroleum plants" (hydrocarbon crops) was championed by:', ['Melvin Calvin', 'Norman Borlaug', 'M. S. Swaminathan', 'G. Haberlandt'], 0,

@@ -11,8 +11,6 @@
     'The dry areas between rows stay mostly weed-free.'],
   ['Fertigation through drip can save about what share of fertiliser?', ['Up to about 25–30%', 'None', 'All of it', 'Over 80%'], 0,
     'Nutrients are placed exactly where the roots are.'],
-  ['Subsurface drip irrigation (SDI) places laterals:', ['Below the soil surface, reducing evaporation further', 'On top of the canopy', 'In open channels', 'Only in greenhouses'], 0,
-    'It suits sugarcane and other long-duration crops.'],
   ['Sprinklers can protect crops from frost because:', ['Freezing water releases latent heat onto the plants', 'Water cools plants', 'They add fertiliser', 'They kill insects'], 0,
     'This is common in orchards and potato fields.'],
   ['Sprinkler irrigation suits crops such as wheat and groundnut on light soils because it:', ['Allows light, frequent irrigation without runoff', 'Floods the field', 'Needs no pump', 'Works only in clay soils'], 0,
@@ -31,8 +29,6 @@
     'Strip intercropping uses wider strips of each crop.'],
   ['A classic dryland intercrop that pairs a tall cereal with a legume is:', ['Pearl millet + pigeonpea', 'Rice + wheat', 'Sugarcane + banana', 'Tea + rubber'], 0,
     'The two crops mature at different times.'],
-  ['In relay cropping:', ['The next crop is sown into the standing crop shortly before it is harvested', 'Crops are sown together at the same time', 'Only one crop is grown', 'The field is left fallow'], 0,
-    'Examples are lentil or lathyrus sown into rice (paira cropping).'],
   ['Sowing potato or onion between rows of autumn-planted sugarcane is an example of:', ['Intercropping', 'Relay cropping', 'Ratoon cropping', 'Sequential cropping'], 0,
     'The short crop is harvested before the cane closes its canopy.'],
   ['Intercrops use resources better when the crops differ in:', ['Height, rooting depth and duration', 'Nothing at all', 'Only colour', 'Only seed size'], 0,
@@ -43,6 +39,10 @@
     'They help choose compatible crops and row ratios.'],
   ['A main advantage of intercropping for small farmers is:', ['Insurance against total crop failure and higher total returns', 'More risk', 'Less income', 'More weeds always'], 0,
     'It also improves the family diet.']
+] },
+{ p: 'A1', t: 'Agro-climatic Zones & Cropping Systems', w: 3, pyq: ['IFoS-2017-A1-Q5b', 'IFoS-2011-A1-m02', 'CSE-2009-A1-m02', 'CSE-1993-A1-m03', 'IFoS-2024-A1-m01', 'CSE-2025-A1-m07', 'IFoS-2022-A1-m11', 'CSE-2014-A1-m11', 'IFoS-2011-A1-m08', 'CSE-2010-A1-m08', 'CSE-2008-A1-m06', 'IFoS-2004-A1-m02', 'CSE-2001-A1-m06', 'CSE-1995-A1-m06', 'CSE-1992-A1-m04', 'IFoS-2025-A1-Q4b', 'IFoS-2016-A1-m11', 'IFoS-2015-A1-m03', 'IFoS-2011-A1-m06', 'IFoS-2002-A1-m01', 'CSE-1992-A1-m05', 'CSE-2025-A1-m09', 'IFoS-2022-A1-m10', 'CSE-2019-A1-m11', 'IFoS-2003-A1-m07', 'IFoS-2006-A1-m04', 'CSE-2024-A1-m08', 'IFoS-2024-A1-m08', 'IFoS-2025-A1-Q1b', 'IFoS-2024-A1-m07', 'IFoS-2012-A1-m03', 'IFoS-2006-A1-m05', 'IFoS-2006-A1-m06', 'IFoS-2005-A1-m03', 'CSE-2001-A1-m05', 'IFoS-2000-A1-m01', 'IFoS-2023-A1-m10', 'IFoS-2021-A1-m09', 'IFoS-2003-A1-m09', 'CSE-2002-A1-m02', 'CSE-2007-A1-m04', 'CSE-1998-A1-m03', 'CSE-2001-A1-m07', 'CSE-1997-A1-m05'], q: [
+  ['In relay cropping:', ['The next crop is sown into the standing crop shortly before it is harvested', 'Crops are sown together at the same time', 'Only one crop is grown', 'The field is left fallow'], 0,
+    'Examples are lentil or lathyrus sown into rice (paira cropping).'],
 ] },
 { p: 'A1', t: 'Environment, Organic & Natural Farming', w: 2, pyq: 'IFoS-2017-A1-Q5c', q: [
   ['A major agricultural cause of groundwater pollution is:', ['Nitrate leaching from excess nitrogen fertiliser', 'Planting trees', 'Mulching', 'Contour bunding'], 0,
@@ -203,8 +203,6 @@
     'Landlessness and casual work have grown.'],
   ['Problems of landless agricultural labourers include:', ['Low wages, seasonal unemployment, indebtedness and lack of social security', 'High wages and job security', 'Excess landholding', 'Surplus savings'], 0,
     'Many migrate for work in the lean season.'],
-  ['MGNREGA (2005) guarantees each rural household:', ['100 days of wage employment a year', '365 days of work', '10 days of work', 'Free land'], 0,
-    'Work must be given within 15 days of a demand.'],
   ['Minimum wages for agricultural workers are fixed under the:', ['Minimum Wages Act, 1948 (now the Code on Wages, 2019)', 'Factories Act', 'Seeds Act', 'Companies Act'], 0,
     'States set the actual wage rates.'],
   ['Bonded labour was abolished by the:', ['Bonded Labour System (Abolition) Act, 1976', 'MGNREGA', 'Land Acquisition Act', 'Right to Education Act'], 0,
@@ -219,6 +217,10 @@
     'It covers up to 75% of the rural population.'],
   ['Social security for unorganised workers is now covered by the:', ['Code on Social Security, 2020', 'Factories Act only', 'Indian Penal Code', 'Seeds Act'], 0,
     'It replaced the Unorganised Workers’ Social Security Act, 2008.']
+] },
+{ p: 'A1', t: 'Farm Economics, Marketing & Policy', w: 2, pyq: ['IFoS-2017-A1-Q7a', 'CSE-2023-A1-m13', 'IFoS-2010-A1-m12', 'IFoS-2005-A1-m17', 'CSE-2010-A1-m16', 'IFoS-2005-A1-m18', 'CSE-2000-A1-m10', 'CSE-2022-A1-m16', 'CSE-2018-A1-m12', 'CSE-2010-A1-m19', 'CSE-2021-A1-m15', 'IFoS-2019-A1-m17', 'IFoS-2015-A1-m11', 'CSE-2022-A1-m17', 'CSE-2016-A1-m13', 'CSE-2013-A1-m17', 'IFoS-2015-A1-m07', 'IFoS-2013-A1-m23', 'CSE-2019-A1-m14', 'IFoS-2024-A1-m19', 'IFoS-2020-A1-m14', 'CSE-2020-A1-m14', 'CSE-2018-A1-m13'], q: [
+  ['MGNREGA (2005) guarantees each rural household:', ['100 days of wage employment a year', '365 days of work', '10 days of work', 'Free land'], 0,
+    'Work must be given within 15 days of a demand.'],
 ] },
 { p: 'A1', t: 'Agricultural Extension', w: 3, pyq: ['IFoS-2017-A1-Q7b', 'CSE-2024-A1-m17', 'IFoS-2024-A1-m13', 'CSE-2018-A1-m11', 'CSE-2016-A1-m11', 'CSE-2015-A1-m14', 'CSE-2010-A1-m18', 'IFoS-2010-A1-m08'], q: [
   ['The first Krishi Vigyan Kendra was set up in 1974 at:', ['Puducherry', 'New Delhi', 'Ludhiana', 'Hyderabad'], 0,
@@ -265,24 +267,12 @@
     'Nearly all of the land can be made productive with the right measures.']
 ] },
 { p: 'A1', t: 'Farm Economics, Marketing & Policy', w: 3, pyq: ['IFoS-2017-A1-Q7d', 'CSE-2019-A1-m15', 'CSE-2015-A1-m11', 'CSE-2009-A1-m08', 'IFoS-2013-A1-m15'], q: [
-  ['Contract farming is:', ['An agreement made before production between farmers and a buyer on price, quantity and quality', 'Leasing land to a company', 'Government procurement at MSP', 'Buying land for farming'], 0,
-    'The farmer keeps ownership of the land.'],
-  ['An early, well-known contract farming venture in India was:', ['PepsiCo’s tomato and potato contracts in Punjab (from 1989)', 'The Green Revolution', 'Operation Flood', 'The Bhoodan movement'], 0,
-    'Contract broiler farming has since spread widely.'],
-  ['A major merit of contract farming for farmers is:', ['An assured market and price, with inputs and technical advice', 'Always higher land prices', 'Freedom from quality standards', 'No need for inputs'], 0,
-    'It can reduce market risk.'],
-  ['A major demerit of contract farming is:', ['Unequal bargaining power and rejection of produce on quality grounds', 'An assured market', 'Access to technology', 'Credit support'], 0,
-    'Delayed payments and disputes are also reported.'],
   ['Contract farming differs from corporate farming in that:', ['Land ownership stays with the farmer', 'The company owns the land', 'The government owns the land', 'No contract is signed'], 0,
     'Corporate farming means the company farms directly.'],
   ['Contract broiler farming in south India (e.g., Suguna, Venky’s) works by:', ['The company supplying chicks, feed and veterinary care, while farmers raise birds for a fee', 'Farmers buying all inputs themselves', 'The government running farms', 'Farmers selling eggs only'], 0,
     'It is one of the largest contract farming systems in India.'],
-  ['The Model Contract Farming Act released by the Centre in 2018 is formally the:', ['Model Agricultural Produce and Livestock Contract Farming and Services Act', 'APMC Act', 'Seeds Act', 'Essential Commodities Act'], 0,
-    'States may adopt it.'],
   ['The 2020 central law on contract farming (Farmers’ Agreement on Price Assurance and Farm Services Act):', ['Was repealed in December 2021', 'Is still in force', 'Was never passed', 'Applies only to rice'], 0,
     'It was one of the three repealed farm laws.'],
-  ['Contract farming may exclude small farmers because:', ['Companies prefer dealing with fewer, larger suppliers', 'Small farmers produce too much', 'Contracts are illegal for them', 'They have too much land'], 0,
-    'FPOs can help small farmers join contracts collectively.'],
   ['A risk of contract farming for the environment is:', ['Promotion of monocultures and intensive input use', 'Greater crop diversity', 'Lower input use always', 'Reduced pollution always'], 0,
     'Contracts often specify a single crop and variety.']
 ] }

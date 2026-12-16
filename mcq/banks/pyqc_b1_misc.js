@@ -51,18 +51,12 @@
     'Mosses have the most elaborate bryophyte sporophyte.'],
   ['Mixed revision — the sporocarp of *Marsilea* is a modified:', ['Leaf segment', 'Stem', 'Root', 'Sporangium'], 0,
     'It bears mixed sori of mega- and microsporangia.'],
-  ['Mixed revision — coralloid roots of *Cycas* harbour:', ['Cyanobacteria such as *Anabaena* and *Nostoc*', 'Mycorrhizal fungi', '*Rhizobium*', 'Nematodes'], 0,
-    'They fix nitrogen.'],
   ['Mixed revision — the cyathium is the inflorescence of:', ['*Euphorbia*', '*Helianthus*', '*Ficus*', '*Musa*'], 0,
     'A cup of bracts holding one female and many male flowers.'],
-  ['Mixed revision — the most common embryo sac type is:', ['*Polygonum* type', '*Allium* type', '*Peperomia* type', '*Oenothera* type'], 0,
-    'Monosporic, 8-nucleate and 7-celled.'],
   ['Mixed revision — anomalous secondary growth with successive rings of cambium is seen in:', ['*Boerhaavia*', '*Helianthus*', '*Zea*', '*Pinus*'], 0,
     'Also *Achyranthes* and *Bougainvillea*.'],
   ['Mixed revision — totipotency means:', ['A single cell can regenerate a whole plant', 'Cells cannot divide', 'Only roots can regenerate', 'Seeds are dormant'], 0,
     'It underlies all plant tissue culture.'],
-  ['Mixed revision — late blight of potato is caused by:', ['*Phytophthora infestans*', '*Alternaria solani*', '*Puccinia graminis*', '*Ustilago tritici*'], 0,
-    'It caused the Irish famine.'],
   ['Mixed revision — semi-moist foods (such as jams) resist spoilage mainly because:', ['Sugar or salt lowers water activity below what most microbes need', 'They are sterile forever', 'They contain antibiotics', 'They are kept frozen'], 0,
     'Humectants keep them soft while limiting microbial growth.']
 ] }

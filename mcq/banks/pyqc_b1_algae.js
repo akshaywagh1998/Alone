@@ -51,8 +51,6 @@
     'Only the gametes are haploid, as in diatoms and animals.'],
   ['Isomorphic alternation of generations is shown by:', ['*Ulva* and *Ectocarpus*', '*Laminaria* and ferns', '*Fucus* and diatoms', '*Spirogyra* and *Chara*'], 0,
     'The two free-living phases look alike.'],
-  ['*Laminaria* shows a heteromorphic life cycle with:', ['A large sporophyte and microscopic gametophytes', 'A large gametophyte and microscopic sporophyte', 'No gametophyte', 'Identical phases'], 0,
-    'Kelps are the dominant diploid phase.'],
   ['The triphasic life cycle of *Polysiphonia* has:', ['Haploid gametophytes, a diploid carposporophyte and a diploid tetrasporophyte', 'Only a haploid and a diploid phase', 'Three haploid phases', 'Diploid gametophytes'], 0,
     'The carposporophyte lives on the female gametophyte.'],
   ['Tetraspores of *Polysiphonia* are:', ['Haploid, formed by meiosis, and grow into male and female gametophytes', 'Diploid and grow into carposporophytes', 'Male gametes', 'Formed by mitosis on the gametophyte'], 0,
@@ -133,8 +131,6 @@
     'This parallels the moss protonema.']
 ] },
 { p: 'B1', t: 'Algae', w: 2, pyq: ['CSE-2003-B1-m01', 'IFoS-2004-B1-m03', 'CSE-2016-B1-m01', 'CSE-2022-B1-m01', 'IFoS-2014-B1-m02', 'IFoS-2003-B1-m22', 'CSE-1999-B1-m03', 'IFoS-2012-B1-m18', 'IFoS-2012-B1-m19', 'IFoS-2016-B1-Q5b'], q: [
-  ['Fritsch (1935) classified algae into eleven classes mainly on the basis of:', ['Pigments, reserve food and flagellation', 'Habitat only', 'Size', 'Mode of nutrition'], 0,
-    'E.g. Chlorophyceae: chl a and b, starch, equal flagella.'],
   ['A tinsel flagellum differs from a whiplash flagellum in having:', ['Fine lateral hairs (mastigonemes)', 'No axoneme', 'A 9+0 arrangement', 'No membrane'], 0,
     'Both have the 9+2 axoneme.'],
   ['Zoospores of brown algae have:', ['Two unequal, laterally inserted flagella — one tinsel, one whiplash', 'A ring of flagella', 'No flagella', 'Two equal apical whiplash flagella'], 0,

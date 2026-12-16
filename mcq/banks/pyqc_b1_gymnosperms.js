@@ -33,12 +33,8 @@
     'It is made of tracheids with bordered pits and parenchyma, compensating for the lack of lateral veins.'],
   ['The wood of *Pinus* is:', ['Pycnoxylic and without vessels, with tracheids, resin ducts and narrow rays', 'Manoxylic with vessels', 'Porous with vessels and fibres', 'Without growth rings'], 0,
     'Gymnosperm wood is non-porous "softwood".'],
-  ['The pollen grain of *Pinus* is shed at the:', ['Four-celled stage — two prothallial cells, a generative cell and a tube cell — with two wings', 'Single-celled stage without wings', 'Three-celled stage with three pores', 'Two-celled stage without wings'], 0,
-    'The air sacs aid wind dispersal.'],
   ['The female gametophyte of *Pinus*:', ['Begins with free-nuclear divisions and bears 2–5 archegonia at the micropylar end', 'Is formed after fertilisation', 'Has no archegonia', 'Is triploid'], 0,
     'It is haploid and later serves as the food store (endosperm) of the seed.'],
-  ['In *Pinus*, fertilisation follows pollination after about:', ['One year', 'One day', 'One week', 'Five years'], 0,
-    'Seeds mature in the second year, so a cone takes about two years to ripen.'],
   ['In *Pinus*, male gametes reach the egg:', ['Through a pollen tube, as non-motile gametes (siphonogamy)', 'By swimming in water', 'Through the stigma', 'Through insects'], 0,
     'This contrasts with the motile sperms of cycads and *Ginkgo*.'],
   ['In *Pinus*, the male cones occur:', ['In clusters at the base of the current year\'s long shoot', 'Singly at the stem apex', 'On the roots', 'Inside the female cone'], 0,
@@ -67,8 +63,6 @@
     'Their angiosperm-like features are therefore treated as convergent.']
 ] },
 { p: 'B1', t: 'Gymnosperms', w: 2, pyq: ['IFoS-2022-B1-m15', 'CSE-2017-B1-m14', 'CSE-2010-B1-m23', 'CSE-2000-B1-m13', 'CSE-1996-B1-m23', 'CSE-1995-B1-m24', 'CSE-1994-B1-m27', 'CSE-1988-B1-m20', 'CSE-2010-B1-m21', 'IFoS-2025-B1-m04', 'CSE-1994-B1-m26', 'IFoS-2014-B1-m20', 'IFoS-2010-B1-m31', 'CSE-2012-B1-m21', 'CSE-1986-B1-m23', 'CSE-1992-B1-m09'], q: [
-  ['The nutritive tissue (endosperm) of a gymnosperm seed is:', ['Haploid female gametophyte formed before fertilisation', 'Triploid, formed by double fertilisation', 'Diploid nucellus', 'Formed by the integument'], 0,
-    'Angiosperm endosperm is usually triploid and forms after fertilisation.'],
   ['Archegonia are absent in the female gametophyte of:', ['*Gnetum* and *Welwitschia*', '*Pinus* and *Cycas*', '*Ephedra* and *Pinus*', '*Ginkgo* and *Cycas*'], 0,
     '*Ephedra* has archegonia with long necks.'],
   ['Gymnosperms are called "naked-seeded" because:', ['Their ovules are not enclosed in an ovary', 'Their seeds have no seed coat', 'They have no fruits or cones', 'Their seeds have no embryo'], 0,
@@ -191,11 +185,13 @@
     'Wounding can produce extra (traumatic) ducts.'],
   ['The wood of *Gnetum* is unusual among gymnosperms because it has:', ['Vessels, and in some species successive cambia', 'No tracheids', 'No rays', 'Sieve tubes in the xylem'], 0,
     '*G. ula* stems show several rings of vascular tissue.'],
-  ['Early wood differs from late wood in having:', ['Wider, thinner-walled tracheids', 'Narrow, thick-walled tracheids', 'Vessels', 'No cells'], 0,
-    'The sharp change at the end of late wood marks an annual ring.'],
   ['Gymnosperm wood is called "softwood" because it is:', ['Non-porous, lacking vessels', 'Always physically soft', 'Without lignin', 'Rich in fibres'], 0,
     'Dicot "hardwood" is porous with vessels; balsa is a soft hardwood.'],
   ['Ray tracheids and ray parenchyma together form the:', ['Heterogeneous rays of *Pinus*', 'Phloem of *Cycas*', 'Cortex of *Gnetum*', 'Pith of *Ginkgo*'], 0,
     'Ray tracheids have bordered pits; *Pinus* ray tracheids are dentate.']
+] },
+{ p: 'B1', t: 'Gymnosperms', w: 2, pyq: ['IFoS-2025-B1-m05', 'IFoS-2003-B1-m21', 'CSE-1994-B1-m26', 'IFoS-2005-B1-m23', 'IFoS-2013-B1-m06', 'CSE-2005-B1-m04', 'IFoS-2003-B1-m08', 'CSE-1998-B1-m10', 'CSE-1992-B1-m08', 'CSE-2010-B1-m08', 'CSE-1989-B1-m07', 'CSE-1992-B1-m11', 'CSE-2025-B1-m14', 'IFoS-2009-B1-m05', 'CSE-1994-B1-m10', 'CSE-2016-B1-m06', 'CSE-1989-B1-m06', 'IFoS-2001-B1-m03', 'CSE-1993-B1-m13', 'CSE-1992-B1-m24', 'CSE-1994-B1-m20', 'IFoS-2016-B1-Q5f', 'IFoS-2016-B1-Q5b'], q: [
+  ['Early wood differs from late wood in having:', ['Wider, thinner-walled tracheids', 'Narrow, thick-walled tracheids', 'Vessels', 'No cells'], 0,
+    'The sharp change at the end of late wood marks an annual ring.'],
 ] }
 );

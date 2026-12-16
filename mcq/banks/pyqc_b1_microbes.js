@@ -133,8 +133,6 @@
     'It is corrected with zinc sulphate.']
 ] },
 { p: 'B1', t: 'Plant Pathology', w: 3, pyq: ['IFoS-2023-B1-m18', 'CSE-2020-B1-m21', 'IFoS-2019-B1-m23', 'CSE-1998-B1-m23', 'CSE-1997-B1-m17', 'CSE-1996-B1-m29', 'CSE-1993-B1-m24', 'CSE-1990-B1-m42', 'CSE-1998-B1-m22', 'CSE-1997-B1-m18', 'CSE-1991-B1-m32', 'CSE-2025-B1-m23', 'IFoS-2021-B1-m26', 'IFoS-2012-B1-m23'], q: [
-  ['Late blight of potato is caused by:', ['*Phytophthora infestans*', '*Alternaria solani*', '*Synchytrium endobioticum*', '*Ralstonia solanacearum*'], 0,
-    'It caused the Irish famine of 1845–47.'],
   ['Late blight spreads fastest in:', ['Cool, humid, cloudy weather', 'Hot, dry weather', 'Frost', 'Drought'], 0,
     'White downy growth appears on the lower leaf surface; tubers also rot. Mancozeb and metalaxyl are used.'],
   ['Early blight of potato is caused by:', ['*Alternaria solani*', '*Phytophthora infestans*', '*Streptomyces scabies*', '*Fusarium*'], 0,
@@ -153,6 +151,10 @@
     'Leaf-miner control also helps.'],
   ['Common scab of potato is caused by:', ['*Streptomyces scabies*', '*Alternaria solani*', '*Phytophthora*', '*Pythium*'], 0,
     'It is worse in dry, alkaline soils.']
+] },
+{ p: 'B1', t: 'Plant Pathology', w: 3, pyq: ['IFoS-2023-B1-m18', 'CSE-2020-B1-m21', 'IFoS-2019-B1-m23', 'CSE-1998-B1-m23', 'CSE-1997-B1-m17', 'CSE-1996-B1-m29', 'CSE-1993-B1-m24', 'CSE-1990-B1-m42', 'CSE-1998-B1-m22', 'CSE-1997-B1-m18', 'CSE-1991-B1-m32', 'CSE-2025-B1-m23', 'IFoS-2021-B1-m26', 'IFoS-2012-B1-m23', 'CSE-2011-B1-m07', 'IFoS-2013-B1-m16', 'IFoS-2013-B1-m20', 'IFoS-2009-B1-m18', 'CSE-1995-B1-m19', 'CSE-1993-B1-m15', 'CSE-1992-B1-m22', 'CSE-1991-B1-m18', 'CSE-1990-B1-m24', 'CSE-1989-B1-m18', 'CSE-1995-B1-m35', 'CSE-1989-B1-m33', 'CSE-1989-B1-m35', 'IFoS-2006-B1-m23', 'CSE-2009-B1-m03'], q: [
+  ['Late blight of potato is caused by:', ['*Phytophthora infestans*', '*Alternaria solani*', '*Synchytrium endobioticum*', '*Ralstonia solanacearum*'], 0,
+    'It caused the Irish famine of 1845–47.'],
 ] },
 { p: 'B1', t: 'Plant Pathology', w: 2, pyq: ['IFoS-2015-B1-m18', 'CSE-1996-B1-m28', 'CSE-1994-B1-m31', 'CSE-1990-B1-m40', 'CSE-2018-B1-m24', 'CSE-2013-B1-m17', 'CSE-2003-B1-m19', 'CSE-1992-B1-m29', 'CSE-2019-B1-m23', 'CSE-2013-B1-m18', 'CSE-1992-B1-m30', 'CSE-1990-B1-m44', 'IFoS-2023-B1-m21', 'IFoS-2004-B1-m15'], q: [
   ['Tundu (yellow ear rot) of wheat results from:', ['The bacterium *Rathayibacter tritici* carried by the nematode *Anguina tritici*', 'A rust fungus', 'A virus', 'Zinc deficiency'], 0,
@@ -205,8 +207,6 @@
     'India: Destructive Insects and Pests Act, 1914; Plant Quarantine Order, 2003.'],
   ['A disease that entered India because of weak quarantine is:', ['Late blight of potato', 'Tikka of groundnut', 'Red rot', 'Khaira'], 0,
     'Bunchy top of banana and potato wart are other introductions.'],
-  ['Disease forecasting models use:', ['Weather and pathogen data to predict outbreaks and time sprays', 'Only crop price', 'Soil colour', 'Seed size'], 0,
-    'E.g. late blight forecasting with temperature and humidity rules.'],
   ['Soil solarisation is:', ['Covering moist soil with transparent polythene in hot months to kill pathogens, nematodes and weeds', 'Burning crop residue', 'Adding lime', 'Flooding fields'], 0,
     'Soil temperature rises well above lethal levels in the top layer.'],
   ['A systemic fungicide is one that:', ['Is absorbed and moved within the plant', 'Acts only on the surface', 'Kills insects', 'Is a fertiliser'], 0,
@@ -219,6 +219,10 @@
     'Its Cry proteins are toxic in the insect gut. *Trichoderma* and *Pseudomonas fluorescens* fight fungi.'],
   ['The disease triangle states that disease needs:', ['A susceptible host, a virulent pathogen and a favourable environment', 'Only a pathogen', 'Only weather', 'Host and soil'], 0,
     'Adding time gives the disease tetrahedron.']
+] },
+{ p: 'B1', t: 'Plant Pathology', w: 3, pyq: ['CSE-2018-B1-m20', 'IFoS-2014-B1-m28', 'CSE-2012-B1-m22', 'IFoS-2012-B1-m41', 'CSE-2017-B1-m16', 'IFoS-2014-B1-m27', 'IFoS-2013-B1-m32', 'IFoS-2010-B1-m35', 'CSE-1990-B1-m37', 'IFoS-2012-B1-m42', 'CSE-2023-B1-m22', 'CSE-1993-B1-m21', 'CSE-2022-B1-m22', 'CSE-1994-B1-m29', 'IFoS-2022-B1-m18', 'IFoS-2023-B1-m20', 'IFoS-2024-B1-m16', 'IFoS-2025-B1-m02', 'CSE-1992-B1-m21', 'CSE-2010-B1-m17', 'CSE-2011-B1-Q4c', 'CSE-2026-B1-m09', 'CSE-2026-B1-m13', 'IFoS-2015-B1-Q1a', 'CSE-2011-B1-Q6d', 'IFoS-2013-B1-Q4c'], q: [
+  ['Disease forecasting models use:', ['Weather and pathogen data to predict outbreaks and time sprays', 'Only crop price', 'Soil colour', 'Seed size'], 0,
+    'E.g. late blight forecasting with temperature and humidity rules.'],
 ] },
 { p: 'B1', t: 'Microbiology', w: 2, pyq: ['CSE-1990-B1-m36', 'IFoS-2021-B1-m25', 'CSE-2019-B1-m21', 'IFoS-2020-B1-m20', 'CSE-2002-B1-m16', 'CSE-1991-B1-m11', 'CSE-1989-B1-m03', 'IFoS-2003-B1-m18', 'IFoS-2001-B1-m15', 'CSE-1990-B1-m26'], q: [
   ['Monoclonal antibodies are produced by:', ['Hybridomas made by fusing B cells with myeloma cells', 'Plasmids in bacteria', 'Viruses', 'Yeast mating'], 0,

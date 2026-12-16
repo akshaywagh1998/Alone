@@ -23,8 +23,6 @@
     'CAZRI works on sand-dune stabilisation and arid land use.']
 ] },
 { p: 'A1', t: 'Crop Production', w: 2, pyq: ['IFoS-2017-A1-Q1b', 'CSE-2024-A1-m01', 'IFoS-2021-A1-m02', 'IFoS-2003-A1-m02', 'CSE-1997-A1-m01', 'CSE-1994-A1-m01', 'CSE-2013-A1-m01', 'IFoS-2005-A1-m01', 'CSE-1993-A1-m01', 'IFoS-2025-A1-Q1c', 'IFoS-2020-A1-m03', 'CSE-2021-A1-m05', 'CSE-2014-A1-m05', 'IFoS-2012-A1-m01', 'CSE-2014-A1-m01', 'CSE-2014-A1-m04', 'CSE-2023-A1-m02', 'IFoS-2003-A1-m03', 'CSE-2001-A1-m04', 'IFoS-2005-A1-m11', 'IFoS-2011-A1-m09'], q: [
-  ['Edaphic factors are:', ['Soil-related factors such as texture, structure, pH, organic matter and soil organisms', 'Climatic factors only', 'Topographic factors only', 'Biotic factors above ground only'], 0,
-    'They strongly influence crop growth.'],
   ['Most crops grow best at a soil pH of about:', ['6.5–7.5', '4.0–4.5', '9.0–10.0', '2.0–3.0'], 0,
     'Most nutrients are readily available in this range.'],
   ['The soil texture generally best for crops is:', ['Loam — a balance of sand, silt and clay', 'Pure sand', 'Heavy clay', 'Gravel'], 0,
@@ -83,10 +81,12 @@
     'Rising incomes increase demand for these foods.'],
   ['The Simpson index is used in agriculture to measure:', ['Crop diversification', 'Soil pH', 'Rainfall', 'Yield'], 0,
     'It rises as more crops share the area.'],
-  ['The rice–wheat cropping system of the Indo-Gangetic Plains in India covers about:', ['10 million hectares', '1 million hectares', '50 million hectares', '100 million hectares'], 0,
-    'It is the main source of India’s food grain stocks.'],
   ['Diversifying crop rotations also helps by:', ['Breaking pest and disease cycles and improving soil health', 'Increasing pest build-up', 'Reducing soil organic matter', 'Increasing herbicide resistance'], 0,
     'Monocultures favour specialised pests.']
+] },
+{ p: 'A1', t: 'Agro-climatic Zones & Cropping Systems', w: 3, pyq: ['IFoS-2017-A1-Q1d', 'CSE-2002-A1-m09', 'IFoS-2022-A1-m02', 'IFoS-2023-A1-m09', 'IFoS-2019-A1-m06', 'IFoS-2016-A1-m14', 'CSE-2013-A1-m09', 'IFoS-2013-A1-m06', 'IFoS-2011-A1-m03', 'IFoS-2010-A1-m04', 'IFoS-2022-A1-m12', 'IFoS-2009-A1-m04', 'IFoS-2004-A1-m04', 'CSE-2020-A1-m10', 'IFoS-2018-A1-Q5c', 'IFoS-2017-A1-Q7d', 'IFoS-2014-A1-m11', 'IFoS-2024-A1-m06', 'CSE-2015-A1-m09', 'CSE-2023-A1-m06', 'CSE-2021-A1-m10', 'CSE-1991-A1-m03', 'CSE-2020-A1-m12', 'IFoS-2014-A1-m08', 'CSE-2001-A1-m08', 'CSE-2022-A1-m08', 'IFoS-2012-A1-m02', 'IFoS-2009-A1-m03', 'CSE-2002-A1-m03', 'CSE-2014-A1-m11', 'CSE-2010-A1-m08', 'CSE-2008-A1-m06', 'CSE-2001-A1-m06'], q: [
+  ['The rice–wheat cropping system of the Indo-Gangetic Plains in India covers about:', ['10 million hectares', '1 million hectares', '50 million hectares', '100 million hectares'], 0,
+    'It is the main source of India’s food grain stocks.'],
 ] },
 { p: 'A1', t: 'Agroforestry & Social Forestry', w: 3, pyq: ['IFoS-2017-A1-Q1e', 'CSE-2001-A1-m13', 'CSE-1999-A1-m04', 'CSE-1998-A1-m02', 'CSE-1989-A1-m01', 'IFoS-2022-A1-m05', 'CSE-2003-A1-m03', 'CSE-1992-A1-m02', 'IFoS-2005-A1-m04', 'CSE-1993-A1-m04', 'IFoS-2024-A1-m09', 'IFoS-2021-A1-m05', 'IFoS-2005-A1-m09', 'CSE-1994-A1-m08', 'CSE-1990-A1-m07', 'IFoS-2010-A1-m05', 'CSE-1994-A1-m07', 'CSE-2022-A1-m05', 'CSE-2021-A1-m07', 'CSE-2020-A1-m06', 'CSE-2016-A1-m05', 'CSE-2015-A1-m04', 'IFoS-2014-A1-m04', 'IFoS-2020-A1-m08', 'IFoS-2016-A1-m06', 'CSE-2014-A1-m09', 'CSE-1995-A1-m02', 'IFoS-2023-A1-m07', 'CSE-2019-A1-m05', 'CSE-2025-A1-m03', 'CSE-2020-A1-m07'], q: [
   ['The term "social forestry" was popularised in India by the:', ['National Commission on Agriculture (1976)', 'Forest Act of 1927', 'Green Revolution', 'Planning Commission in 1951'], 0,
@@ -123,8 +123,6 @@
     'Only a starter dose of N is needed.'],
   ['"Nipping" in chickpea, done at about 30–40 days, means:', ['Pinching off the shoot tips to encourage branching', 'Removing flowers', 'Removing pods', 'Cutting roots'], 0,
     'More branches mean more pods.'],
-  ['If irrigation is available for chickpea, one light irrigation is most useful at:', ['Pre-flowering or pod development', 'Sowing only', 'Harvest', 'After harvest'], 0,
-    'Heavy irrigation causes excessive vegetative growth.'],
   ['A pre-emergence herbicide commonly used in chickpea is:', ['Pendimethalin', '2,4-D', 'Glyphosate after emergence', 'Atrazine'], 0,
     'Weeds must be kept down in the first 30–60 days.'],
   ['The major soil-borne disease of chickpea is wilt, caused by:', ['*Fusarium oxysporum* f. sp. *ciceris*', '*Ascochyta rabiei*', '*Puccinia*', '*Xanthomonas*'], 0,
@@ -135,10 +133,6 @@
 { p: 'A1', t: 'Crop Production', w: 3, pyq: 'IFoS-2017-A1-Q2b', q: [
   ['Timely sowing of wheat in the north-western plains is done in:', ['The first half of November', 'June', 'February', 'August'], 0,
     'Late sowing extends into December.'],
-  ['The recommended row spacing for timely sown wheat is about:', ['20–22.5 cm', '60 cm', '90 cm', '5 cm'], 0,
-    'Late-sown wheat is planted closer, at about 18 cm.'],
-  ['The seed rate for timely sown irrigated wheat is about:', ['100 kg/ha', '20 kg/ha', '300 kg/ha', '10 kg/ha'], 0,
-    'Late sowing needs about 125 kg/ha.'],
   ['Semi-dwarf wheat should be sown at about 5 cm depth because:', ['Its *Rht* genes give a short coleoptile', 'Its seeds are large', 'It needs darkness', 'It germinates slowly'], 0,
     'Deep sowing gives poor emergence.'],
   ['The fertiliser dose for timely sown irrigated wheat in the north-west is about:', ['120–150 kg N, 60 kg P₂O₅ and 40 kg K₂O per hectare', '20 kg N only', 'No fertiliser', '300 kg N only'], 0,
@@ -189,8 +183,6 @@
     'Boron deficiency causes poorly filled heads.'],
   ['Besides N, P and K, sunflower responds well to:', ['Sulphur', 'Sodium', 'Chlorine', 'Nickel'], 0,
     'Sulphur raises oil content.'],
-  ['The critical stages for irrigating sunflower are:', ['Bud initiation (star stage), flowering and seed filling', 'Sowing only', 'Harvest only', 'Pre-sowing only'], 0,
-    'Stress at flowering causes empty seeds.'],
   ['The oil content of sunflower seed is about:', ['35–45%, rich in linoleic acid', '5%', '80%', '15%'], 0,
     'High-oleic varieties are also available.'],
   ['India’s first sunflower hybrid, released in 1980, was:', ['BSH-1', 'KBSH-1', 'Morden', 'MSFH-8'], 0,
@@ -247,8 +239,6 @@
     'Strengite and variscite are such minerals.'],
   ['In alkaline and calcareous soils, phosphorus is fixed mainly as:', ['Calcium phosphates, which change towards apatite over time', 'Iron phosphates', 'Aluminium phosphates', 'Sodium phosphates'], 0,
     'Dicalcium phosphate converts slowly into less soluble forms.'],
-  ['Phosphorus is most available at a soil pH of about:', ['6–7', '4', '9', '11'], 0,
-    'Fixation by Fe, Al and Ca is lowest there.'],
   ['Liming an acid soil improves phosphorus availability by:', ['Raising pH and reducing Fe and Al activity', 'Adding phosphorus', 'Lowering pH', 'Adding sodium'], 0,
     'Over-liming can cause Ca-phosphate fixation.'],
   ['Rock phosphate is most effective as a direct fertiliser in:', ['Acid soils (pH below about 5.5)', 'Calcareous soils', 'Saline soils', 'Neutral soils only'], 0,
@@ -331,8 +321,6 @@
     'It is Target 15.3 of the Sustainable Development Goals.']
 ] },
 { p: 'A1', t: 'Soil Fertility, Fertilisers & INM', w: 3, pyq: ['IFoS-2017-A1-Q4c', 'IFoS-2014-A1-m18', 'CSE-2022-A1-m10', 'CSE-2010-A1-m10', 'CSE-2025-A1-m21', 'IFoS-2023-A1-m26', 'CSE-2020-A1-m23', 'CSE-2015-A1-m15', 'IFoS-2013-A1-m29', 'IFoS-2012-A1-m27', 'IFoS-2010-A1-m18', 'CSE-2008-A1-m08', 'IFoS-2006-A1-m10', 'CSE-2002-A1-m11', 'IFoS-2000-A1-m07', 'CSE-1998-A1-m11', 'CSE-1993-A1-m10', 'CSE-1999-A1-m11', 'CSE-2021-A1-m24'], q: [
-  ['Integrated Nutrient Management (INM) combines:', ['Fertilisers, organic manures, biofertilisers, crop residues and green manures', 'Only chemical fertilisers', 'Only organic manures', 'Only irrigation'], 0,
-    'It aims at balanced, sustained soil fertility.'],
   ['INM is needed today mainly because of:', ['Falling fertiliser response, multi-nutrient deficiencies and declining soil organic carbon', 'Excess soil organic matter', 'Too little use of nitrogen', 'Rising soil fertility everywhere'], 0,
     'Deficiencies of S, Zn and B have spread.'],
   ['Long-term fertiliser experiments in India show that yields are best sustained by:', ['NPK combined with farmyard manure', 'Nitrogen alone', 'No fertiliser', 'Phosphorus alone'], 0,
@@ -352,6 +340,10 @@
   ['A key benefit of INM is that it:', ['Improves nutrient use efficiency and soil health while sustaining yields', 'Always reduces yield', 'Needs no planning', 'Increases pollution'], 0,
     'It also cuts fertiliser costs.']
 ] },
+{ p: 'A1', t: 'Soil Fertility, Fertilisers & INM', w: 3, pyq: ['IFoS-2017-A1-Q4c', 'IFoS-2014-A1-m18', 'CSE-2022-A1-m10', 'CSE-2010-A1-m10', 'CSE-2025-A1-m21', 'IFoS-2023-A1-m26', 'CSE-2020-A1-m23', 'CSE-2015-A1-m15', 'IFoS-2013-A1-m29', 'IFoS-2012-A1-m27', 'IFoS-2010-A1-m18', 'CSE-2008-A1-m08', 'IFoS-2006-A1-m10', 'CSE-2002-A1-m11', 'IFoS-2000-A1-m07', 'CSE-1998-A1-m11', 'CSE-1993-A1-m10', 'CSE-1999-A1-m11', 'CSE-2021-A1-m24', 'IFoS-2013-A1-m28', 'CSE-2012-A1-m03', 'CSE-2012-A1-m04', 'IFoS-2005-A1-m12', 'IFoS-2013-A1-m19', 'IFoS-2012-A1-m07', 'IFoS-2015-A1-m05', 'CSE-2009-A1-m05'], q: [
+  ['Integrated Nutrient Management (INM) combines:', ['Fertilisers, organic manures, biofertilisers, crop residues and green manures', 'Only chemical fertilisers', 'Only organic manures', 'Only irrigation'], 0,
+    'It aims at balanced, sustained soil fertility.'],
+] },
 { p: 'A1', t: 'Problem Soils & Soil Conservation', w: 3, pyq: ['IFoS-2017-A1-Q4d', 'CSE-2010-A1-m06', 'CSE-1989-A1-m03', 'IFoS-2021-A1-m04', 'CSE-2025-A1-m11', 'CSE-1998-A1-m04', 'CSE-1991-A1-m05'], q: [
   ['Agronomic measures of soil and water conservation, as opposed to mechanical ones, use:', ['Crops, vegetation and farming practices', 'Earthworks such as terraces and check dams', 'Concrete structures', 'Machines only'], 0,
     'They are cheaper and are often combined with mechanical measures.'],
@@ -363,8 +355,6 @@
     'Close-growing crops such as groundnut and cowpea resist erosion.'],
   ['Cover crops such as cowpea and horsegram reduce erosion by:', ['Covering the soil and breaking the impact of raindrops', 'Increasing runoff', 'Loosening the soil', 'Removing organic matter'], 0,
     'They also add organic matter.'],
-  ['Conservation tillage leaves at least what share of the soil surface covered with residue after planting?', ['30%', '5%', '100%', '0%'], 0,
-    'Zero tillage is the extreme form.'],
   ['Crop residue mulch reduces erosion by:', ['Reducing raindrop splash and runoff and increasing infiltration', 'Increasing runoff', 'Compacting the soil', 'Adding salts'], 0,
     'It also conserves moisture.'],
   ['To control wind erosion, strip crops are laid out:', ['At right angles to the prevailing wind', 'Parallel to the wind', 'Randomly', 'In circles'], 0,

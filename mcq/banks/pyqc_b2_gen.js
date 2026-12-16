@@ -23,12 +23,8 @@
     'Nuclear restorer (Rf) genes can suppress it.']
 ] },
 { p: 'B2', t: 'Plant Breeding & Biostatistics', w: 3, pyq: ['IFoS-2024-B2-m14', 'IFoS-2022-B2-m20', 'CSE-2016-B2-m21', 'IFoS-2013-B2-m10', 'IFoS-2007-B2-m18', 'IFoS-2004-B2-m16', 'CSE-2000-B2-m09', 'CSE-1999-B2-m07', 'CSE-2005-B2-m05', 'IFoS-2000-B2-m15', 'IFoS-2001-B2-m12', 'IFoS-2010-B2-m17', 'CSE-2010-B2-m08', 'CSE-1995-B2-m19', 'CSE-1993-B2-m16', 'IFoS-2009-B2-m14', 'CSE-2026-B2-m15', 'CSE-2015-B2-Q1d'], q: [
-  ['The term heterosis was coined by:', ['G. H. Shull (1914)', 'Mendel', 'Darwin', 'Borlaug'], 0,
-    'It means superiority of the F₁ hybrid over its parents.'],
   ['Heterobeltiosis is superiority of an F₁ over:', ['The better parent', 'The mid-parent value', 'A standard check variety', 'The F₂'], 0,
     'Standard heterosis compares with the best commercial check.'],
-  ['The dominance hypothesis explains heterosis as:', ['Masking of harmful recessive alleles of one parent by dominant alleles of the other', 'Superiority of heterozygotes at single loci', 'Cytoplasmic effects', 'Mutation in F₁'], 0,
-    'Davenport and Bruce; the overdominance hypothesis (East, Shull) credits heterozygosity itself.'],
   ['Inbreeding depression is caused mainly by:', ['Increased homozygosity exposing deleterious recessive alleles', 'More heterozygosity', 'Polyploidy', 'Cytoplasmic genes'], 0,
     'It is severe in cross-pollinated crops such as maize and alfalfa.'],
   ['Inbreeding depression is slight in:', ['Self-pollinated crops such as rice and wheat', 'Maize', 'Alfalfa', 'Onion'], 0,
@@ -95,10 +91,6 @@
     'Stadler showed it in barley and maize in 1928.'],
   ['Sharbati Sonora, an amber-grained wheat, was developed at IARI by:', ['Mutation (irradiation) of Sonora 64', 'Hybridisation with rye', 'Tissue culture', 'Genetic engineering'], 0,
     'An early Indian example of mutation breeding.'],
-  ['Seedless watermelon is produced by making:', ['Triploids from tetraploid × diploid crosses', 'Haploids', 'Tetraploids only', 'Aneuploids'], 0,
-    'Triploids are sterile; banana is another natural triploid.'],
-  ['Bread wheat (AABBDD) is an example of:', ['Allopolyploidy', 'Autopolyploidy', 'Aneuploidy', 'Haploidy'], 0,
-    'Cotton (AADD) and *Brassica napus* (AACC) are also allopolyploids.'],
   ['*Raphanobrassica*, made by Karpechenko, is a synthetic:', ['Allotetraploid of radish and cabbage', 'Autotetraploid of radish', 'Triploid of cabbage', 'Haploid hybrid'], 0,
     'It was fertile but combined the wrong ends — cabbage root and radish leaves.'],
   ['According to Ohno, gene duplication aids evolution because:', ['Extra copies are free to mutate and gain new functions', 'Duplicates are always lost', 'It stops mutation', 'It reduces genome size'], 0,

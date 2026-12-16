@@ -75,8 +75,6 @@
     'Proteins float in a fluid lipid bilayer.'],
   ['Prokaryotic cells differ from eukaryotic cells in lacking:', ['A membrane-bound nucleus and organelles', 'Ribosomes', 'DNA', 'A plasma membrane'], 0,
     'They have 70S ribosomes; eukaryotes have 80S in the cytoplasm.'],
-  ['The "powerhouse of the cell" is the:', ['Mitochondrion', 'Chloroplast', 'Golgi body', 'Nucleus'], 0,
-    'It makes ATP by oxidative phosphorylation.'],
   ['Thylakoids stacked into grana are found in:', ['Chloroplasts', 'Mitochondria', 'Nucleus', 'Vacuole'], 0,
     'Light reactions occur on thylakoid membranes.'],
   ['Plant cells differ from animal cells in having:', ['Cell wall, plastids and a large central vacuole', 'Centrioles', 'Lysosomes only', 'No mitochondria'], 0,
@@ -85,8 +83,6 @@
     'Rough ER is studded with ribosomes.'],
   ['DNA differs from RNA in containing:', ['Deoxyribose and thymine, usually as a double helix', 'Ribose and uracil', 'Only one strand always', 'No phosphate'], 0,
     'RNA is usually single-stranded.'],
-  ['Cytokinesis in plant cells occurs by:', ['Formation of a cell plate from the phragmoplast', 'Furrowing of the membrane', 'Budding', 'Fusion'], 0,
-    'Animal cells divide by a cleavage furrow.']
 ] },
 { p: 'A2', t: 'Cell Biology & Genetics', w: 1, pyq: ['CSE-2005-A2-m14', 'CSE-1991-A2-m23', 'CSE-2005-A2-m15', 'CSE-1991-A2-m24', 'CSE-1992-A2-m29', 'CSE-1992-A2-m31', 'CSE-1994-A2-m11', 'CSE-1994-A2-m10', 'CSE-1994-A2-m09', 'IFoS-2010-A2-m10', 'CSE-1994-A2-m06', 'CSE-1996-A2-m09'], q: [
   ['Genotype differs from phenotype in that genotype is:', ['The genetic make-up, while phenotype is the observable expression', 'The observable trait', 'The environment', 'The same thing'], 0,

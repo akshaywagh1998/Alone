@@ -13,14 +13,16 @@
     'Over-irrigation and excess nitrogen are others.'],
   ['Over-irrigation in canal commands commonly leads to:', ['Waterlogging and secondary salinisation', 'Better soil structure', 'Lower water tables', 'Less weed growth'], 0,
     'Drainage and conjunctive use of groundwater help.'],
-  ['Acid soils are reclaimed mainly by adding:', ['Lime', 'Gypsum', 'Sulphur', 'Urea'], 0,
-    'Gypsum is used for sodic (alkali) soils.'],
   ['Human influence on agro-ecosystems is mainly through:', ['Land-use change, deforestation and intensive input use', 'Volcanic activity', 'Tides', 'Solar cycles'], 0,
     'These change nutrient cycles, water balance and biodiversity.'],
   ['Integrated nutrient and pest management help sustainability by:', ['Combining organic, biological and chemical inputs to cut waste and pollution', 'Using only chemicals', 'Avoiding all inputs', 'Increasing pesticide use'], 0,
     'They keep yields while protecting soil and water.'],
   ['Carrying capacity of a land unit is:', ['The maximum population or use it can support without degrading', 'Its total area', 'Its market value', 'Its rainfall'], 0,
     'Overgrazing beyond carrying capacity degrades pastures.']
+] },
+{ p: 'A1', t: 'Environment, Organic & Natural Farming', w: 2, pyq: ['CSE-2025-A1-m01', 'IFoS-2023-A1-m02', 'CSE-2022-A1-m02', 'IFoS-2022-A1-m01', 'CSE-2021-A1-m01', 'IFoS-2020-A1-m04', 'CSE-2004-A1-m01', 'CSE-2000-A1-m01', 'CSE-2014-A1-m03', 'CSE-2010-A1-m03', 'IFoS-2022-A1-m14', 'CSE-2012-A1-m06', 'IFoS-2021-A1-m01', 'CSE-2022-A1-m24', 'IFoS-2020-A1-m27', 'CSE-2015-A1-m21', 'CSE-2017-A1-m16', 'IFoS-2004-A1-m12', 'CSE-2003-A1-m09', 'CSE-1995-A1-m14', 'CSE-1998-A1-m12', 'CSE-2015-A1-m16', 'CSE-1992-A1-m11', 'IFoS-2019-A1-m01'], q: [
+  ['Acid soils are reclaimed mainly by adding:', ['Lime', 'Gypsum', 'Sulphur', 'Urea'], 0,
+    'Gypsum is used for sodic (alkali) soils.'],
 ] },
 { p: 'A1', t: 'Environment, Organic & Natural Farming', w: 3, pyq: ['CSE-2019-A1-m03', 'CSE-2001-A1-m01', 'IFoS-2017-A1-Q5d', 'CSE-2003-A1-m01', 'CSE-2017-A1-m02', 'IFoS-2024-A1-m05', 'CSE-2021-A1-m04', 'CSE-2004-A1-m03', 'CSE-2001-A1-m02', 'CSE-1999-A1-m01', 'CSE-2023-A1-m07', 'CSE-2014-A1-m12', 'IFoS-2014-A1-m10', 'IFoS-2011-A1-m05', 'CSE-2010-A1-m07', 'IFoS-2003-A1-m08', 'IFoS-2001-A1-m01', 'CSE-1994-A1-m05', 'CSE-2015-A1-m08', 'CSE-2013-A1-m10', 'IFoS-2011-A1-m04', 'CSE-2009-A1-m06', 'IFoS-2003-A1-m12', 'CSE-1990-A1-m06', 'IFoS-2013-A1-m17', 'IFoS-2006-A1-m07'], q: [
   ['Organic farming avoids:', ['Synthetic fertilisers, synthetic pesticides and GMOs', 'Crop rotation', 'Compost', 'Biofertilisers'], 0,

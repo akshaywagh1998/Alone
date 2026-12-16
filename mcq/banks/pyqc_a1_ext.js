@@ -1,8 +1,6 @@
 /* Concept sets for Agriculture I — Extension, farm economics and agricultural policy. Each block is linked to every PYQ (CSE + IFoS, all years) that asks this concept. */
 (window.IFOS_BANK = window.IFOS_BANK || []).push(
 { p: 'A1', t: 'Agricultural Extension', w: 3, pyq: ['CSE-2015-A1-m12', 'IFoS-2012-A1-m21', 'IFoS-2009-A1-m11', 'CSE-2007-A1-m07', 'IFoS-2003-A1-m15', 'IFoS-2002-A1-m03', 'IFoS-2003-A1-m18', 'IFoS-2024-A1-m16', 'IFoS-2021-A1-m12', 'IFoS-2021-A1-m15', 'CSE-2020-A1-m13', 'IFoS-2009-A1-m10', 'IFoS-2020-A1-m16', 'IFoS-2023-A1-m13', 'IFoS-2017-A1-Q8b', 'IFoS-2017-A1-Q8d', 'CSE-2021-A1-m17', 'CSE-2004-A1-m07', 'CSE-2018-A1-m04', 'CSE-1992-A1-m07', 'IFoS-2012-A1-m15', 'IFoS-2011-A1-m13', 'IFoS-2011-A1-m15', 'IFoS-2012-A1-m14', 'IFoS-2012-A1-m11'], q: [
-  ['A method demonstration differs from a result demonstration in that it shows:', ['How to carry out a practice, step by step', 'The final benefit of a practice compared with the old one', 'Market prices', 'Only yields'], 0,
-    'Result demonstrations prove the worth of a practice; Seaman Knapp popularised demonstrations.'],
   ['Front-line demonstrations (FLDs) are conducted by:', ['Scientists of ICAR institutes, SAUs and KVKs on farmers\' fields', 'Village panchayats only', 'Input dealers', 'Banks'], 0,
     'They show the newest technologies before they reach the general extension system.'],
   ['Which is a mass extension method?', ['Radio and television programmes', 'Farm and home visits', 'Method demonstrations', 'Office calls'], 0,
@@ -53,8 +51,6 @@
     'It was later extended to animal husbandry and fisheries.'],
   ['Soil Health Cards, launched in 2015, give farmers:', ['Soil test results and crop-wise fertiliser recommendations', 'Free fertiliser', 'Insurance cover', 'Loans'], 0,
     'Cards were to be issued at regular intervals.'],
-  ['MGNREGA guarantees each rural household:', ['100 days of wage employment a year', '365 days of work', 'Free seed', 'A pension'], 0,
-    'Many of its works are for water conservation and land development.'],
   ['e-NAM, launched in April 2016, is:', ['An online trading platform linking APMC mandis', 'A crop insurance scheme', 'A seed portal', 'A weather service'], 0,
     'It aims at "One Nation, One Market".'],
   ['The "Platform of Platforms" under e-NAM:', ['Connects e-NAM with other value-chain platforms such as logistics, assaying and warehousing', 'Replaces all mandis', 'Is a price-support scheme', 'Is a fertiliser portal'], 0,
@@ -93,8 +89,6 @@
     'Records help in farm planning, budgeting and credit.'],
   ['A farmer should keep farm records mainly to:', ['Analyse costs and returns and make better decisions', 'Pay more taxes', 'Satisfy curiosity', 'Avoid planning'], 0,
     'They also support loan applications.'],
-  ['In CACP cost concepts, Cost A2 + FL includes:', ['Paid-out costs plus the imputed value of family labour', 'Only paid-out costs', 'All costs including land rent and interest on owned capital', 'Only fixed costs'], 0,
-    'Cost C2 adds rent of owned land and interest on owned fixed capital.'],
   ['Since 2018, MSP for kharif crops has been fixed at about:', ['1.5 times Cost A2 + FL', '2 times C2', 'Equal to A1', 'Market price minus 10%'], 0,
     'Time-sensitive policy detail.'],
   ['Fixed costs differ from variable costs in that fixed costs:', ['Do not change with the level of output', 'Rise with output', 'Are zero in the short run', 'Include seeds and fertiliser'], 0,

@@ -9,8 +9,6 @@
     'This is the inundative strategy.'],
   ['DeVine and Collego are examples of:', ['Fungal bioherbicides', 'Synthetic herbicides', 'Insect agents', 'Safeners'], 0,
     'DeVine is *Phytophthora palmivora*; Collego is *Colletotrichum gloeosporioides*.'],
-  ['Water hyacinth is controlled biologically by:', ['*Neochetina eichhorniae* and *N. bruchi* weevils', '*Zygogramma bicolorata*', '*Cactoblastis*', '*Cyrtobagous*'], 0,
-    '*Cyrtobagous salviniae* controls *Salvinia molesta* in Kerala.'],
   ['Grass carp is used for control of:', ['Submerged aquatic weeds', 'Parthenium', 'Lantana', 'Striga'], 0,
     'It is a herbivorous fish.'],
   ['The most important criterion in selecting a bioagent is:', ['High host specificity so crops and native plants are safe', 'Ability to feed on many plants', 'Fast spread to all crops', 'Low reproductive rate'], 0,
@@ -23,8 +21,6 @@
     '*Cassia* species are used against *Parthenium*.']
 ] },
 { p: 'A1', t: 'Weed Science', w: 3, pyq: ['IFoS-2024-A1-m29', 'CSE-2020-A1-m28', 'IFoS-2020-A1-m32', 'CSE-2017-A1-m18', 'CSE-2016-A1-m23', 'CSE-2013-A1-m25', 'IFoS-2002-A1-m10', 'CSE-1999-A1-m14', 'CSE-1995-A1-m16', 'CSE-1992-A1-m14', 'CSE-2019-A1-m28', 'CSE-2025-A1-m26', 'IFoS-2006-A1-m14', 'IFoS-2005-A1-m23', 'CSE-2001-A1-m09', 'IFoS-2003-A1-m01', 'IFoS-2009-A1-m05', 'CSE-2001-A1-m03'], q: [
-  ['The critical period of crop–weed competition is:', ['The period during which weeds must be kept down to avoid yield loss', 'The whole crop life', 'The time after harvest', 'The germination day only'], 0,
-    'It usually spans the first third to quarter of the crop\'s life.'],
   ['Weeds compete with crops most strongly for:', ['Nitrogen, water, light and space', 'Carbon dioxide only', 'Oxygen only', 'Phosphorus only'], 0,
     'Nitrogen is usually the most contested nutrient.'],
   ['Factors affecting crop–weed competition include:', ['Weed density, weed species, duration of competition and crop spacing', 'Market price', 'Farmer\'s caste', 'Seed colour'], 0,
@@ -63,7 +59,5 @@
     'E.g. fenclorim with pretilachlor in rice.'],
   ['Herbicide efficacy is lowered by:', ['Rain soon after spraying or spraying weeds at a late growth stage', 'Spraying young actively growing weeds', 'Correct dose and coverage', 'Adding an adjuvant'], 0,
     'Soil moisture, nozzle and spray volume also matter.'],
-  ['Pendimethalin kills weeds by:', ['Inhibiting microtubule assembly and cell division', 'Blocking EPSPS', 'Inhibiting ALS', 'Acting as auxin'], 0,
-    'It is a dinitroaniline pre-emergence herbicide.']
 ] }
 );

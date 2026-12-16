@@ -1,8 +1,6 @@
 /* Concept sets for Botany I — Angiosperm taxonomy. Each block is linked to every PYQ (CSE + IFoS, all years) that asks this concept. */
 (window.IFOS_BANK = window.IFOS_BANK || []).push(
 { p: 'B1', t: 'Angiosperm Taxonomy', w: 3, pyq: ['IFoS-2024-B1-m08', 'CSE-2023-B1-m10', 'IFoS-2023-B1-m07', 'IFoS-2022-B1-m07', 'IFoS-2021-B1-m08', 'IFoS-2019-B1-m06', 'IFoS-2018-B1-Q6a', 'IFoS-2017-B1-Q6a', 'CSE-2017-B1-m06', 'IFoS-2015-B1-m09', 'IFoS-2014-B1-m10', 'IFoS-2012-B1-m13', 'CSE-2007-B1-m07', 'IFoS-2006-B1-m06', 'CSE-2004-B1-m10', 'IFoS-2001-B1-m12', 'IFoS-2000-B1-m10', 'CSE-1996-B1-m09', 'CSE-1995-B1-m07', 'CSE-1990-B1-m17', 'CSE-1988-B1-m08', 'CSE-1986-B1-m11', 'CSE-1985-B1-m13', 'CSE-2024-B1-m09', 'CSE-2019-B1-m05', 'CSE-2018-B1-m06', 'CSE-2016-B1-m10', 'IFoS-2011-B1-m10', 'CSE-2005-B1-m06', 'CSE-2001-B1-m05', 'CSE-2014-B1-m10', 'CSE-2013-B1-m06', 'CSE-1989-B1-m13', 'IFoS-2002-B1-m05', 'IFoS-2002-B1-m11', 'CSE-2009-B1-m16'], q: [
-  ['Bentham and Hooker published their system in:', ['*Genera Plantarum* (1862–83)', '*Species Plantarum* (1753)', '*Die Natürlichen Pflanzenfamilien*', '*The Families of Flowering Plants*'], 0,
-    'It is a natural system with 202 "orders" (families), still used in many Indian herbaria.'],
   ['In Bentham and Hooker\'s system, gymnosperms are placed:', ['Between dicotyledons and monocotyledons', 'Before dicotyledons', 'After monocotyledons', 'Outside seed plants'], 0,
     'This is a major demerit of the system.'],
   ['Bentham and Hooker divided Polypetalae into the series:', ['Thalamiflorae, Disciflorae and Calyciflorae', 'Inferae, Heteromerae and Bicarpellatae', 'Lignosae and Herbaceae', 'Magnoliidae and Rosidae'], 0,
@@ -11,16 +9,16 @@
     'Their system also placed monocots before dicots.'],
   ['Hutchinson divided dicotyledons into:', ['Lignosae (woody) and Herbaceae (herbaceous)', 'Polypetalae and Gamopetalae', 'Magnoliopsida and Liliopsida', 'Eudicots and magnoliids'], 0,
     'He took Magnoliales and Ranales as primitive and stated 24 principles.'],
-  ['Cronquist (1981) divided Magnoliophyta into:', ['Magnoliopsida (6 subclasses) and Liliopsida (5 subclasses)', 'Polypetalae and Monochlamydeae', 'Lignosae and Herbaceae', '64 orders'], 0,
-    'He used chemical and anatomical data along with morphology.'],
   ['The "Dahlgrenogram" is:', ['A two-dimensional cross-section of a phylogenetic tree with orders as bubbles', 'A floral diagram', 'A pollen chart', 'A key to families'], 0,
     'Rolf Dahlgren used it to map character distribution across superorders.'],
   ['The APG system of classification is based mainly on:', ['Molecular (DNA sequence) phylogenies analysed cladistically', 'Number of stamens', 'Habit alone', 'Economic uses'], 0,
     'Genes such as *rbcL*, *atpB* and 18S rDNA were used.'],
-  ['APG IV (2016) recognises:', ['64 orders and 416 families of angiosperms', '202 orders', '24 classes', 'Two subclasses only'], 0,
-    'Informal clades include magnoliids, monocots and eudicots.'],
   ['Linnaeus\'s sexual system is called artificial because it:', ['Used a few characters, mainly the number of stamens', 'Was based on DNA', 'Used all available characters', 'Showed evolutionary relationships'], 0,
     'Natural systems use overall similarity; phylogenetic systems use descent.']
+] },
+{ p: 'B1', t: 'Angiosperm Taxonomy', w: 3, pyq: ['IFoS-2024-B1-m08', 'CSE-2023-B1-m10', 'IFoS-2023-B1-m07', 'IFoS-2022-B1-m07', 'IFoS-2021-B1-m08', 'IFoS-2019-B1-m06', 'IFoS-2018-B1-Q6a', 'IFoS-2017-B1-Q6a', 'CSE-2017-B1-m06', 'IFoS-2015-B1-m09', 'IFoS-2014-B1-m10', 'IFoS-2012-B1-m13', 'CSE-2007-B1-m07', 'IFoS-2006-B1-m06', 'CSE-2004-B1-m10', 'IFoS-2001-B1-m12', 'IFoS-2000-B1-m10', 'CSE-1996-B1-m09', 'CSE-1995-B1-m07', 'CSE-1990-B1-m17', 'CSE-1988-B1-m08', 'CSE-1986-B1-m11', 'CSE-1985-B1-m13', 'CSE-2024-B1-m09', 'CSE-2019-B1-m05', 'CSE-2018-B1-m06', 'CSE-2016-B1-m10', 'IFoS-2011-B1-m10', 'CSE-2005-B1-m06', 'CSE-2001-B1-m05', 'CSE-2014-B1-m10', 'CSE-2013-B1-m06', 'CSE-1989-B1-m13', 'IFoS-2002-B1-m05', 'IFoS-2002-B1-m11', 'CSE-2009-B1-m16', 'CSE-2026-B1-m12', 'CSE-2014-B1-Q5c', 'IFoS-2016-B1-Q6c', 'CSE-2014-B1-Q5e'], q: [
+  ['APG IV (2016) recognises:', ['64 orders and 416 families of angiosperms', '202 orders', '24 classes', 'Two subclasses only'], 0,
+    'Informal clades include magnoliids, monocots and eudicots.'],
 ] },
 { p: 'B1', t: 'Angiosperm Taxonomy', w: 3, pyq: ['CSE-2001-B1-m06', 'CSE-1997-B1-m06', 'CSE-1997-B1-m07', 'CSE-1997-B1-m08', 'CSE-1997-B1-m09', 'CSE-1997-B1-m10', 'CSE-2014-B1-m08', 'IFoS-2013-B1-m08', 'IFoS-2010-B1-m15', 'CSE-2004-B1-m06', 'CSE-1995-B1-m10', 'CSE-2022-B1-m06', 'CSE-1990-B1-m18', 'IFoS-2003-B1-m10', 'CSE-1990-B1-m14', 'CSE-1987-B1-m11', 'CSE-1991-B1-m12', 'CSE-2006-B1-m08', 'IFoS-2016-B1-m06', 'CSE-1994-B1-m13', 'CSE-1987-B1-m08', 'CSE-2024-B1-m08', 'IFoS-2016-B1-m07', 'CSE-2010-B1-m09', 'CSE-1988-B1-m10', 'IFoS-2007-B1-m05', 'IFoS-2015-B1-m02', 'CSE-2023-B1-m04', 'IFoS-2024-B1-m05', 'CSE-1989-B1-m08', 'CSE-1990-B1-m30'], q: [
   ['Which set of floral characters is considered primitive?', ['Bisexual, actinomorphic, many free spirally arranged parts and superior ovary', 'Unisexual, zygomorphic, fused parts and inferior ovary', 'Reduced, fused stamens and syncarpy', 'Epigyny with few stamens'], 0,
@@ -51,12 +49,8 @@
     'Similarity coefficients are clustered into a phenogram (dendrogram).'],
   ['A limitation of numerical taxonomy is that:', ['Results depend on which characters are chosen, and equal weighting ignores evolution', 'It needs no data', 'It uses only DNA', 'It cannot use computers'], 0,
     'It is phenetic rather than phylogenetic.'],
-  ['Chemotaxonomy uses:', ['Chemical constituents, especially secondary metabolites', 'Only leaf shape', 'Fossil records', 'Chromosome number only'], 0,
-    'E.g. alkaloids, flavonoids, glucosinolates of Brassicales.'],
   ['Betalain pigments (instead of anthocyanins) mark most families of:', ['Caryophyllales', 'Rosales', 'Poales', 'Asterales'], 0,
     'Caryophyllaceae and Molluginaceae are exceptions with anthocyanins.'],
-  ['Alpha taxonomy is the stage of:', ['Describing and naming species, mainly from morphology', 'Synthesising all data into a final system', 'Molecular cladistics', 'Arranging higher categories'], 0,
-    'Omega taxonomy is the ideal final synthesis of all evidence.'],
   ['Biosystematics, a term of Camp and Gilly (1943), studies:', ['Variation, breeding behaviour and cytogenetics of populations', 'Only herbarium specimens', 'Fossils', 'Floral formulae'], 0,
     'Turesson\'s categories: ecotype, ecospecies, coenospecies.'],
   ['Embryological evidence led to the removal of *Trapa* from:', ['Onagraceae', 'Rosaceae', 'Poaceae', 'Fabaceae'], 0,
@@ -65,6 +59,14 @@
     'Glandular peltate hairs mark Lamiaceae; anatomy such as Kranz type separates C₄ grasses.'],
   ['Systematics differs from classification in that systematics:', ['Covers the whole study of diversity and relationships, of which classification is one part', 'Is only naming', 'Is only grouping', 'Ignores evolution'], 0,
     'Simpson defined systematics as the scientific study of kinds and diversity of organisms and their relationships.']
+] },
+{ p: 'B1', t: 'Angiosperm Taxonomy', w: 3, pyq: ['CSE-2021-B1-m05', 'CSE-2016-B1-m09', 'CSE-2014-B1-m04', 'CSE-2004-B1-m05', 'CSE-1992-B1-m12', 'CSE-1990-B1-m16', 'CSE-2025-B1-m07', 'CSE-2011-B1-m04', 'CSE-1992-B1-m10', 'CSE-2009-B1-m13', 'CSE-2006-B1-m09', 'CSE-1994-B1-m16', 'CSE-1990-B1-m19', 'CSE-1985-B1-m11', 'CSE-1993-B1-m11', 'CSE-1986-B1-m09', 'CSE-1998-B1-m13', 'IFoS-2010-B1-m19', 'CSE-1987-B1-m06', 'CSE-2021-B1-m10', 'CSE-1994-B1-m15', 'CSE-1995-B1-m34', 'CSE-2019-B1-m09', 'CSE-2017-B1-m04', 'CSE-2001-B1-m05', 'IFoS-2021-B1-m09', 'CSE-2021-B1-m06', 'CSE-2007-B1-m06', 'CSE-2017-B1-m08', 'CSE-2023-B1-m11', 'CSE-2018-B1-m11', 'CSE-2012-B1-m06', 'IFoS-2001-B1-m04', 'CSE-1992-B1-m05', 'CSE-1989-B1-m09', 'CSE-1994-B1-m05', 'CSE-1998-B1-m09', 'IFoS-2012-B1-m05', 'CSE-1996-B1-m18', 'CSE-2026-B1-m05', 'CSE-2011-B1-Q7c', 'CSE-2013-B1-Q5a'], q: [
+  ['Chemotaxonomy uses:', ['Chemical constituents, especially secondary metabolites', 'Only leaf shape', 'Fossil records', 'Chromosome number only'], 0,
+    'E.g. alkaloids, flavonoids, glucosinolates of Brassicales.'],
+] },
+{ p: 'B1', t: 'Angiosperm Taxonomy', w: 3, pyq: ['CSE-2021-B1-m05', 'CSE-2016-B1-m09', 'CSE-2014-B1-m04', 'CSE-2004-B1-m05', 'CSE-1992-B1-m12', 'CSE-1990-B1-m16', 'CSE-2025-B1-m07', 'CSE-2011-B1-m04', 'CSE-1992-B1-m10', 'CSE-2009-B1-m13', 'CSE-2006-B1-m09', 'CSE-1994-B1-m16', 'CSE-1990-B1-m19', 'CSE-1985-B1-m11', 'CSE-1993-B1-m11', 'CSE-1986-B1-m09', 'CSE-1998-B1-m13', 'IFoS-2010-B1-m19', 'CSE-1987-B1-m06', 'CSE-2021-B1-m10', 'CSE-1994-B1-m15', 'CSE-1995-B1-m34', 'CSE-2019-B1-m09', 'CSE-2017-B1-m04', 'CSE-2001-B1-m05', 'IFoS-2021-B1-m09', 'CSE-2021-B1-m06', 'CSE-2007-B1-m06', 'CSE-2017-B1-m08', 'CSE-2023-B1-m11', 'CSE-2018-B1-m11', 'CSE-2012-B1-m06', 'IFoS-2001-B1-m04', 'CSE-1992-B1-m05', 'CSE-1989-B1-m09', 'CSE-1994-B1-m05', 'CSE-1998-B1-m09', 'IFoS-2012-B1-m05', 'CSE-1996-B1-m18', 'CSE-2026-B1-m05', 'CSE-2011-B1-Q7c', 'CSE-2013-B1-Q5a'], q: [
+  ['Alpha taxonomy is the stage of:', ['Describing and naming species, mainly from morphology', 'Synthesising all data into a final system', 'Molecular cladistics', 'Arranging higher categories'], 0,
+    'Omega taxonomy is the ideal final synthesis of all evidence.'],
 ] },
 { p: 'B1', t: 'Angiosperm Taxonomy', w: 2, pyq: ['CSE-2014-B1-m07', 'CSE-2004-B1-m08', 'CSE-2002-B1-m09', 'CSE-1999-B1-m11', 'IFoS-2016-B1-m08', 'CSE-1994-B1-m17', 'CSE-2022-B1-m03', 'IFoS-2009-B1-m12', 'CSE-2021-B1-m07', 'IFoS-2010-B1-m13', 'IFoS-2002-B1-m02'], q: [
   ['The column (gynostemium) of an orchid is formed by:', ['Fusion of the stamens with the style and stigma', 'Fusion of petals', 'The labellum', 'The ovary wall'], 0,
@@ -163,12 +165,8 @@
     'Two pairs fuse and one stays free; in *Cucurbita* anthers are fused (synandrous).'],
   ['*Cucurbita* stems have vascular bundles that are:', ['Bicollateral', 'Collateral closed', 'Concentric', 'Radial'], 0,
     'Phloem lies on both sides of the xylem.'],
-  ['Stamens of Malvaceae are:', ['Monadelphous, forming a staminal tube, with one-celled anthers', 'Diadelphous', 'Syngenesious', 'Tetradynamous'], 0,
-    'Anthers are reniform and monothecous.'],
   ['Syngenesious stamens — anthers fused, filaments free — are typical of:', ['Asteraceae', 'Malvaceae', 'Fabaceae', 'Brassicaceae'], 0,
     'They form a tube around the style.'],
-  ['Papilionoid legumes have stamens that are:', ['Diadelphous (9)+1', 'Monadelphous', 'Polyadelphous', 'Syngenesious'], 0,
-    'Citrus has polyadelphous stamens.'],
   ['The fibrous network of the dried fruit of *Luffa* is used as a:', ['Bath sponge', 'Rope', 'Fuel', 'Dye'], 0,
     'Other cucurbits: bottle gourd (*Lagenaria*), melon (*Cucumis melo*), watermelon (*Citrullus*).'],
   ['In Asclepiadaceae, the stamens fuse with the stigma to form the:', ['Gynostegium', 'Gynostemium', 'Staminal tube', 'Corona only'], 0,
@@ -231,8 +229,6 @@
     'Marginal: pea; parietal: mustard; basal: sunflower; axile: tomato and *Hibiscus*.'],
   ['A capitulum is:', ['A head of sessile florets on a flat receptacle surrounded by an involucre', 'A spike on a fleshy axis', 'A cup of bracts with one female flower', 'A cluster of umbels'], 0,
     'Typical of Asteraceae, with ray and disc florets.'],
-  ['A pollinium is:', ['A coherent mass of pollen grains moved as one unit', 'A single pollen grain', 'A pollen tube', 'A sterile anther'], 0,
-    'Found in Asclepiadaceae and Orchidaceae.'],
   ['Geocarpy — ripening of fruits underground — is shown by:', ['Groundnut, whose gynophore pushes the ovary into soil', 'Potato', 'Onion', 'Carrot'], 0,
     '*Commelina benghalensis* also bears underground cleistogamous flowers.'],
   ['Flowers of bird-pollinated trees such as *Butea*, *Erythrina* and *Bombax* are usually:', ['Bright red with much nectar and little scent', 'White and strongly scented at night', 'Small and green', 'Without nectar'], 0,

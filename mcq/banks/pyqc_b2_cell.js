@@ -47,8 +47,6 @@
 { p: 'B2', t: 'Cell Biology', w: 3, pyq: ['CSE-2022-B2-m05', 'CSE-2019-B2-m09', 'CSE-2020-B2-m07', 'CSE-2010-B2-m05', 'CSE-1990-B2-m01', 'CSE-2023-B2-m05', 'IFoS-2021-B2-m02', 'IFoS-2020-B2-m01', 'IFoS-2022-B2-m04', 'IFoS-2023-B2-m02', 'IFoS-2000-B2-m01', 'CSE-2014-B2-m05', 'CSE-2013-B2-m03', 'IFoS-2014-B2-m01', 'IFoS-2021-B2-m05', 'CSE-2012-B2-m01', 'IFoS-2012-B2-m03', 'CSE-1986-B2-m14', 'CSE-2015-B2-m10', 'IFoS-2004-B2-m01', 'IFoS-2007-B2-m02', 'IFoS-2003-B2-m07'], q: [
   ['Peroxisomes contain:', ['Oxidases that make H₂O₂ and catalase that breaks it down', 'Acid hydrolases only', 'Chlorophyll', 'DNA and ribosomes'], 0,
     'They have a single membrane.'],
-  ['In photorespiration, peroxisomes convert:', ['Glycolate to glyoxylate and then glycine', 'Glucose to pyruvate', 'Fatty acids to sucrose', 'Nitrate to ammonia'], 0,
-    'The pathway runs through chloroplast, peroxisome and mitochondrion.'],
   ['Glyoxysomes of germinating oil seeds contain the enzymes:', ['Isocitrate lyase and malate synthase', 'RuBisCO and PEP carboxylase', 'Nitrogenase', 'Amylase and invertase'], 0,
     'The glyoxylate cycle lets fats be turned into sugars.'],
   ['Peroxisomal matrix proteins are imported using:', ['A C-terminal targeting signal (PTS1, e.g. SKL) and peroxin proteins', 'A signal peptide into the ER only', 'Ribosomes inside peroxisomes', 'Their own DNA'], 0,
@@ -65,6 +63,10 @@
     'Ribosome subunits are assembled in the nucleolus.'],
   ['Programmed cell death in plants occurs during:', ['Xylem vessel formation and the hypersensitive response', 'Seed imbibition only', 'Stomatal opening', 'Photosynthesis'], 0,
     'Tapetum breakdown is another example; metacaspases and vacuolar enzymes take part.']
+] },
+{ p: 'B2', t: 'Cell Biology', w: 3, pyq: ['CSE-2022-B2-m05', 'CSE-2019-B2-m09', 'CSE-2020-B2-m07', 'CSE-2010-B2-m05', 'CSE-1990-B2-m01', 'CSE-2023-B2-m05', 'IFoS-2021-B2-m02', 'IFoS-2020-B2-m01', 'IFoS-2022-B2-m04', 'IFoS-2023-B2-m02', 'IFoS-2000-B2-m01', 'CSE-2014-B2-m05', 'CSE-2013-B2-m03', 'IFoS-2014-B2-m01', 'IFoS-2021-B2-m05', 'CSE-2012-B2-m01', 'IFoS-2012-B2-m03', 'CSE-1986-B2-m14', 'CSE-2015-B2-m10', 'IFoS-2004-B2-m01', 'IFoS-2007-B2-m02', 'IFoS-2003-B2-m07', 'CSE-2024-B2-m24', 'CSE-2017-B2-m21', 'IFoS-2010-B2-m27', 'IFoS-2005-B2-m20', 'CSE-2020-B2-m25', 'CSE-1988-B2-m23', 'CSE-1989-B2-m18'], q: [
+  ['In photorespiration, peroxisomes convert:', ['Glycolate to glyoxylate and then glycine', 'Glucose to pyruvate', 'Fatty acids to sucrose', 'Nitrate to ammonia'], 0,
+    'The pathway runs through chloroplast, peroxisome and mitochondrion.'],
 ] },
 { p: 'B2', t: 'Cell Biology', w: 2, pyq: ['CSE-2023-B2-m03', 'CSE-2025-B2-m02', 'CSE-2020-B2-m05', 'IFoS-2016-B2-m05', 'IFoS-2015-B2-m02', 'CSE-2018-B2-m06', 'CSE-1988-B2-m02', 'IFoS-2023-B2-m01', 'CSE-1996-B2-m01', 'IFoS-2000-B2-m01', 'IFoS-2012-B2-m01', 'IFoS-2003-B2-m04', 'CSE-2011-B2-m08', 'IFoS-2007-B2-m03', 'CSE-1988-B2-m04', 'CSE-2026-B2-m09', 'CSE-2026-B2-m10'], q: [
   ['Microtubules are made of:', ['α- and β-tubulin dimers forming 13 protofilaments, about 25 nm wide', 'Actin', 'Keratin', 'Cellulose'], 0,

@@ -61,8 +61,6 @@
     'Geographical indications (e.g. Darjeeling tea) protect origin-linked products.'],
   ['Mixed revision — average yield is calculated as:', ['Total production ÷ total area', 'Area ÷ production', 'Production × area', 'Price ÷ area'], 0,
     'Usually expressed in q/ha or t/ha.'],
-  ['Mixed revision — Integrated Nutrient Management combines:', ['Fertilisers, organic manures and biofertilisers', 'Only urea', 'Only compost', 'Only biofertilisers'], 0,
-    'It sustains yields and soil health.'],
   ['Mixed revision — the main aim of soil and water conservation is to:', ['Reduce runoff and erosion and keep moisture in the soil', 'Increase runoff', 'Remove topsoil', 'Drain all water'], 0,
     'Contour bunding, terracing and vegetative barriers are common measures.']
 ] }

@@ -35,8 +35,6 @@
     'Impressions keep only surface features; coal balls are petrified peat.'],
   ['Fossilisation is most likely when plant parts are:', ['Buried quickly in fine sediment with little oxygen', 'Left exposed on the soil surface', 'Eaten by animals', 'Burnt'], 0,
     'Lack of oxygen slows decay.'],
-  ['The Birbal Sahni Institute of Palaeosciences is located at:', ['Lucknow', 'Kolkata', 'Pune', 'Dehradun'], 0,
-    'Birbal Sahni described *Pentoxylon* from the Jurassic of the Rajmahal Hills.'],
   ['*Cycadeoidea* (Bennettitales) is notable for:', ['Bisexual, flower-like strobili', 'Free-floating leaves', 'Spores without walls', 'Being a living fossil'], 0,
     'Bennettitales flourished in the Mesozoic.'],
   ['*Cordaites* had:', ['Long strap-shaped leaves with parallel veins and loose cones', 'Pinnate leaves like cycads', 'Needle leaves in bundles', 'Fan-shaped leaves like *Ginkgo*'], 0,
@@ -47,8 +45,6 @@
 { p: 'B1', t: 'Angiosperm Taxonomy', w: 2, pyq: ['CSE-2026-B1-m12', 'CSE-2014-B1-Q5c', 'IFoS-2016-B1-Q6c', 'CSE-2014-B1-Q5e'], q: [
   ['The APG classification of angiosperms is based mainly on:', ['Molecular phylogeny (DNA sequences) and recognition of monophyletic groups', 'Number of stamens only', 'Habit (tree, shrub, herb)', 'Economic uses'], 0,
     'Genes such as *rbcL*, *atpB* and 18S rDNA were used.'],
-  ['APG IV (2016) recognises about:', ['64 orders and 416 families', '20 orders and 100 families', '200 orders and 1,000 families', '7 orders and 50 families'], 0,
-    'APG I appeared in 1998.'],
   ['In APG, the earliest-diverging angiosperms form the ANA grade:', ['*Amborella*, Nymphaeales and Austrobaileyales', 'Monocots and eudicots', 'Magnoliids only', 'Asterids and rosids'], 0,
     'Then come magnoliids, monocots and eudicots.'],
   ['In APG, monocots are:', ['A monophyletic clade branching after the ANA grade and magnoliids, before eudicots', 'Placed after all dicots as in Bentham and Hooker', 'Split among many dicot orders', 'The most primitive angiosperms'], 0,
@@ -67,8 +63,6 @@
     'The earliest validly published name is generally the correct one.']
 ] },
 { p: 'B1', t: 'Angiosperm Taxonomy', w: 2, pyq: ['CSE-2026-B1-m05', 'CSE-2011-B1-Q7c', 'CSE-2013-B1-Q5a', 'CSE-2017-B1-m08'], q: [
-  ['Chemotaxonomy is:', ['Use of chemical constituents of plants as evidence in classification', 'Classification by habit', 'Naming plants after chemists', 'Study of soil chemistry'], 0,
-    'It complements morphology, anatomy and cytology.'],
   ['In chemotaxonomy, micromolecules differ from macromolecules in that micromolecules are:', ['Small secondary metabolites such as alkaloids, flavonoids and terpenoids', 'Proteins and nucleic acids', 'Polysaccharides only', 'Enzymes only'], 0,
     'Proteins and nucleic acids are "semantides" (information-carrying molecules) — a term of Zuckerkandl and Pauling.'],
   ['Betalain pigments are a classic chemotaxonomic marker of:', ['Most Caryophyllales, which lack anthocyanins', 'All monocots', 'Brassicaceae', 'Fabaceae'], 0,
@@ -77,8 +71,6 @@
     'Iridoids are markers of many asterids.'],
   ['Serological (immunological) taxonomy compares:', ['Proteins of different taxa through antigen–antibody reactions', 'Chromosome numbers', 'Leaf shapes', 'Pollen sizes'], 0,
     'Stronger cross-reaction suggests closer relationship.'],
-  ['Alpha taxonomy refers to:', ['Describing and naming species, mainly from morphology and herbarium study', 'Building natural systems from all evidence', 'Molecular phylogeny', 'Numerical clustering'], 0,
-    'Turrill (1938) introduced alpha and omega taxonomy.'],
   ['Beta taxonomy is:', ['Arranging species into a natural hierarchy of higher ranks using more evidence', 'Naming new species only', 'Collecting specimens', 'Chemical analysis only'], 0,
     'Omega taxonomy aims to synthesise all available data.'],
   ['Numerical taxonomy (Sneath and Sokal, 1963) uses:', ['Many equally weighted characters and computed similarity among operational taxonomic units (OTUs)', 'A single key character', 'Only DNA', 'Only fossils'], 0,
@@ -101,8 +93,6 @@
     'India\'s first law was the Destructive Insects and Pests Act, 1914.'],
   ['A historic result of lax quarantine was:', ['Chestnut blight, brought from Asia to the USA, which wiped out the American chestnut', 'Green Revolution wheat', 'Bt cotton spread', 'Rubber in Kerala'], 0,
     'Coffee rust in Sri Lanka and *Parthenium* entry into India (with imported grain in the 1950s) are other examples.'],
-  ['Disease forecasting models predict epidemics mainly from:', ['Weather data, host stage and inoculum levels', 'Market prices', 'Soil colour', 'Seed size'], 0,
-    'Examples: BLITECAST (USA) and JHULSACAST (India) for potato late blight.'],
   ['Van der Plank described epidemic growth with the:', ['Apparent infection rate (r) of a logistic curve', 'Gene-for-gene model', 'Koch\'s postulates', 'Disease triangle only'], 0,
     'Monocyclic and polycyclic diseases grow differently.'],
   ['*Trichoderma* controls soil-borne pathogens through:', ['Mycoparasitism, antibiosis and competition', 'Nitrogen fixation', 'Producing auxins only', 'Killing insects'], 0,
@@ -111,8 +101,6 @@
     'It is a cheap protective step in disease management.']
 ] },
 { p: 'B1', t: 'Morphogenesis & Tissue Culture', w: 2, pyq: ['CSE-2026-B1-m18', 'CSE-2026-B1-m26', 'CSE-2011-B1-Q4b', 'CSE-2026-B1-m24', 'CSE-2026-B1-m27'], q: [
-  ['A cell suspension culture is:', ['Single cells and small aggregates grown in agitated liquid medium, usually from friable callus', 'A callus on solid agar', 'A whole plant in soil', 'A pollen grain on stigma'], 0,
-    'Flasks are shaken at about 100–120 rpm for aeration.'],
   ['The growth curve of a batch suspension culture shows:', ['Lag, exponential, linear, deceleration and stationary phases', 'Only a linear phase', 'Only death phase', 'Constant cell number'], 0,
     'Cells are subcultured before the stationary phase.'],
   ['Continuous suspension cultures differ from batch cultures in that:', ['Fresh medium is added and spent medium removed continuously, as in chemostats', 'Medium is never changed', 'Cells are grown on agar', 'No agitation is used'], 0,

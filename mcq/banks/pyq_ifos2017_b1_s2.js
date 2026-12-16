@@ -61,10 +61,12 @@
     'It is also called China grass.'],
   ['Mesta (kenaf) fibre is obtained from:', ['*Hibiscus cannabinus* (stem bast)', '*Hibiscus rosa-sinensis* leaves', '*Corchorus* seeds', '*Agave* roots'], 0,
     '*H. sabdariffa* (roselle) also gives mesta fibre.'],
-  ['Kapok floss, used for stuffing pillows and life jackets, comes from:', ['Hairs on the inner fruit wall of *Ceiba pentandra*', 'Cotton seeds', 'Jute stems', 'Coconut husk'], 0,
-    'It is light and water-resistant but hard to spin.'],
   ['Manila hemp (abaca) comes from:', ['The leaf sheaths of *Musa textilis*', 'The stems of *Cannabis*', 'The seeds of *Gossypium*', 'The fruits of *Cocos*'], 0,
     'It is a strong fibre used for marine ropes.']
+] },
+{ p: 'B1', t: 'Economic Botany & Plant Resources', w: 3, pyq: ['IFoS-2017-B1-Q5c', 'IFoS-2023-B1-m13', 'CSE-2021-B1-m14', 'CSE-2013-B1-m10', 'CSE-2005-B1-m15', 'CSE-2024-B1-m11', 'IFoS-2021-B1-m07', 'CSE-2023-B1-m12', 'CSE-1994-B1-m18', 'IFoS-2004-B1-m16', 'IFoS-2013-B1-m11', 'IFoS-2012-B1-m14', 'IFoS-2012-B1-m15', 'IFoS-2001-B1-m11', 'IFoS-2005-B1-m08', 'IFoS-2000-B1-m09', 'IFoS-2009-B1-m15', 'IFoS-2009-B1-m16', 'IFoS-2006-B1-m07', 'IFoS-2003-B1-m12', 'CSE-2012-B1-m07', 'IFoS-2024-B1-m10', 'IFoS-2002-B1-m16', 'IFoS-2022-B1-m22', 'IFoS-2010-B1-m27', 'IFoS-2010-B1-m26', 'IFoS-2015-B1-m06', 'CSE-1991-B1-m15', 'IFoS-2011-B1-m18', 'IFoS-2004-B1-m18', 'IFoS-2013-B1-m23', 'IFoS-2013-B1-m24', 'IFoS-2011-B1-m17', 'IFoS-2012-B1-m30', 'IFoS-2012-B1-m28', 'IFoS-2011-B1-m19', 'IFoS-2009-B1-m22', 'IFoS-2009-B1-m21', 'IFoS-2010-B1-m22', 'IFoS-2012-B1-m29', 'CSE-1993-B1-m16', 'CSE-2026-B1-m17'], q: [
+  ['Kapok floss, used for stuffing pillows and life jackets, comes from:', ['Hairs on the inner fruit wall of *Ceiba pentandra*', 'Cotton seeds', 'Jute stems', 'Coconut husk'], 0,
+    'It is light and water-resistant but hard to spin.'],
 ] },
 { p: 'B1', t: 'Gymnosperms', w: 2, pyq: ['IFoS-2017-B1-Q5d', 'CSE-2001-B1-m11', 'IFoS-2014-B1-m19', 'CSE-2011-B1-m14'], q: [
   ['The Mesozoic Era is called the "Age of Gymnosperms" because it was dominated by:', ['Cycads, ginkgos, conifers and cycadeoids', 'Angiosperms', 'Bryophytes', 'Algae'], 0,
@@ -83,10 +85,12 @@
     '*Archaefructus* from China is one of the oldest.'],
   ['A living "fossil" that flourished in the Mesozoic is:', ['*Ginkgo biloba*', '*Oryza sativa*', '*Helianthus annuus*', '*Zea mays*'], 0,
     'Ginkgoales were diverse in the Jurassic.'],
-  ['The Birbal Sahni Institute of Palaeosciences is located in:', ['Lucknow', 'Dehradun', 'Kolkata', 'Pune'], 0,
-    'It was founded in 1946.'],
   ['The Glossopteris flora, with *Glossopteris* and *Gangamopteris*, is characteristic of:', ['Gondwana, mainly in the Permian and continuing into the early Triassic', 'The Cretaceous of Europe', 'The Quaternary', 'The Cambrian'], 0,
     'Its distribution supported the idea of continental drift.']
+] },
+{ p: 'B1', t: 'Gymnosperms', w: 2, pyq: ['IFoS-2017-B1-Q5d', 'CSE-2001-B1-m11', 'IFoS-2014-B1-m19', 'CSE-2011-B1-m14', 'CSE-2026-B1-m11', 'CSE-2026-B1-m04', 'IFoS-2015-B1-Q4a', 'IFoS-2016-B1-Q5g'], q: [
+  ['The Birbal Sahni Institute of Palaeosciences is located in:', ['Lucknow', 'Dehradun', 'Kolkata', 'Pune'], 0,
+    'It was founded in 1946.'],
 ] },
 { p: 'B1', t: 'Angiosperm Taxonomy', w: 1, pyq: ['IFoS-2017-B1-Q5e', 'IFoS-2015-B1-m05', 'IFoS-2012-B1-m08', 'CSE-1988-B1-m13', 'CSE-1986-B1-m08', 'CSE-1987-B1-m12', 'IFoS-2009-B1-Q5d'], q: [
   ['The inflorescence of banana (Musaceae) is:', ['A large terminal spike (spadix) with big coloured bracts (spathes)', 'An umbel', 'A capitulum', 'A cyathium'], 0,
@@ -111,8 +115,6 @@
     'Zingiberaceae and Cannaceae are in the same order.']
 ] },
 { p: 'B1', t: 'Angiosperm Taxonomy', w: 3, pyq: 'IFoS-2017-B1-Q6a', q: [
-  ['Bentham and Hooker’s classification was published in:', ['*Genera Plantarum* (1862–1883), in three volumes', '*Species Plantarum*', '*Die Natürlichen Pflanzenfamilien*', '*Flora of British India* only'], 0,
-    'It was based on specimens in the Kew herbarium.'],
   ['Bentham and Hooker’s system is a:', ['Natural system, based on overall resemblance and made before evolution was widely accepted', 'Phylogenetic system based on DNA', 'Artificial sexual system', 'Numerical system'], 0,
     'It was prepared largely independently of Darwin’s ideas.'],
   ['Bentham and Hooker divided seed plants into three classes:', ['Dicotyledons, Gymnospermae and Monocotyledons', 'Magnoliopsida and Liliopsida', 'Polypetalae and Gamopetalae only', 'Algae, fungi and plants'], 0,
@@ -132,13 +134,15 @@
   ['In Bentham and Hooker’s system, the monocots begin with the series:', ['Microspermae (including orchids)', 'Glumaceae (grasses)', 'Apocarpae', 'Coronarieae'], 0,
     'Placing the advanced orchids first is considered a flaw.']
 ] },
+{ p: 'B1', t: 'Angiosperm Taxonomy', w: 3, pyq: ['IFoS-2017-B1-Q6a', 'IFoS-2024-B1-m08', 'CSE-2023-B1-m10', 'IFoS-2023-B1-m07', 'IFoS-2022-B1-m07', 'IFoS-2021-B1-m08', 'IFoS-2019-B1-m06', 'IFoS-2018-B1-Q6a', 'CSE-2017-B1-m06', 'IFoS-2015-B1-m09', 'IFoS-2014-B1-m10', 'IFoS-2012-B1-m13', 'CSE-2007-B1-m07', 'IFoS-2006-B1-m06', 'CSE-2004-B1-m10', 'IFoS-2001-B1-m12', 'IFoS-2000-B1-m10', 'CSE-1996-B1-m09', 'CSE-1995-B1-m07', 'CSE-1990-B1-m17', 'CSE-1988-B1-m08', 'CSE-1986-B1-m11', 'CSE-1985-B1-m13', 'CSE-2024-B1-m09', 'CSE-2019-B1-m05', 'CSE-2018-B1-m06', 'CSE-2016-B1-m10', 'IFoS-2011-B1-m10', 'CSE-2005-B1-m06', 'CSE-2001-B1-m05', 'CSE-2014-B1-m10', 'CSE-2013-B1-m06', 'CSE-1989-B1-m13', 'IFoS-2002-B1-m05', 'IFoS-2002-B1-m11', 'CSE-2009-B1-m16'], q: [
+  ['Bentham and Hooker’s classification was published in:', ['*Genera Plantarum* (1862–1883), in three volumes', '*Species Plantarum*', '*Die Natürlichen Pflanzenfamilien*', '*Flora of British India* only'], 0,
+    'It was based on specimens in the Kew herbarium.'],
+] },
 { p: 'B1', t: 'Angiosperm Taxonomy', w: 2, pyq: 'IFoS-2017-B1-Q6b', q: [
   ['The corolla of Fabaceae (Papilionoideae) is:', ['Papilionaceous — a standard, two wings and a keel of two fused petals', 'Tubular', 'Cruciform', 'Absent'], 0,
     'The standard is also called the vexillum.'],
   ['The aestivation of the papilionaceous corolla is:', ['Descending imbricate (vexillary)', 'Twisted', 'Valvate', 'Ascending imbricate'], 0,
     'The standard overlaps the wings, which overlap the keel.'],
-  ['The stamens of Papilionoideae are usually:', ['Diadelphous, (9)+1', 'Monadelphous in a column', 'Syngenesious', 'Fused with the stigma'], 0,
-    'The free stamen lies opposite the standard.'],
   ['The gynoecium of Fabaceae is:', ['Monocarpellary and unilocular, with marginal placentation', 'Bicarpellary and apocarpous', 'Tricarpellary and syncarpous', 'Inferior'], 0,
     'It develops into a legume (pod).'],
   ['In Asclepiadaceae, unlike Fabaceae, the stamens are:', ['Fused with the stigma head to form a gynostegium', 'Diadelphous', 'Free and numerous', 'Absent'], 0,
@@ -153,6 +157,10 @@
     '*Hemidesmus indicus* (Indian sarsaparilla) is another.'],
   ['Bees pollinating pea-type (papilionaceous) flowers:', ['Press down the keel, so the stamens and style spring up against their bodies', 'Collect pollinia on their legs', 'Pierce the ovary', 'Visit only at night'], 0,
     'Asclepiads use the translator mechanism instead.']
+] },
+{ p: 'B1', t: 'Angiosperm Taxonomy', w: 2, pyq: ['IFoS-2017-B1-Q6b', 'CSE-2015-B1-m07', 'CSE-2012-B1-m08', 'CSE-2010-B1-m12', 'IFoS-2009-B1-m14', 'CSE-1988-B1-m11', 'CSE-1985-B1-m07', 'CSE-1995-B1-m09', 'IFoS-2001-B1-m08', 'IFoS-2012-B1-m09', 'IFoS-2010-B1-m15', 'IFoS-2019-B1-m01', 'CSE-1991-B1-m06', 'IFoS-2025-B1-m01', 'IFoS-2006-B1-m05'], q: [
+  ['The stamens of Papilionoideae are usually:', ['Diadelphous, (9)+1', 'Monadelphous in a column', 'Syngenesious', 'Fused with the stigma'], 0,
+    'The free stamen lies opposite the standard.'],
 ] },
 { p: 'B1', t: 'Embryology & Palynology', w: 2, pyq: ['IFoS-2017-B1-Q6c', 'CSE-2022-B1-m16', 'IFoS-2020-B1-m16', 'CSE-2019-B1-m18', 'CSE-2016-B1-m17', 'IFoS-2015-B1-m14', 'CSE-2013-B1-m11', 'CSE-2002-B1-m14', 'CSE-2000-B1-m12', 'CSE-1996-B1-m20', 'IFoS-2024-B1-m18', 'CSE-1997-B1-m02', 'IFoS-2022-B1-m02', 'CSE-2001-B1-m16', 'CSE-2006-B1-m21', 'CSE-1986-B1-m13', 'IFoS-2009-B1-m07', 'IFoS-2005-B1-m05', 'CSE-2004-B1-m01', 'IFoS-2002-B1-m03', 'CSE-1991-B1-m09', 'CSE-2025-B1-m05', 'CSE-1993-B1-m03', 'IFoS-2014-B1-m06', 'IFoS-2010-B1-m08', 'IFoS-2000-B1-m03', 'CSE-1999-B1-m20', 'CSE-1992-B1-m23', 'IFoS-2006-B1-m16', 'CSE-2011-B1-Q6c', 'IFoS-2009-B1-Q5c'], q: [
   ['The term "palynology" was coined by:', ['Hyde and Williams (1944)', 'G. Erdtman', 'L. von Post', 'P. Maheshwari'], 0,
@@ -177,10 +185,6 @@
     'Aperture features are useful in taxonomy.']
 ] },
 { p: 'B1', t: 'Economic Botany & Plant Resources', w: 2, pyq: ['IFoS-2017-B1-Q6d', 'CSE-2024-B1-m16', 'CSE-2017-B1-m11', 'IFoS-2014-B1-m17', 'IFoS-2013-B1-m25', 'IFoS-2010-B1-m24', 'CSE-2006-B1-m14', 'IFoS-2002-B1-m13', 'IFoS-2019-B1-m09', 'CSE-2007-B1-m14', 'CSE-2021-B1-m12', 'CSE-2015-B1-m12', 'CSE-2022-B1-m13', 'IFoS-2022-B1-m23', 'CSE-2003-B1-m13', 'CSE-2000-B1-m11'], q: [
-  ['The term "ethnobotany" was coined in 1895 by:', ['J. W. Harshberger', 'S. K. Jain', 'Richard Schultes', 'Linnaeus'], 0,
-    'It is the study of how people use plants.'],
-  ['The father of Indian ethnobotany is:', ['S. K. Jain', 'Birbal Sahni', 'P. Maheshwari', 'M. S. Swaminathan'], 0,
-    'He led ethnobotanical surveys among Indian tribes.'],
   ['Reserpine, an antihypertensive drug, came from the traditionally used plant:', ['*Rauvolfia serpentina*', '*Digitalis purpurea*', '*Cinchona officinalis*', '*Papaver somniferum*'], 0,
     'It was used in Indian medicine for snakebite and insanity.'],
   ['Quinine was developed from the traditional use of:', ['*Cinchona* bark for fevers in Peru', 'Willow bark for pain', 'Foxglove for dropsy', 'Poppy for sleep'], 0,
@@ -195,8 +199,10 @@
     'Tu Youyou shared the 2015 Nobel Prize for it.'],
   ['Forskolin, a drug lead from Ayurvedic medicine, comes from:', ['*Coleus forskohlii* (*Plectranthus barbatus*)', '*Ocimum sanctum*', '*Withania somnifera*', '*Aloe vera*'], 0,
     'It raises cellular cyclic AMP.'],
-  ['Ethnobotany speeds up drug discovery because:', ['Plants with a history of traditional use are more likely to contain active compounds', 'It avoids all testing', 'It uses only synthetic chemicals', 'It ignores local knowledge'], 0,
-    'Benefit-sharing with communities is now required under the Biological Diversity Act.']
+] },
+{ p: 'B1', t: 'Economic Botany & Plant Resources', w: 2, pyq: ['IFoS-2017-B1-Q6d', 'CSE-2024-B1-m16', 'CSE-2017-B1-m11', 'IFoS-2014-B1-m17', 'IFoS-2013-B1-m25', 'IFoS-2010-B1-m24', 'CSE-2006-B1-m14', 'IFoS-2002-B1-m13', 'IFoS-2019-B1-m09', 'CSE-2007-B1-m14', 'CSE-2021-B1-m12', 'CSE-2015-B1-m12', 'CSE-2022-B1-m13', 'IFoS-2022-B1-m23', 'CSE-2003-B1-m13', 'CSE-2000-B1-m11', 'IFoS-2025-B1-Q7a', 'IFoS-2024-B1-m14', 'IFoS-2011-B1-m20', 'CSE-2026-B1-m28', 'CSE-2012-B1-Q8c', 'CSE-2011-B1-Q7a'], q: [
+  ['The term "ethnobotany" was coined in 1895 by:', ['J. W. Harshberger', 'S. K. Jain', 'Richard Schultes', 'Linnaeus'], 0,
+    'It is the study of how people use plants.'],
 ] },
 { p: 'B1', t: 'Economic Botany & Plant Resources', w: 3, pyq: ['IFoS-2017-B1-Q7a', 'IFoS-2014-B1-m11', 'CSE-2007-B1-m08', 'IFoS-2020-B1-m12', 'CSE-2000-B1-m08', 'CSE-2025-B1-m12', 'CSE-2020-B1-m07', 'CSE-2021-B1-m09'], q: [
   ['Liquorice (*Glycyrrhiza glabra*, Fabaceae) contains:', ['Glycyrrhizin, a sweet compound used against coughs and ulcers', 'Reserpine', 'Sinigrin', 'Amygdalin'], 0,
@@ -207,8 +213,6 @@
     'L-DOPA is the precursor of dopamine.'],
   ['Physostigmine (eserine), used in glaucoma, comes from the Calabar bean:', ['*Physostigma venenosum* (Fabaceae)', '*Prunus dulcis*', '*Brassica nigra*', '*Rosa damascena*'], 0,
     'It inhibits acetylcholinesterase.'],
-  ['The blue dye indigo is obtained from:', ['*Indigofera tinctoria* (Fabaceae)', '*Rosa* (Rosaceae)', '*Brassica* (Brassicaceae)', '*Malus* (Rosaceae)'], 0,
-    'Its colourless precursor is indican.'],
   ['Bitter almonds (*Prunus dulcis* var. *amara*, Rosaceae) are toxic because they contain:', ['Amygdalin, a cyanogenic glycoside', 'Glycyrrhizin', 'Sinigrin', 'Psoralen'], 0,
     'Amygdalin releases hydrogen cyanide when crushed.'],
   ['Rose oil (attar) from *Rosa damascena* (Rosaceae) is rich in:', ['Geraniol and citronellol', 'Eugenol', 'Menthol', 'Capsaicin'], 0,
@@ -265,10 +269,6 @@
     'Farmers could then save hybrid seed.']
 ] },
 { p: 'B1', t: 'Plant Anatomy', w: 3, pyq: ['IFoS-2017-B1-Q8a', 'IFoS-2025-B1-Q6a', 'IFoS-2021-B1-m03', 'CSE-2020-B1-m03', 'CSE-2017-B1-m03', 'CSE-2003-B1-m04', 'CSE-2025-B1-m10', 'CSE-2019-B1-m06', 'CSE-2016-B1-m11', 'IFoS-2014-B1-m09', 'CSE-1999-B1-m08', 'CSE-1996-B1-m08', 'CSE-1988-B1-m09', 'CSE-2024-B1-m10', 'IFoS-2023-B1-m05', 'IFoS-2013-B1-m04', 'CSE-2012-B1-m02', 'IFoS-2011-B1-m04', 'IFoS-2007-B1-m04', 'IFoS-2001-B1-m03', 'CSE-1996-B1-m06', 'CSE-2007-B1-m05', 'CSE-1994-B1-m14', 'IFoS-2005-B1-m15', 'CSE-1996-B1-m16', 'IFoS-2005-B1-m17', 'IFoS-2005-B1-m16'], q: [
-  ['In normal secondary growth of a dicot stem:', ['A cambium ring produces secondary xylem inwards and secondary phloem outwards', 'Several cambia form in the cortex', 'Xylem forms outside the phloem', 'No cambium is formed'], 0,
-    'Anomalous growth departs from this pattern.'],
-  ['In *Boerhaavia*, anomalous secondary growth involves:', ['Medullary bundles and successive rings of accessory cambium', 'Phloem wedges', 'Included phloem only', 'A secondary thickening meristem'], 0,
-    'Successive cambia also occur in *Achyranthes* and *Amaranthus*.'],
   ['In *Bignonia*, the stem xylem appears furrowed, often cross-shaped, because:', ['At four places the cambium makes more phloem and less xylem (phloem wedges)', 'There are medullary bundles', 'There are several cambia', 'There is no cambium'], 0,
     'The phloem pushes in as wedges.'],
   ['In *Aristolochia*, the secondary xylem is:', ['Divided into segments by broad parenchymatous rays', 'Continuous without rays', 'Absent', 'Outside the phloem'], 0,
@@ -281,16 +281,12 @@
     'Most monocots have no secondary growth.'],
   ['Anomalous secondary growth in climbers (lianas) is thought to:', ['Make the stem flexible while protecting its conducting tissue', 'Make the stem brittle', 'Stop water movement', 'Reduce photosynthesis'], 0,
     'Stems must twist without breaking.'],
-  ['Medullary vascular bundles are a feature of:', ['*Boerhaavia* and *Achyranthes*', '*Helianthus*', '*Pinus*', '*Cucurbita*'], 0,
-    'They lie in the pith, inside the main ring.'],
   ['Anomalous secondary growth is best defined as:', ['Secondary growth that departs from the normal single-cambium pattern in position, activity or products', 'Any secondary growth', 'Primary growth only', 'Growth of roots only'], 0,
     'It is common in climbers and succulent roots.']
 ] },
 { p: 'B1', t: 'Economic Botany & Plant Resources', w: 2, pyq: ['IFoS-2017-B1-Q8b', 'IFoS-2025-B1-Q8a', 'CSE-2025-B1-m11', 'IFoS-2024-B1-m09', 'CSE-2022-B1-m12', 'IFoS-2018-B1-Q5d', 'CSE-2018-B1-m08', 'IFoS-2015-B1-m08', 'IFoS-2012-B1-m07', 'IFoS-2011-B1-m07', 'IFoS-2009-B1-m11', 'IFoS-2001-B1-m09', 'CSE-2015-B1-m06', 'CSE-2002-B1-m06', 'CSE-2026-B1-m21'], q: [
   ['A botanical garden differs from an ordinary garden in that it:', ['Keeps documented, labelled collections of living plants for research, conservation and education', 'Grows only ornamental flowers', 'Is always private', 'Has no scientific records'], 0,
     'Each plant has an accession record.'],
-  ['The oldest academic botanical garden still at its original site is:', ['Orto Botanico di Padova, Italy (1545)', 'Kew Gardens', 'New York Botanical Garden', 'Singapore Botanic Gardens'], 0,
-    'It is a UNESCO World Heritage Site.'],
   ['Royal Botanic Gardens, Kew became a UNESCO World Heritage Site in:', ['2003', '1987', '2015', '1972'], 0,
     'Singapore Botanic Gardens was listed in 2015.'],
   ['An internationally reputed botanical garden in the USA is:', ['Missouri Botanical Garden', 'Kew', 'Padua', 'Peradeniya'], 0,
@@ -319,15 +315,19 @@
     'Wounding the explant stimulates cell division.'],
   ['Uses of callus culture include:', ['Regenerating plants, selecting somaclonal variants and producing secondary metabolites', 'Only making seeds', 'Only killing pathogens', 'Only fertiliser production'], 0,
     'Cell suspensions are started from friable callus.'],
-  ['The term "somaclonal variation" was coined by:', ['Larkin and Scowcroft (1981)', 'Haberlandt', 'Skoog', 'Cocking'], 0,
-    'It means variation among plants regenerated from culture.'],
   ['Protoplasts are isolated by digesting cell walls with:', ['Cellulase and pectinase (macerozyme)', 'Trypsin', 'Amylase', 'Lipase'], 0,
     'E. C. Cocking first isolated them enzymatically in 1960.'],
   ['Protoplast fusion is induced by:', ['Polyethylene glycol (PEG), electrofusion, or high pH with high calcium', 'Heat alone', 'Light', 'Auxin'], 0,
     'Fused products are then selected and regenerated.'],
-  ['The first interspecific somatic hybrid plant was produced by Carlson (1972) between:', ['*Nicotiana glauca* and *N. langsdorffii*', 'Potato and tomato', 'Wheat and rye', 'Rice and maize'], 0,
-    'Melchers produced the "pomato" (potato + tomato) in 1978.'],
   ['A demerit of protoplast fusion is that:', ['The hybrids are often sterile, unstable and hard to regenerate', 'It always gives fertile plants', 'It needs no laboratory', 'It cannot overcome crossing barriers'], 0,
     'Its merit is combining species that cannot be crossed sexually, or making cybrids.']
+] },
+{ p: 'B1', t: 'Morphogenesis & Tissue Culture', w: 3, pyq: ['IFoS-2017-B1-Q8c', 'CSE-2002-B1-m03', 'CSE-2021-B1-m04', 'CSE-2024-B1-m05', 'CSE-2018-B1-m03', 'CSE-1998-B1-m04', 'CSE-2016-B1-m04', 'CSE-1996-B1-m07', 'CSE-1993-B1-m07', 'CSE-2006-B1-m02', 'CSE-2019-B1-m15', 'CSE-2023-B1-m27', 'IFoS-2023-B1-m24', 'CSE-2021-B1-m27', 'IFoS-2025-B1-m07', 'IFoS-2024-B1-m24', 'CSE-1994-B1-m37', 'CSE-2015-B1-m26', 'CSE-2022-B1-m24', 'IFoS-2014-B1-m29', 'CSE-2025-B1-m25', 'CSE-2017-B1-m20', 'CSE-2010-B1-m05', 'CSE-2023-B1-m26', 'CSE-2020-B1-m25', 'CSE-2017-B1-m21', 'CSE-2015-B1-m25', 'CSE-2012-B1-m24', 'CSE-2010-B1-m26', 'CSE-2011-B1-m16', 'IFoS-2006-B1-m24', 'CSE-1995-B1-m38', 'CSE-2024-B1-m26'], q: [
+  ['The term "somaclonal variation" was coined by:', ['Larkin and Scowcroft (1981)', 'Haberlandt', 'Skoog', 'Cocking'], 0,
+    'It means variation among plants regenerated from culture.'],
+] },
+{ p: 'B1', t: 'Morphogenesis & Tissue Culture', w: 3, pyq: ['IFoS-2017-B1-Q8c', 'CSE-2002-B1-m03', 'CSE-2021-B1-m04', 'CSE-2024-B1-m05', 'CSE-2018-B1-m03', 'CSE-1998-B1-m04', 'CSE-2016-B1-m04', 'CSE-1996-B1-m07', 'CSE-1993-B1-m07', 'CSE-2006-B1-m02', 'CSE-2019-B1-m15', 'CSE-2023-B1-m27', 'IFoS-2023-B1-m24', 'CSE-2021-B1-m27', 'IFoS-2025-B1-m07', 'IFoS-2024-B1-m24', 'CSE-1994-B1-m37', 'CSE-2015-B1-m26', 'CSE-2022-B1-m24', 'IFoS-2014-B1-m29', 'CSE-2025-B1-m25', 'CSE-2017-B1-m20', 'CSE-2010-B1-m05', 'IFoS-2022-B1-m25', 'IFoS-2020-B1-m24', 'CSE-2019-B1-m25', 'CSE-2002-B1-m19', 'CSE-2001-B1-m17', 'CSE-2000-B1-m19', 'CSE-1995-B1-m36', 'CSE-1990-B1-m47', 'IFoS-2019-B1-m26', 'IFoS-2013-B1-m37', 'IFoS-2011-B1-m30', 'CSE-2006-B1-m23', 'CSE-2005-B1-m20', 'CSE-2022-B1-m23', 'IFoS-2025-B1-m09', 'CSE-2018-B1-m25', 'IFoS-2021-B1-m27', 'CSE-2025-B1-m17', 'CSE-2015-B1-m03', 'CSE-2020-B1-m13', 'IFoS-2004-B1-m01', 'IFoS-2009-B1-m25', 'IFoS-2011-B1-m28', 'IFoS-2012-B1-m38', 'IFoS-2002-B1-m17', 'CSE-2012-B1-m16', 'CSE-2011-B1-Q7b'], q: [
+  ['The first interspecific somatic hybrid plant was produced by Carlson (1972) between:', ['*Nicotiana glauca* and *N. langsdorffii*', 'Potato and tomato', 'Wheat and rye', 'Rice and maize'], 0,
+    'Melchers produced the "pomato" (potato + tomato) in 1978.'],
 ] }
 );

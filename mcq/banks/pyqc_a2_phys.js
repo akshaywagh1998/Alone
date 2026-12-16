@@ -75,8 +75,6 @@
     'Auxin from the apex suppresses lateral buds.'],
   ['Vernalisation is:', ['Promotion of flowering by a period of low temperature (about 0–10 °C)', 'Breaking seed dormancy by light', 'Flowering under long days', 'Fruit ripening'], 0,
     'Winter cereals and biennials need it; high temperature soon after can devernalise.'],
-  ['The vernalisation stimulus is perceived by:', ['Actively dividing cells of the shoot apex', 'Mature leaves', 'Roots', 'Flowers'], 0,
-    'Photoperiod is perceived by leaves.'],
   ['The hormone "florigen" proposed by Chailakhyan is now identified mainly with:', ['The FT protein moving from leaves to the shoot apex', 'Gibberellin only', 'Auxin', 'Ethylene'], 0,
     'Vernalin was a hypothetical cold-induced substance (Melchers).'],
   ['Climacteric fruits differ from non-climacteric fruits in that they:', ['Show a rise in respiration and ethylene during ripening and can ripen after harvest', 'Do not ripen after harvest', 'Have no ethylene', 'Never soften'], 0,

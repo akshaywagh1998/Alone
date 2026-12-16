@@ -55,8 +55,6 @@
     'All urea in India has been neem-coated since 2015.'],
   ['A slow-release nitrogen fertiliser is:', ['Sulphur-coated urea', 'Ammonium nitrate', 'Calcium ammonium nitrate', 'Anhydrous ammonia'], 0,
     'IBDU and polymer-coated urea are others.'],
-  ['Deep placement of urea supergranules in rice reduces:', ['Ammonia volatilisation and runoff losses', 'Root growth', 'Yield', 'Tillering'], 0,
-    'The N stays in the reduced soil layer.'],
   ['A nitrification inhibitor is:', ['Dicyandiamide (DCD)', 'Urease', 'Gypsum', 'Lime'], 0,
     'Nitrapyrin is another.'],
   ['Agronomic efficiency of a nutrient is:', ['Extra yield per unit of nutrient applied', 'Nutrient content of the crop', 'Fertiliser cost per hectare', 'Total yield'], 0,
@@ -73,8 +71,6 @@
     'K is mobile, so older leaves show it first.'],
   ['Potassium becomes "fixed" (non-exchangeable) mainly in:', ['Interlayers of 2:1 clays such as illite', 'Organic matter', 'Sand grains', 'Kaolinite only'], 0,
     'Water-soluble and exchangeable K are readily available.'],
-  ['Gypsum is applied to groundnut at pegging mainly to supply:', ['Calcium and sulphur for pod and kernel development', 'Nitrogen', 'Phosphorus', 'Zinc'], 0,
-    'It reduces unfilled pods (pops).'],
   ['Soil test crop response (STCR) recommendations are based on:', ['Targeted-yield equations using soil test values and fertiliser efficiency', 'A fixed blanket dose', 'Crop price only', 'Rainfall only'], 0,
     'Ramamoorthy developed the targeted-yield approach.'],
   ['Available nitrogen in soil testing is commonly estimated by the:', ['Alkaline permanganate method (Subbiah and Asija)', 'Olsen method', 'Ammonium acetate method', 'Bray method'], 0,
@@ -83,9 +79,11 @@
     'S deficiency has grown with use of S-free fertilisers like urea and DAP.'],
   ['The capacity of a soil to produce food depends on:', ['Its fertility, physical condition, water supply and management', 'Its colour only', 'Its depth only', 'Its location only'], 0,
     'This is the idea of soil productivity and soil health.'],
-  ['Secondary nutrients are:', ['Calcium, magnesium and sulphur', 'Nitrogen, phosphorus and potassium', 'Iron, zinc and copper', 'Boron and molybdenum'], 0,
-    'Micronutrients are needed in still smaller amounts.'],
   ['Soil health cards report:', ['Macro- and micronutrient status, pH, EC and organic carbon with fertiliser advice', 'Only crop prices', 'Only rainfall', 'Only soil colour'], 0,
     'They support balanced, site-specific fertiliser use.']
+] },
+{ p: 'A1', t: 'Soil Fertility, Fertilisers & INM', w: 2, pyq: ['CSE-1998-A1-m05', 'CSE-1990-A1-m08', 'CSE-2010-A1-m12', 'IFoS-2015-A1-m04', 'CSE-2024-A1-m24', 'IFoS-2014-A1-m30', 'IFoS-2001-A1-m06', 'IFoS-2022-A1-m25', 'CSE-2019-A1-m25', 'CSE-2018-A1-m07', 'CSE-2015-A1-m05', 'CSE-2023-A1-m08', 'IFoS-2013-A1-m27', 'IFoS-2023-A1-m22'], q: [
+  ['Gypsum is applied to groundnut at pegging mainly to supply:', ['Calcium and sulphur for pod and kernel development', 'Nitrogen', 'Phosphorus', 'Zinc'], 0,
+    'It reduces unfilled pods (pops).'],
 ] }
 );
