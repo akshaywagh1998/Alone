@@ -1896,6 +1896,7 @@ class IFSQuizmasterApp {
 
     const factBySource = new Map(facts.map(f => [f.source, f]));
     const usedAnswers = new Set();
+    const usedPrompts = new Set();
     const clozes = [];
 
     const trySpan = (bullet, startIdx, endIdx, answer, minContextWords) => {
@@ -1908,12 +1909,14 @@ class IFSQuizmasterApp {
       if (leaks(remaining, cleanAns)) return null;
       const text = bullet.slice(0, startIdx) + '______' + bullet.slice(endIdx);
       if (text.split('______').length !== 2) return null;
+      const promptKey = normKey(text);
+      if (usedPrompts.has(promptKey)) return null;
       const anki_format = bullet.slice(0, startIdx) + `{{c1::${cleanAns}}}` + bullet.slice(endIdx);
       const ansWords = cleanAns.split(/\s+/).filter(Boolean);
       const hint = ansWords.length > 1
         ? `Starts with "${cleanAns[0]}" (${ansWords.length} words)`
         : `Starts with "${cleanAns[0]}" (${cleanAns.length} letters)`;
-      return { text, answer: cleanAns, ansKey, hint, anki_format };
+      return { text, promptKey, answer: cleanAns, ansKey, hint, anki_format };
     };
 
     for (const bullet of bullets) {
@@ -1989,6 +1992,7 @@ class IFSQuizmasterApp {
 
       if (built) {
         usedAnswers.add(built.ansKey);
+        usedPrompts.add(built.promptKey);
         clozes.push({
           id: `clz_${baseId}_${clozes.length + 1}`,
           text: built.text,

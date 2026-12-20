@@ -259,4 +259,20 @@ function submitTopic(env, { title, paper = 'Botany Paper I', notes }) {
   }
 }
 
+// 6. Identical blanked cloze prompts with different answers must not both be emitted.
+{
+  const env = boot();
+  const topic = submitTopic(env, {
+    title: 'Auxin Physiology',
+    paper: 'Botany Paper II',
+    notes: [
+      'Indole acetic acid promotes cell elongation.',
+      'Indole acetic acid promotes apical dominance.',
+    ].join('\n'),
+  });
+
+  const prompts = topic.cloze.map((c) => c.text.toLowerCase());
+  assert.strictEqual(new Set(prompts).size, prompts.length, `duplicate cloze prompts emitted: ${prompts.join(' | ')}`);
+}
+
 console.log('custom topic generator: all checks passed');
