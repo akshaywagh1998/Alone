@@ -129,12 +129,14 @@
       });
     }
     const rp = isObj(s.pr) ? s.pr : {};
+    const total = clampInt(rp.total, 0, 1e7, 0);
+    const cur = clampInt(rp.cur, 0, 1e7, 0);
     const pr = {
       att: Array.isArray(rp.att) ? rp.att.filter((id) => typeof id === 'string') : [],
-      right: clampInt(rp.right, 0, 1e7, 0),
-      total: clampInt(rp.total, 0, 1e7, 0),
-      cur: clampInt(rp.cur, 0, 1e7, 0),
-      best: clampInt(rp.best, 0, 1e7, 0),
+      right: Math.min(clampInt(rp.right, 0, 1e7, 0), total),
+      total,
+      cur,
+      best: Math.max(clampInt(rp.best, 0, 1e7, 0), cur),
     };
     return { v: 1, set, q, days, mocks, pr };
   }
