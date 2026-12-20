@@ -1630,53 +1630,433 @@ class IFSQuizmasterApp {
     this.startTopicSession('bot_p1_embryo');
   }
 
+  parseCustomNoteBullets(notes) {
+    const seen = new Set();
+    const bullets = [];
+    for (const rawLine of String(notes || '').split(/\r?\n/)) {
+      const cleaned = rawLine.replace(/^\s*(?:[-*•–—]|\d+[.)])\s+/, '').trim();
+      if (!cleaned) continue;
+      const key = cleaned.toLowerCase();
+      if (seen.has(key)) continue;
+      seen.add(key);
+      bullets.push(cleaned);
+    }
+    return bullets;
+  }
+
+  hashText(str) {
+    let h = 2166136261;
+    for (let i = 0; i < str.length; i++) {
+      h ^= str.charCodeAt(i);
+      h = Math.imul(h, 16777619);
+    }
+    return h >>> 0;
+  }
+
+  extractCustomNoteFacts(bullets) {
+    const stripFmt = s => s.replace(/\*(.*?)\*/g, '$1').trim();
+    const normKey = s => stripFmt(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+    const cleanTrail = s => s.replace(/[.;]+$/, '').trim();
+    const genericPrefixes = new Set([
+      'note', 'notes', 'example', 'examples', 'e g', 'point', 'points', 'summary',
+      'tip', 'tips', 'important', 'key', 'fact', 'facts', 'ref', 'reference',
+      'source', 'it', 'this', 'that', 'these', 'those', 'they', 'there', 'here',
+      'also', 'however', 'therefore', 'moreover', 'furthermore', 'the following'
+    ]);
+    const badLeadWords = new Set([
+      'it', 'this', 'that', 'these', 'those', 'they', 'there', 'here', 'also',
+      'however', 'when', 'where', 'while', 'if', 'in', 'on', 'for', 'with', 'by'
+    ]);
+    const delimRe = /^([^:–—=\n]{2,70}?)\s*(?::|—|–|\s-\s|=)\s+(.{3,})$/;
+    const multiVerbRe = /^([^.;:?!]{2,65}?)\s+((?:is|are) (?:(?:characterized|characterised|produced|caused|formed) by|found in|used for|known as|called)|refers? to|consists? of|occurs? in)\s+(.{3,})$/i;
+    const singleVerbRe = /^([^.;:?!]{2,65}?)\s+(comprises?|represents?|describes?|regulates?|controls?|promotes?|inhibits?|converts?|produces?|contains?|requires?|denotes?|causes?|means?|forms?|are|is)\s+(.{3,})$/i;
+    const auxLeadRe = /^(?:is|are|was|were|has|have|had|can|could|may|might|will|would|shall|should|must|do|does|did)\b/i;
+
+    const facts = [];
+    for (const bullet of bullets) {
+      let match = bullet.match(delimRe);
+      if (match) {
+        const term = cleanTrail(match[1].trim());
+        const detail = cleanTrail(match[2].trim());
+        const plainTerm = stripFmt(term);
+        const plainDetail = stripFmt(detail);
+        const termKey = normKey(term);
+        const detailKey = normKey(detail);
+        const termWords = plainTerm.split(/\s+/).filter(Boolean);
+        if (
+          termWords.length >= 1 && termWords.length <= 7 &&
+          plainTerm.length >= 2 && plainTerm.length <= 65 &&
+          !/[.?!]/.test(plainTerm) &&
+          !genericPrefixes.has(termKey) &&
+          plainDetail.length >= 3 &&
+          detailKey && detailKey !== termKey
+        ) {
+          facts.push({ term, verb: null, detail, kind: 'definition', source: bullet });
+          continue;
+        }
+      }
+
+      for (const re of [multiVerbRe, singleVerbRe]) {
+        match = bullet.match(re);
+        if (!match) continue;
+        const term = cleanTrail(match[1].trim());
+        const verb = match[2].trim();
+        const detail = cleanTrail(match[3].trim());
+        if (re === singleVerbRe && auxLeadRe.test(detail)) continue;
+        const plainTerm = stripFmt(term);
+        const plainDetail = stripFmt(detail);
+        const termKey = normKey(term);
+        const detailKey = normKey(detail);
+        const termWords = plainTerm.split(/\s+/).filter(Boolean);
+        const firstWord = termKey.split(' ')[0];
+        if (
+          termWords.length >= 1 && termWords.length <= 7 &&
+          plainTerm.length >= 2 && plainTerm.length <= 65 &&
+          !genericPrefixes.has(termKey) &&
+          !badLeadWords.has(firstWord) &&
+          plainDetail.length >= 3 &&
+          detailKey && detailKey !== termKey
+        ) {
+          facts.push({ term, verb, detail, kind: 'relation', source: bullet });
+          break;
+        }
+      }
+    }
+    return facts;
+  }
+
+  generateCustomMCQs(title, facts, baseId) {
+    if (facts.length < 4) return [];
+
+    const stripFmt = s => s.replace(/\*(.*?)\*/g, '$1').trim();
+    const normKey = s => stripFmt(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+    const leaks = (haystack, needle) => {
+      const h = normKey(haystack);
+      const n = normKey(needle);
+      if (!n || n.length < 3) return true;
+      const escaped = n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      return new RegExp(`(?:^| )${escaped}(?:$| )`).test(h);
+    };
+    const truncate = (s, max) => (s.length > max ? s.slice(0, max - 1).trimEnd() + '…' : s);
+    const letters = ['(a)', '(b)', '(c)', '(d)'];
+
+    const detailsByTerm = new Map();
+    const detailsByTermVerb = new Map();
+    const termsByDetail = new Map();
+    for (const f of facts) {
+      const tk = normKey(f.term);
+      const dk = normKey(f.detail);
+      if (tk && dk) {
+        if (!detailsByTerm.has(tk)) detailsByTerm.set(tk, new Set());
+        detailsByTerm.get(tk).add(dk);
+        const tvk = `${tk}|${normKey(f.verb || '')}`;
+        if (!detailsByTermVerb.has(tvk)) detailsByTermVerb.set(tvk, new Set());
+        detailsByTermVerb.get(tvk).add(dk);
+        if (!termsByDetail.has(dk)) termsByDetail.set(dk, new Set());
+        termsByDetail.get(dk).add(tk);
+      }
+    }
+
+    const buildCandidate = (fact, mode) => {
+      const factTermKey = normKey(fact.term);
+      const factDetailKey = normKey(fact.detail);
+      const validTermsForDetail = termsByDetail.get(factDetailKey) || new Set([factTermKey]);
+      const validDetailsForTerm = detailsByTerm.get(factTermKey) || new Set([factDetailKey]);
+      const validDetailsForRelation = new Set([
+        ...(detailsByTermVerb.get(`${factTermKey}|${normKey(fact.verb || '')}`) || []),
+        ...(detailsByTermVerb.get(`${factTermKey}|`) || []),
+        factDetailKey
+      ]);
+
+      if (mode === 'detail_to_term') {
+        if (leaks(fact.detail, fact.term)) return null;
+        const stem = `In ${title}, which term corresponds to: "${fact.detail}"?`;
+        if (leaks(stem, fact.term)) return null;
+
+        const seen = new Set([factTermKey]);
+        const pool = facts
+          .filter(other => {
+            const oTermKey = normKey(other.term);
+            const oDetailKey = normKey(other.detail);
+            if (!oTermKey || seen.has(oTermKey) || validTermsForDetail.has(oTermKey) || oDetailKey === factDetailKey) return false;
+            if (leaks(fact.detail, other.term)) return false;
+            return true;
+          })
+          .sort((a, b) => Math.abs(a.term.length - fact.term.length) - Math.abs(b.term.length - fact.term.length));
+
+        const distractors = [];
+        for (const other of pool) {
+          const oTermKey = normKey(other.term);
+          if (seen.has(oTermKey)) continue;
+          seen.add(oTermKey);
+          distractors.push({ text: other.term, note: `${other.term}: ${truncate(other.detail, 80)}` });
+          if (distractors.length === 3) break;
+        }
+        if (distractors.length < 3) return null;
+        return { stem, correctText: fact.term, distractors };
+      }
+
+      // 'relation' or 'term_to_detail'
+      if (leaks(fact.detail, fact.term)) return null;
+      const stem = mode === 'relation' && fact.verb
+        ? `In ${title}, ${fact.term} ${fact.verb}:`
+        : `Regarding ${title}, which statement accurately describes ${fact.term}?`;
+      if (leaks(stem, fact.detail)) return null;
+
+      const isRelation = mode === 'relation' && Boolean(fact.verb);
+      const excludedDetails = isRelation ? validDetailsForRelation : validDetailsForTerm;
+      const seen = new Set([factDetailKey]);
+      const pool = facts
+        .filter(other => {
+          const oTermKey = normKey(other.term);
+          const oDetailKey = normKey(other.detail);
+          if (!oDetailKey || seen.has(oDetailKey) || excludedDetails.has(oDetailKey)) return false;
+          if (!isRelation && oTermKey === factTermKey) return false;
+          if (leaks(other.detail, fact.term)) return false;
+          return true;
+        })
+        .sort((a, b) => {
+          const sameVerbA = isRelation && a.verb && a.verb.toLowerCase() === fact.verb.toLowerCase() ? 0 : 1;
+          const sameVerbB = isRelation && b.verb && b.verb.toLowerCase() === fact.verb.toLowerCase() ? 0 : 1;
+          if (sameVerbA !== sameVerbB) return sameVerbA - sameVerbB;
+          return Math.abs(a.detail.length - fact.detail.length) - Math.abs(b.detail.length - fact.detail.length);
+        });
+
+      const distractors = [];
+      for (const other of pool) {
+        const oDetailKey = normKey(other.detail);
+        if (seen.has(oDetailKey)) continue;
+        seen.add(oDetailKey);
+        const note = isRelation && normKey(other.term) === factTermKey && other.verb
+          ? `${other.term} ${other.verb} this`
+          : `corresponds to ${other.term}`;
+        distractors.push({ text: other.detail, note });
+        if (distractors.length === 3) break;
+      }
+      if (distractors.length < 3) return null;
+      return { stem, correctText: fact.detail, distractors };
+    };
+
+    const mcqs = [];
+    for (let i = 0; i < facts.length && mcqs.length < 5; i++) {
+      const fact = facts[i];
+      const modes = fact.kind === 'relation'
+        ? ['relation', 'detail_to_term']
+        : (mcqs.length % 2 === 0 ? ['detail_to_term', 'term_to_detail'] : ['term_to_detail', 'detail_to_term']);
+
+      let built = null;
+      for (const mode of modes) {
+        built = buildCandidate(fact, mode);
+        if (built) break;
+      }
+      if (!built) continue;
+
+      const correctIdx = this.hashText(`${built.stem}|${built.correctText}|${mcqs.length}`) % 4;
+      const ordered = [];
+      let dIdx = 0;
+      const breakdownParts = [];
+      for (let slot = 0; slot < 4; slot++) {
+        if (slot === correctIdx) {
+          ordered.push(`${letters[slot]} ${built.correctText}`);
+        } else {
+          const d = built.distractors[dIdx++];
+          ordered.push(`${letters[slot]} ${d.text}`);
+          breakdownParts.push(`${letters[slot]} ${d.note}`);
+        }
+      }
+
+      mcqs.push({
+        id: `mcq_${baseId}_${mcqs.length + 1}`,
+        difficulty: 'MEDIUM',
+        type: 'single_choice',
+        question: built.stem,
+        options: ordered,
+        answer: letters[correctIdx],
+        rationale: `From your notes on ${title}: ${fact.source}`,
+        distractor_breakdown: breakdownParts.join('; ') + '.',
+        memory_hook: `${fact.term} → ${truncate(fact.detail, 90)}`
+      });
+    }
+
+    return mcqs;
+  }
+
+  generateCustomClozes(title, bullets, facts, baseId) {
+    const stripFmt = s => s.replace(/\*(.*?)\*/g, '$1').trim();
+    const normKey = s => stripFmt(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+    const wordCount = s => stripFmt(s).split(/\s+/).filter(Boolean).length;
+    const leaks = (haystack, needle) => {
+      const h = normKey(haystack);
+      const n = normKey(needle);
+      if (!n || n.length < 3) return true;
+      const escaped = n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      return new RegExp(`(?:^| )${escaped}(?:$| )`).test(h);
+    };
+    const stopwords = new Set([
+      'about', 'above', 'across', 'after', 'again', 'against', 'almost', 'alone',
+      'along', 'already', 'also', 'although', 'always', 'among', 'another', 'around',
+      'because', 'become', 'becomes', 'been', 'before', 'being', 'below', 'between',
+      'both', 'called', 'cannot', 'could', 'does', 'doing', 'done', 'during', 'each',
+      'either', 'enough', 'every', 'example', 'first', 'following', 'found', 'from',
+      'further', 'generally', 'given', 'have', 'having', 'hence', 'here', 'however',
+      'include', 'includes', 'including', 'into', 'itself', 'just', 'known', 'largely',
+      'later', 'less', 'like', 'likely', 'made', 'main', 'mainly', 'make', 'makes',
+      'many', 'means', 'might', 'more', 'moreover', 'most', 'mostly', 'much', 'must',
+      'near', 'neither', 'never', 'next', 'none', 'note', 'notes', 'often', 'once',
+      'only', 'other', 'others', 'over', 'part', 'parts', 'point', 'points', 'primary',
+      'rather', 'refers', 'regarding', 'same', 'second', 'several', 'should', 'show',
+      'showing', 'shows', 'since', 'some', 'something', 'sometimes', 'still', 'such',
+      'than', 'that', 'their', 'them', 'themselves', 'then', 'there', 'therefore',
+      'these', 'they', 'thing', 'things', 'third', 'this', 'those', 'though',
+      'through', 'thus', 'together', 'toward', 'towards', 'type', 'types', 'typical',
+      'typically', 'under', 'until', 'upon', 'used', 'using', 'usually', 'very',
+      'well', 'were', 'what', 'when', 'where', 'whereas', 'whether', 'which', 'while',
+      'with', 'within', 'without', 'would'
+    ]);
+
+    const factBySource = new Map(facts.map(f => [f.source, f]));
+    const usedAnswers = new Set();
+    const usedPrompts = new Set();
+    const clozes = [];
+
+    const trySpan = (bullet, startIdx, endIdx, answer, minContextWords) => {
+      if (startIdx < 0 || endIdx <= startIdx) return null;
+      const cleanAns = stripFmt(answer).trim();
+      const ansKey = normKey(cleanAns);
+      if (!ansKey || cleanAns.length < 3 || usedAnswers.has(ansKey)) return null;
+      const remaining = (bullet.slice(0, startIdx) + ' ' + bullet.slice(endIdx)).trim();
+      if (wordCount(remaining) < minContextWords) return null;
+      if (leaks(remaining, cleanAns) || leaks(title, cleanAns)) return null;
+      const text = bullet.slice(0, startIdx) + '______' + bullet.slice(endIdx);
+      if (text.split('______').length !== 2) return null;
+      const promptKey = text.split('______').map(normKey).join(' ___ ');
+      if (usedPrompts.has(promptKey)) return null;
+      const anki_format = bullet.slice(0, startIdx) + `{{c1::${cleanAns}}}` + bullet.slice(endIdx);
+      const ansWords = cleanAns.split(/\s+/).filter(Boolean);
+      const hint = ansWords.length > 1
+        ? `Starts with "${cleanAns[0]}" (${ansWords.length} words)`
+        : `Starts with "${cleanAns[0]}" (${cleanAns.length} letters)`;
+      return { text, promptKey, answer: cleanAns, ansKey, hint, anki_format };
+    };
+
+    for (const bullet of bullets) {
+      if (clozes.length >= 5) break;
+      const fact = factBySource.get(bullet);
+      let built = null;
+
+      // Priority 1: Definition bullet — blank the defined term when the definition gives context.
+      if (!built && fact && fact.kind === 'definition') {
+        const termWords = wordCount(fact.term);
+        if (termWords >= 1 && termWords <= 3) {
+          const idx = bullet.indexOf(fact.term);
+          if (idx === 0) {
+            built = trySpan(bullet, idx, idx + fact.term.length, fact.term, 4);
+          }
+        }
+      }
+
+      // Priority 2: Relational bullet — blank a concise target object when subject+verb gives context.
+      if (!built && fact && fact.kind === 'relation') {
+        const detailWords = wordCount(fact.detail);
+        if (detailWords >= 1 && detailWords <= 4) {
+          const idx = bullet.lastIndexOf(fact.detail);
+          if (idx > 0) {
+            built = trySpan(bullet, idx, idx + fact.detail.length, fact.detail, 4);
+          }
+        }
+      }
+
+      // Priority 3: Italicized scientific/technical term inside a context-rich sentence.
+      if (!built) {
+        const italicMatches = [...bullet.matchAll(/\*([^*\n]{3,40})\*/g)];
+        for (const m of italicMatches) {
+          const inner = m[1].trim();
+          const iw = inner.split(/\s+/).filter(Boolean);
+          if (iw.length >= 1 && iw.length <= 3 && !stopwords.has(inner.toLowerCase())) {
+            built = trySpan(bullet, m.index, m.index + m[0].length, inner, 5);
+            if (built) break;
+          }
+        }
+      }
+
+      // Priority 4: Distinct domain keyword in a context-rich sentence.
+      if (!built && wordCount(bullet) >= 6) {
+        const tokenMatches = [...bullet.matchAll(/\b([A-Za-z][A-Za-z0-9-]{3,})\b/g)];
+        const freq = new Map();
+        for (const m of tokenMatches) {
+          const lower = m[1].toLowerCase();
+          freq.set(lower, (freq.get(lower) || 0) + 1);
+        }
+
+        const candidates = [];
+        for (const m of tokenMatches) {
+          const word = m[1];
+          const lower = word.toLowerCase();
+          if (stopwords.has(lower)) continue;
+          if (freq.get(lower) > 1) continue;
+          const isCapitalizedMid = m.index > 0 && /^[A-Z]/.test(word);
+          if (word.length < 5 && !isCapitalizedMid) continue;
+
+          let score = word.length;
+          if (isCapitalizedMid) score += 6;
+          if (m.index === 0) score -= 4;
+          candidates.push({ word, index: m.index, score });
+        }
+
+        candidates.sort((a, b) => b.score - a.score);
+        for (const cand of candidates) {
+          built = trySpan(bullet, cand.index, cand.index + cand.word.length, cand.word, 5);
+          if (built) break;
+        }
+      }
+
+      if (built) {
+        usedAnswers.add(built.ansKey);
+        usedPrompts.add(built.promptKey);
+        clozes.push({
+          id: `clz_${baseId}_${clozes.length + 1}`,
+          text: built.text,
+          answer: built.answer,
+          hint: built.hint,
+          anki_format: built.anki_format
+        });
+      }
+    }
+
+    return clozes;
+  }
+
   saveCustomTopic() {
     const title = document.getElementById('custTopicTitle').value.trim();
     const paper = document.getElementById('custTopicPaper').value;
     const notes = document.getElementById('custTopicNotes').value.trim();
     if (!title || !notes) return;
 
-    const bullets = notes.split('\n').filter(Boolean);
+    const baseId = Date.now();
+    const bullets = this.parseCustomNoteBullets(notes);
+    if (bullets.length === 0) return;
+
+    const facts = this.extractCustomNoteFacts(bullets);
+    const mcqs = this.generateCustomMCQs(title, facts, baseId);
+    const cloze = this.generateCustomClozes(title, bullets, facts, baseId);
+
     const newTopic = {
-      id: 'cust_' + Date.now(),
+      id: 'cust_' + baseId,
       name: title,
       pyq_weightage: 'Custom Module',
       primer: bullets,
-      mcqs: [
-        {
-          id: 'mcq_' + Date.now(),
-          difficulty: 'MEDIUM',
-          type: 'single_choice',
-          question: `Regarding ${title}, which statement correctly reflects core principles?`,
-          options: [
-            `(a) ${bullets[0] || 'Key principle A'}`,
-            `(b) Inverted incorrect distractor B`,
-            `(c) Alternate incorrect option C`,
-            `(d) None of the above`
-          ],
-          answer: '(a)',
-          rationale: `Verified directly from your custom notes: ${bullets[0] || 'Core fact.'}`,
-          memory_hook: `Recall anchor: ${title}`
-        }
-      ],
-      cloze: [
-        {
-          id: 'clz_' + Date.now(),
-          text: bullets[0] ? bullets[0].replace(/\b([A-Za-z]{4,})\b/, '______') : `Key fact in ${title} is ______.`,
-          answer: 'verified',
-          hint: 'From custom notes'
-        }
-      ],
+      mcqs,
+      cloze,
       flashcards: [
         {
-          id: 'fl_' + Date.now(),
+          id: 'fl_' + baseId,
           front: `Define key mechanisms of ${title}.`,
           back: bullets.slice(0, 3).join('\n')
         }
       ],
       saqs: [
         {
-          id: 'saq_' + Date.now(),
+          id: 'saq_' + baseId,
           marks: 5,
           question: `Explain the fundamental importance of ${title} for IFS examination. (60-80 words)`,
           scoring_keywords: title.toLowerCase().split(' ').filter(w => w.length > 3),
@@ -1685,7 +2065,7 @@ class IFSQuizmasterApp {
       ],
       mains: [
         {
-          id: 'mains_' + Date.now(),
+          id: 'mains_' + baseId,
           marks: 15,
           diagram_required: true,
           diagram_guidance: `Draw annotated schematic illustrating ${title}.`,
@@ -1700,7 +2080,10 @@ class IFSQuizmasterApp {
 
     document.getElementById('customTopicModal').classList.remove('open');
     this.renderSyllabusMatrix();
-    alert(`✅ Custom Topic '${title}' ingested! Complete Recall Ladder generated.`);
+    const summary = mcqs.length === 0 && cloze.length === 0
+      ? `No MCQs or clozes were generated because the notes need more distinct "Term: definition" or factual statements.`
+      : `Generated ${mcqs.length} MCQ(s) and ${cloze.length} cloze card(s).`;
+    alert(`✅ Custom Topic '${title}' ingested! ${summary}`);
     this.startTopicSession(newTopic.id);
   }
 
