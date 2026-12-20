@@ -275,4 +275,21 @@ function submitTopic(env, { title, paper = 'Botany Paper I', notes }) {
   assert.strictEqual(new Set(prompts).size, prompts.length, `duplicate cloze prompts emitted: ${prompts.join(' | ')}`);
 }
 
+// 7. Plural relational verbs ("promote", "contain", "are caused by", etc.) are extracted into MCQs.
+{
+  const env = boot();
+  const topic = submitTopic(env, {
+    title: 'Phytohormone Actions',
+    paper: 'Botany Paper II',
+    notes: [
+      'Auxins promote cell elongation in shoots.',
+      'Cytokinins regulate cell division in roots.',
+      'Legumes contain nitrogen-fixing root nodules.',
+      'Gibberellins control stem internode lengthening.',
+    ].join('\n'),
+  });
+
+  assert.strictEqual(topic.mcqs.length, 4, `expected 4 MCQs from plural relational facts, got ${topic.mcqs.length}`);
+}
+
 console.log('custom topic generator: all checks passed');

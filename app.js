@@ -1668,7 +1668,7 @@ class IFSQuizmasterApp {
       'however', 'when', 'where', 'while', 'if', 'in', 'on', 'for', 'with', 'by'
     ]);
     const delimRe = /^([^:–—=\n]{2,70}?)\s*(?::|—|–|\s-\s|=)\s+(.{3,})$/;
-    const verbRe = /^([^.;:?!]{2,65}?)\s+(is characterized by|is characterised by|is produced by|is caused by|is formed by|is found in|is used for|is known as|is called|refers to|consists of|occurs in|comprises|represents|describes|regulates|controls|promotes|inhibits|converts|produces|contains|requires|denotes|causes|means|forms|are|is)\s+(.{3,})$/i;
+    const verbRe = /^([^.;:?!]{2,65}?)\s+((?:is|are) (?:(?:characterized|characterised|produced|caused|formed) by|found in|used for|known as|called)|refers? to|consists? of|occurs? in|comprises?|represents?|describes?|regulates?|controls?|promotes?|inhibits?|converts?|produces?|contains?|requires?|denotes?|causes?|means?|forms?|are|is)\s+(.{3,})$/i;
 
     const facts = [];
     for (const bullet of bullets) {
