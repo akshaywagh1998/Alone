@@ -1739,6 +1739,7 @@ class IFSQuizmasterApp {
     const letters = ['(a)', '(b)', '(c)', '(d)'];
 
     const detailsByTerm = new Map();
+    const detailsByTermVerb = new Map();
     const termsByDetail = new Map();
     for (const f of facts) {
       const tk = normKey(f.term);
@@ -1746,6 +1747,9 @@ class IFSQuizmasterApp {
       if (tk && dk) {
         if (!detailsByTerm.has(tk)) detailsByTerm.set(tk, new Set());
         detailsByTerm.get(tk).add(dk);
+        const tvk = `${tk}|${normKey(f.verb || '')}`;
+        if (!detailsByTermVerb.has(tvk)) detailsByTermVerb.set(tvk, new Set());
+        detailsByTermVerb.get(tvk).add(dk);
         if (!termsByDetail.has(dk)) termsByDetail.set(dk, new Set());
         termsByDetail.get(dk).add(tk);
       }
@@ -1756,6 +1760,11 @@ class IFSQuizmasterApp {
       const factDetailKey = normKey(fact.detail);
       const validTermsForDetail = termsByDetail.get(factDetailKey) || new Set([factTermKey]);
       const validDetailsForTerm = detailsByTerm.get(factTermKey) || new Set([factDetailKey]);
+      const validDetailsForRelation = new Set([
+        ...(detailsByTermVerb.get(`${factTermKey}|${normKey(fact.verb || '')}`) || []),
+        ...(detailsByTermVerb.get(`${factTermKey}|`) || []),
+        factDetailKey
+      ]);
 
       if (mode === 'detail_to_term') {
         if (leaks(fact.detail, fact.term)) return null;
@@ -1792,18 +1801,21 @@ class IFSQuizmasterApp {
         : `Regarding ${title}, which statement accurately describes ${fact.term}?`;
       if (leaks(stem, fact.detail)) return null;
 
+      const isRelation = mode === 'relation' && Boolean(fact.verb);
+      const excludedDetails = isRelation ? validDetailsForRelation : validDetailsForTerm;
       const seen = new Set([factDetailKey]);
       const pool = facts
         .filter(other => {
           const oTermKey = normKey(other.term);
           const oDetailKey = normKey(other.detail);
-          if (!oDetailKey || seen.has(oDetailKey) || validDetailsForTerm.has(oDetailKey) || oTermKey === factTermKey) return false;
+          if (!oDetailKey || seen.has(oDetailKey) || excludedDetails.has(oDetailKey)) return false;
+          if (!isRelation && oTermKey === factTermKey) return false;
           if (leaks(other.detail, fact.term)) return false;
           return true;
         })
         .sort((a, b) => {
-          const sameVerbA = mode === 'relation' && a.verb && fact.verb && a.verb.toLowerCase() === fact.verb.toLowerCase() ? 0 : 1;
-          const sameVerbB = mode === 'relation' && b.verb && fact.verb && b.verb.toLowerCase() === fact.verb.toLowerCase() ? 0 : 1;
+          const sameVerbA = isRelation && a.verb && a.verb.toLowerCase() === fact.verb.toLowerCase() ? 0 : 1;
+          const sameVerbB = isRelation && b.verb && b.verb.toLowerCase() === fact.verb.toLowerCase() ? 0 : 1;
           if (sameVerbA !== sameVerbB) return sameVerbA - sameVerbB;
           return Math.abs(a.detail.length - fact.detail.length) - Math.abs(b.detail.length - fact.detail.length);
         });
@@ -1813,7 +1825,10 @@ class IFSQuizmasterApp {
         const oDetailKey = normKey(other.detail);
         if (seen.has(oDetailKey)) continue;
         seen.add(oDetailKey);
-        distractors.push({ text: other.detail, note: `corresponds to ${other.term}` });
+        const note = isRelation && normKey(other.term) === factTermKey && other.verb
+          ? `${other.term} ${other.verb} this`
+          : `corresponds to ${other.term}`;
+        distractors.push({ text: other.detail, note });
         if (distractors.length === 3) break;
       }
       if (distractors.length < 3) return null;

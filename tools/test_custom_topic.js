@@ -347,4 +347,22 @@ function submitTopic(env, { title, paper = 'Botany Paper I', notes }) {
   assert.strictEqual(topic.cloze.length, 2, 'distinct blank positions should both produce clozes');
 }
 
+// 12. Distinct relations on the same term (different verbs) remain available as distractors in relation mode.
+{
+  const env = boot();
+  const topic = submitTopic(env, {
+    title: 'Auxin',
+    paper: 'Botany Paper II',
+    notes: [
+      'Auxin promotes cell elongation.',
+      'Auxin inhibits lateral bud growth.',
+      'Cytokinin promotes cell division.',
+      'Gibberellin promotes stem elongation.',
+    ].join('\n'),
+  });
+
+  const auxinPromotesQ = topic.mcqs.find((q) => q.question.includes('Auxin promotes:'));
+  assert.ok(auxinPromotesQ, 'Auxin promotes relation should still produce an MCQ using distinct-verb distractor');
+}
+
 console.log('custom topic generator: all checks passed');
