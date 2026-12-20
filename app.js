@@ -1912,7 +1912,7 @@ class IFSQuizmasterApp {
       if (leaks(remaining, cleanAns) || leaks(title, cleanAns)) return null;
       const text = bullet.slice(0, startIdx) + '______' + bullet.slice(endIdx);
       if (text.split('______').length !== 2) return null;
-      const promptKey = normKey(text);
+      const promptKey = text.split('______').map(normKey).join(' ___ ');
       if (usedPrompts.has(promptKey)) return null;
       const anki_format = bullet.slice(0, startIdx) + `{{c1::${cleanAns}}}` + bullet.slice(endIdx);
       const ansWords = cleanAns.split(/\s+/).filter(Boolean);

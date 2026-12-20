@@ -332,4 +332,19 @@ function submitTopic(env, { title, paper = 'Botany Paper I', notes }) {
   assert.ok(!['apomixis', 'reproduction'].includes(topic.cloze[0].answer.toLowerCase()), `cloze answer leaked by title: ${topic.cloze[0].answer}`);
 }
 
+// 11. Clozes with the same remaining words but different blank positions are not treated as duplicates.
+{
+  const env = boot();
+  const topic = submitTopic(env, {
+    title: 'Crop Nutrition',
+    paper: 'Agriculture Paper I',
+    notes: [
+      'Urea: supplies nitrogen quickly to standing cereal crops.',
+      'Supplies nitrogen quickly to standing cereal crops in *Paddy*.',
+    ].join('\n'),
+  });
+
+  assert.strictEqual(topic.cloze.length, 2, 'distinct blank positions should both produce clozes');
+}
+
 console.log('custom topic generator: all checks passed');
