@@ -365,4 +365,15 @@ function submitTopic(env, { title, paper = 'Botany Paper I', notes }) {
   assert.ok(auxinPromotesQ, 'Auxin promotes relation should still produce an MCQ using distinct-verb distractor');
 }
 
+// 13. Fallback to singleVerbRe when multiVerbRe matches an embedded clause whose subject fails validation.
+{
+  const env = boot();
+  const facts = env.app.extractCustomNoteFacts([
+    'Auxins regulate several distinct physiological pathways in shoots that are used for adventitious root initiation.',
+  ]);
+  assert.strictEqual(facts.length, 1, 'should fall back to singleVerbRe when embedded multiVerbRe fails validation');
+  assert.strictEqual(facts[0].term, 'Auxins');
+  assert.strictEqual(facts[0].verb, 'regulate');
+}
+
 console.log('custom topic generator: all checks passed');

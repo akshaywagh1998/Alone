@@ -1696,12 +1696,13 @@ class IFSQuizmasterApp {
         }
       }
 
-      match = bullet.match(multiVerbRe) || bullet.match(singleVerbRe);
-      if (match) {
+      for (const re of [multiVerbRe, singleVerbRe]) {
+        match = bullet.match(re);
+        if (!match) continue;
         const term = cleanTrail(match[1].trim());
         const verb = match[2].trim();
         const detail = cleanTrail(match[3].trim());
-        if (!multiVerbRe.test(bullet) && auxLeadRe.test(detail)) continue;
+        if (re === singleVerbRe && auxLeadRe.test(detail)) continue;
         const plainTerm = stripFmt(term);
         const plainDetail = stripFmt(detail);
         const termKey = normKey(term);
@@ -1717,6 +1718,7 @@ class IFSQuizmasterApp {
           detailKey && detailKey !== termKey
         ) {
           facts.push({ term, verb, detail, kind: 'relation', source: bullet });
+          break;
         }
       }
     }
