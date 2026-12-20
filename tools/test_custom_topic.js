@@ -305,4 +305,18 @@ function submitTopic(env, { title, paper = 'Botany Paper I', notes }) {
   assert.notStrictEqual(topic.cloze[0].answer.toLowerCase(), 'apomixis', 'cloze answer must not be revealed by topic title');
 }
 
+// 9. Technical terms containing noun forms of verbs ("Biological control is used for...") are not split at the noun.
+{
+  const env = boot();
+  const facts = env.app.extractCustomNoteFacts([
+    'Biological control is used for sustainable pest management.',
+    'Crop rotation is used for soil fertility restoration.',
+    'Mulching is used for moisture conservation in drylands.',
+    'Contour bunding is used for erosion control on slopes.',
+  ]);
+  assert.strictEqual(facts[0].term, 'Biological control', `mis-split term: ${facts[0].term}`);
+  assert.strictEqual(facts[0].verb, 'is used for', `mis-split verb: ${facts[0].verb}`);
+  assert.strictEqual(facts[0].detail, 'sustainable pest management', `mis-split detail: ${facts[0].detail}`);
+}
+
 console.log('custom topic generator: all checks passed');

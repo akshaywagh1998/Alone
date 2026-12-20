@@ -1668,7 +1668,9 @@ class IFSQuizmasterApp {
       'however', 'when', 'where', 'while', 'if', 'in', 'on', 'for', 'with', 'by'
     ]);
     const delimRe = /^([^:–—=\n]{2,70}?)\s*(?::|—|–|\s-\s|=)\s+(.{3,})$/;
-    const verbRe = /^([^.;:?!]{2,65}?)\s+((?:is|are) (?:(?:characterized|characterised|produced|caused|formed) by|found in|used for|known as|called)|refers? to|consists? of|occurs? in|comprises?|represents?|describes?|regulates?|controls?|promotes?|inhibits?|converts?|produces?|contains?|requires?|denotes?|causes?|means?|forms?|are|is)\s+(.{3,})$/i;
+    const multiVerbRe = /^([^.;:?!]{2,65}?)\s+((?:is|are) (?:(?:characterized|characterised|produced|caused|formed) by|found in|used for|known as|called)|refers? to|consists? of|occurs? in)\s+(.{3,})$/i;
+    const singleVerbRe = /^([^.;:?!]{2,65}?)\s+(comprises?|represents?|describes?|regulates?|controls?|promotes?|inhibits?|converts?|produces?|contains?|requires?|denotes?|causes?|means?|forms?|are|is)\s+(.{3,})$/i;
+    const auxLeadRe = /^(?:is|are|was|were|be|been|being|has|have|had|can|could|may|might|will|would|shall|should|must|do|does|did)\b/i;
 
     const facts = [];
     for (const bullet of bullets) {
@@ -1694,11 +1696,12 @@ class IFSQuizmasterApp {
         }
       }
 
-      match = bullet.match(verbRe);
+      match = bullet.match(multiVerbRe) || bullet.match(singleVerbRe);
       if (match) {
         const term = cleanTrail(match[1].trim());
         const verb = match[2].trim();
         const detail = cleanTrail(match[3].trim());
+        if (!multiVerbRe.test(bullet) && auxLeadRe.test(detail)) continue;
         const plainTerm = stripFmt(term);
         const plainDetail = stripFmt(detail);
         const termKey = normKey(term);
