@@ -1735,9 +1735,24 @@ class IFSQuizmasterApp {
     const truncate = (s, max) => (s.length > max ? s.slice(0, max - 1).trimEnd() + '…' : s);
     const letters = ['(a)', '(b)', '(c)', '(d)'];
 
+    const detailsByTerm = new Map();
+    const termsByDetail = new Map();
+    for (const f of facts) {
+      const tk = normKey(f.term);
+      const dk = normKey(f.detail);
+      if (tk && dk) {
+        if (!detailsByTerm.has(tk)) detailsByTerm.set(tk, new Set());
+        detailsByTerm.get(tk).add(dk);
+        if (!termsByDetail.has(dk)) termsByDetail.set(dk, new Set());
+        termsByDetail.get(dk).add(tk);
+      }
+    }
+
     const buildCandidate = (fact, mode) => {
       const factTermKey = normKey(fact.term);
       const factDetailKey = normKey(fact.detail);
+      const validTermsForDetail = termsByDetail.get(factDetailKey) || new Set([factTermKey]);
+      const validDetailsForTerm = detailsByTerm.get(factTermKey) || new Set([factDetailKey]);
 
       if (mode === 'detail_to_term') {
         if (leaks(fact.detail, fact.term)) return null;
@@ -1749,7 +1764,7 @@ class IFSQuizmasterApp {
           .filter(other => {
             const oTermKey = normKey(other.term);
             const oDetailKey = normKey(other.detail);
-            if (!oTermKey || seen.has(oTermKey) || oDetailKey === factDetailKey) return false;
+            if (!oTermKey || seen.has(oTermKey) || validTermsForDetail.has(oTermKey) || oDetailKey === factDetailKey) return false;
             if (leaks(fact.detail, other.term)) return false;
             return true;
           })
@@ -1779,7 +1794,7 @@ class IFSQuizmasterApp {
         .filter(other => {
           const oTermKey = normKey(other.term);
           const oDetailKey = normKey(other.detail);
-          if (!oDetailKey || seen.has(oDetailKey) || oTermKey === factTermKey) return false;
+          if (!oDetailKey || seen.has(oDetailKey) || validDetailsForTerm.has(oDetailKey) || oTermKey === factTermKey) return false;
           if (leaks(other.detail, fact.term)) return false;
           return true;
         })

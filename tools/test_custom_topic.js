@@ -236,4 +236,27 @@ function submitTopic(env, { title, paper = 'Botany Paper I', notes }) {
   assert.strictEqual(topic.cloze[1].answer, 'Rhizobium', 'should blank italicized binomial *Rhizobium*');
 }
 
+// 5. Multiple facts for the same term must not reuse another valid answer as a distractor.
+{
+  const env = boot();
+  const topic = submitTopic(env, {
+    title: 'Plant Hormones',
+    paper: 'Botany Paper II',
+    notes: [
+      'Auxin: promotes cell elongation in coleoptiles',
+      'Auxin: induces apical dominance in shoots',
+      'Gibberellin: induces apical dominance in shoots',
+      'Cytokinin: promotes cell division in callus',
+      'Abscisic acid: induces stomatal closure under drought',
+      'Ethylene: accelerates fruit ripening in climacteric crops',
+    ].join('\n'),
+  });
+
+  const auxinTermQs = topic.mcqs.filter((q) => q.question.includes('describes Auxin'));
+  for (const q of auxinTermQs) {
+    const wrongOpts = q.options.filter((o) => !o.startsWith(q.answer)).map((o) => o.toLowerCase());
+    assert.ok(!wrongOpts.some((o) => o.includes('apical dominance') || o.includes('cell elongation')), `valid Auxin answer reused as distractor: ${wrongOpts.join(' | ')}`);
+  }
+}
+
 console.log('custom topic generator: all checks passed');
