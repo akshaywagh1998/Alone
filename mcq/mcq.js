@@ -41,6 +41,10 @@
   const today = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / DAY);
   const dayOf = (iso) => { const [y, m, d] = iso.split('-').map(Number); return Date.UTC(y, m - 1, d) / DAY; };
   const dateOf = (n) => new Date(n * DAY).toISOString().slice(0, 10);
+  const isObj = (x) => !!x && typeof x === 'object' && !Array.isArray(x);
+  const toNum = (v) => (typeof v === 'number' || (typeof v === 'string' && v.trim() !== '')) ? Number(v) : NaN;
+  const clampInt = (v, min, max, def) => { const n = toNum(v); return Number.isFinite(n) ? Math.max(min, Math.min(max, Math.floor(n))) : def; };
+  const isValidDate = (s) => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && dateOf(dayOf(s)) === s;
   const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const hash = (s) => { let x = 2166136261; for (let i = 0; i < s.length; i++) { x ^= s.charCodeAt(i); x = Math.imul(x, 16777619); } return (x >>> 0).toString(36); };
   const L = 'ABCDEFGH';
@@ -76,13 +80,63 @@
   /* ---------- state ---------- */
   let volatile = false;
   function hydrate(raw) {
-    const s = raw && typeof raw === 'object' ? raw : {};
-    const set = Object.assign({}, DEFAULTS, s.set);
-    set.targets = Object.assign({}, DEFAULTS.targets, s.set && s.set.targets);
-    const pr = Object.assign({ att: [], right: 0, total: 0, cur: 0, best: 0 }, s.pr);
-    pr.att = Array.isArray(pr.att) ? pr.att.filter((id) => typeof id === 'string') : [];
-    ['right', 'total', 'cur', 'best'].forEach((k) => { pr[k] = Math.max(0, Math.floor(+pr[k]) || 0); }); // imported files are untrusted
-    return { v: 1, set, q: s.q || {}, days: s.days || {}, mocks: s.mocks || [], pr };
+    const s = isObj(raw) ? raw : {};
+    const rs = isObj(s.set) ? s.set : {};
+    const rt = isObj(rs.targets) ? rs.targets : {};
+    const targets = {};
+    Object.keys(GROUPS).forEach((g) => { targets[g] = clampInt(rt[g], 0, GROUPS[g].max, DEFAULTS.targets[g]); });
+    const set = {
+      exam: isValidDate(rs.exam) ? rs.exam : DEFAULTS.exam,
+      daily: clampInt(rs.daily, 5, 500, DEFAULTS.daily),
+      goal: clampInt(rs.goal, 0, 1700, DEFAULTS.goal),
+      neg: typeof rs.neg === 'boolean' ? rs.neg : DEFAULTS.neg,
+      spq: clampInt(rs.spq, 15, 300, DEFAULTS.spq),
+      theme: rs.theme === 'light' || rs.theme === 'dark' ? rs.theme : DEFAULTS.theme,
+      targets,
+    };
+    const q = {};
+    if (isObj(s.q)) {
+      Object.keys(s.q).forEach((k) => {
+        if (k === '__proto__' || k === 'constructor' || k === 'prototype') return;
+        const r = s.q[k];
+        if (!Array.isArray(r) || r.length < 5) return;
+        q[k] = [clampInt(r[0], 0, 6, 0), clampInt(r[1], 0, 100000, 0), clampInt(r[2], 0, 1e7, 0), clampInt(r[3], 0, 1e7, 0), clampInt(r[4], 0, 100000, 0), r[5] ? 1 : 0];
+      });
+    }
+    const days = {};
+    if (isObj(s.days)) {
+      Object.keys(s.days).forEach((k) => {
+        if (!/^\d+$/.test(k)) return;
+        const d = s.days[k];
+        if (!Array.isArray(d) || d.length < 2) return;
+        days[k] = [clampInt(d[0], 0, 1e6, 0), clampInt(d[1], 0, 1e6, 0)];
+      });
+    }
+    const mocks = [];
+    if (Array.isArray(s.mocks)) {
+      s.mocks.slice(-50).forEach((m) => {
+        if (!isObj(m)) return;
+        const d = clampInt(m.d, 0, 100000, NaN);
+        const n = clampInt(m.n, 1, 10000, NaN);
+        const sc = toNum(m.sc);
+        const pOk = typeof m.p === 'string' && (m.p === 'Mixed' || Object.prototype.hasOwnProperty.call(PAPERS, m.p));
+        if (!Number.isFinite(d) || !Number.isFinite(n) || !Number.isFinite(sc) || !pOk) return;
+        const c = clampInt(m.c, 0, n, 0);
+        const w = clampInt(m.w, 0, n, 0);
+        const u = clampInt(m.u, 0, n, Math.max(0, n - c - w));
+        const secs = clampInt(m.secs, 0, 86400, 0);
+        mocks.push({ d, p: m.p, n, c, w, u, sc: Math.max(-n, Math.min(n, sc)), secs });
+      });
+    }
+    const rp = isObj(s.pr) ? s.pr : {};
+    const pr = {
+      att: Array.isArray(rp.att) ? rp.att.filter((id) => typeof id === 'string') : [],
+      right: clampInt(rp.right, 0, 1e7, 0),
+      total: clampInt(rp.total, 0, 1e7, 0),
+      cur: clampInt(rp.cur, 0, 1e7, 0),
+      best: clampInt(rp.best, 0, 1e7, 0),
+    };
+    return { v: 1, set, q, days, mocks, pr };
   }
   function load() { try { return hydrate(JSON.parse(localStorage.getItem(KEY))); } catch (e) { volatile = true; return hydrate(null); } }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { volatile = true; } }
@@ -206,16 +260,80 @@
     $('#hdrCount').textContent = dl > 0 ? dl + ' days to Mains' : dl === 0 ? 'Mains today' : 'Exam date passed';
     document.querySelectorAll('#tabs a').forEach((a) => a.classList.toggle('on', a.dataset.v === route()));
   }
+  function bindImported(root) {
+    if (!root || typeof root.querySelectorAll !== 'function') return;
+    const pr = S.pr;
+    const vals = {
+      daily: String(S.set.daily),
+      goal: String(S.set.goal),
+      spq: String(S.set.spq),
+      targetTotal: String(targetTotal()),
+      done: String(doneToday()),
+      streak: String(streak()),
+      prAtt: String(pr.att.length),
+      prScore: `${pr.right}/${pr.total}`,
+      prPct: pr.total ? ` (${pct(pr.right / pr.total)})` : '',
+      prCur: String(pr.cur),
+      prBest: String(pr.best),
+    };
+    root.querySelectorAll('[data-s]').forEach((el) => {
+      const k = el.dataset.s;
+      if (k === 'prQuizStreak') { el.title = `Correct answers in a row (best ${pr.best})`; el.textContent = `🔥 ${pr.cur}`; }
+      else if (k in vals) el.textContent = vals[k];
+    });
+    root.querySelectorAll('[data-s-target]').forEach((el) => {
+      const g = el.dataset.sTarget;
+      if (GROUPS[g]) el.textContent = `${Math.round(projected(g))} / ${S.set.targets[g]} target`;
+    });
+    root.querySelectorAll('[data-s-stat-target]').forEach((el) => {
+      const g = el.dataset.sStatTarget;
+      if (!GROUPS[g]) return;
+      const p = projected(g), tg = S.set.targets[g], mx = GROUPS[g].max;
+      el.textContent = `${Math.round(p)} / ${mx} · target ${tg} ${p >= tg ? '✅' : `(gap ${Math.round(tg - p)})`}`;
+    });
+    const mNeg = root.querySelector('#mNeg');
+    if (mNeg) mNeg.checked = MK.neg == null ? S.set.neg : MK.neg;
+    const tbody = root.querySelector('#mockHist');
+    if (tbody && typeof document.createElement === 'function') {
+      S.mocks.slice(-10).reverse().forEach((m) => {
+        const tr = document.createElement('tr');
+        [dateOf(m.d), m.p, `${m.sc.toFixed(1)}/${m.n}`, m.c + m.w ? pct(m.c / (m.c + m.w)) : '—', `${Math.round(m.secs / 60)}m`].forEach((txt) => {
+          const td = document.createElement('td');
+          td.textContent = txt;
+          tr.appendChild(td);
+        });
+        tbody.appendChild(tr);
+      });
+    }
+    if (root.querySelector('#sExam')) {
+      const setVal = (sel, v) => { const el = root.querySelector(sel); if (el) el.value = String(v); };
+      setVal('#sExam', S.set.exam);
+      setVal('#sDaily', S.set.daily);
+      setVal('#sGoal', S.set.goal);
+      setVal('#sSpq', S.set.spq);
+      const sNeg = root.querySelector('#sNeg');
+      if (sNeg) sNeg.checked = S.set.neg;
+      root.querySelectorAll('[data-t]').forEach((el) => {
+        const g = el.dataset.t;
+        if (GROUPS[g]) el.value = String(S.set.targets[g]);
+      });
+    }
+  }
   function render() {
     if (timer && route() !== 'exam') { clearInterval(timer); timer = null; }
     const r = route();
     const fn = { today: viewToday, practice: viewPractice, mock: viewMock, pyq: viewPyq, stats: viewStats, bank: viewBank, settings: viewSettings, quiz: viewQuiz, exam: viewExam }[r] || viewToday;
-    view().innerHTML = fn();
+    const root = view();
+    root.innerHTML = fn();
+    bindImported(root);
     header();
     if (r === 'exam' && M && !M.done) startTimer();
-    const f = view().querySelector('[data-focus]'); if (f) f.focus({ preventScroll: true });
+    const f = root.querySelector('[data-focus]'); if (f) f.focus({ preventScroll: true });
   }
-  const bar = (v, mark) => `<div class="meter"><span style="width:${Math.min(100, v * 100).toFixed(1)}%"></span>${mark != null ? `<i style="left:${Math.min(100, mark * 100).toFixed(1)}%"></i>` : ''}</div>`;
+  const bar = (v, mark) => {
+    const clampPct = (x) => Math.min(100, Math.max(0, Number.isFinite(x) ? x * 100 : 0)).toFixed(1);
+    return `<div class="meter"><span style="width:${clampPct(v)}%"></span>${mark != null ? `<i style="left:${clampPct(mark)}%"></i>` : ''}</div>`;
+  };
   const chip = (q) => `<span class="chip">${esc(q.p)} · ${esc(q.topic.t)}</span>`;
   const pyqRef = (q) => {
     if (!q.pyq) return '';
@@ -235,7 +353,7 @@
     const allNeed = Math.ceil(unseen.length / days / 0.5), coreNeed = Math.ceil(core / days / 0.5);
     const rec = Math.min(500, Math.max(S.set.daily, Math.ceil(coreNeed / 10) * 10));
     const html = !unseen.length ? '<p class="note">Pace: every question has been seen at least once — the mission is now pure spaced revision.</p>'
-      : `<p class="note">Pace: <b>${unseen.length}</b> of ${Q.length} questions unseen, ${days} study days before the 10-day revision window. At ${S.set.daily}/day (≈${freshPerDay} new once reviews build up) you will meet about <b>${reach}</b> new questions — the mission brings the most-asked PYQ concepts and your biggest target gaps first.
+      : `<p class="note">Pace: <b>${unseen.length}</b> of ${Q.length} questions unseen, ${days} study days before the 10-day revision window. At <span data-s="daily"></span>/day (≈${freshPerDay} new once reviews build up) you will meet about <b>${reach}</b> new questions — the mission brings the most-asked PYQ concepts and your biggest target gaps first.
         Most-asked core: <b>${core}</b> unseen → needs about <b>${coreNeed}</b>/day. Everything once: about ${allNeed}/day.</p>
         ${rec > S.set.daily ? `<button class="btn" data-act="set-daily" data-n="${rec}">Set daily goal to ${rec}</button>` : ''}`;
     return { html, core, reach, coreNeed, allNeed, rec };
@@ -248,12 +366,12 @@
     const done = doneToday(), wt = weakestTopic();
     const rows = Object.keys(GROUPS).map((g) => {
       const pr = projected(g), tg = +S.set.targets[g] || 0, mx = GROUPS[g].max;
-      return `<div class="grow"><div class="gl"><b>${esc(GROUPS[g].name)}</b><span>${Math.round(pr)} / ${tg} target</span></div>${bar(pr / mx, tg / mx)}</div>`;
+      return `<div class="grow"><div class="gl"><b>${esc(GROUPS[g].name)}</b><span data-s-target="${g}"></span></div>${bar(pr / mx, tg / mx)}</div>`;
     }).join('');
     return `
       <section class="hero card">
         <div class="hero-num"><span class="big">${Math.round(tot)}</span><span class="of">/ 1700 projected</span></div>
-        <div class="hero-sub">Goal <b>${goal}+</b> · targets add up to <b>${targetTotal()}</b> · ${dl > 0 ? `<b>${dl}</b> days left` : 'exam day reached'} · 🔥 ${streak()}-day streak</div>
+        <div class="hero-sub">Goal <b data-s="goal"></b>+ · targets add up to <b data-s="targetTotal"></b> · ${dl > 0 ? `<b>${dl}</b> days left` : 'exam day reached'} · 🔥 <span data-s="streak"></span>-day streak</div>
         ${bar(tot / 1700, goal / 1700)}
         <p class="note">Projection = how much of each paper's bank you recall with spaced repetition — most-asked PYQ concepts count up to 3× — scaled to that paper's marks. It measures knowledge only; answer-writing practice converts it into marks.</p>
       </section>
@@ -262,8 +380,8 @@
         <h2>Today's mission</h2>
         ${mp.n ? `<p><b>${mp.n}</b> questions left today: <b>${mp.reviews}</b> spaced reviews (${mp.due} due) + <b>${mp.fresh}</b> new, weighted toward your biggest target gaps.</p>
           <button class="btn primary" data-act="mission" ${runOpen() ? '' : 'data-focus'}>Start mission ▶</button>`
-        : `<p>✅ Daily goal of ${S.set.daily} done (${done} answered today).</p><button class="btn primary" data-act="mission-extra" ${runOpen() ? '' : 'data-focus'}>Another ${S.set.daily} ▶</button>`}
-        <div class="progress-line">${bar(Math.min(1, done / S.set.daily))}<span>${done}/${S.set.daily} today</span></div>
+        : `<p>✅ Daily goal of <span data-s="daily"></span> done (<span data-s="done"></span> answered today).</p><button class="btn primary" data-act="mission-extra" ${runOpen() ? '' : 'data-focus'}>Another <span data-s="daily"></span> ▶</button>`}
+        <div class="progress-line">${bar(Math.min(1, done / S.set.daily))}<span><span data-s="done"></span>/<span data-s="daily"></span> today</span></div>
         ${pc.html}
       </section>
       <section class="card">
@@ -335,8 +453,8 @@
   function loadRun() {
     try {
       const r = JSON.parse(localStorage.getItem(RUN_KEY));
-      if (!r || !Array.isArray(r.ids) || !r.ids.length || !r.ids.every((id) => BY[id]) || !(r.i < r.ids.length)) return null;
-      return Object.assign({ retry: {}, ans: {}, perm: {}, ret: 'today', start: Date.now() }, r, { requeued: new Set(r.requeued || []) });
+      if (!isObj(r) || !Array.isArray(r.ids) || !r.ids.length || !r.ids.every((id) => typeof id === 'string' && BY[id]) || !Number.isInteger(r.i) || r.i < 0 || !(r.i < r.ids.length)) return null;
+      return Object.assign({ retry: {}, ans: {}, perm: {}, ret: 'today', start: Date.now() }, r, { requeued: new Set(Array.isArray(r.requeued) ? r.requeued : []) });
     } catch (e) { return null; }
   }
   function nextQ() { if (!R) return; R.i++; saveRun(); render(); window.scrollTo(0, 0); }
@@ -344,10 +462,7 @@
       <section class="card resume"><h2>Set in progress</h2>
         <p><b>${esc(R.title)}</b> · question ${R.i + 1} of ${R.ids.length}. Your place is saved, even after closing the browser.</p>
         <button class="btn primary" data-act="go" data-r="quiz" data-focus>Resume set ▶</button></section>` : '';
-  const recordLine = () => {
-    const pr = S.pr;
-    return `<p class="record"><span>Attempted <b>${pr.att.length}</b>/${Q.length}</span><span>Score <b>${pr.right}/${pr.total}</b>${pr.total ? ` (${pct(pr.right / pr.total)})` : ''}</span><span>🔥 Streak <b>${pr.cur}</b> · best ${pr.best}</span></p>`;
-  };
+  const recordLine = () => `<p class="record"><span>Attempted <b data-s="prAtt"></b>/${Q.length}</span><span>Score <b data-s="prScore"></b><span data-s="prPct"></span></span><span>🔥 Streak <b data-s="prCur"></b> · best <span data-s="prBest"></span></span></p>`;
   function permFor(q, i, store) {
     if (!store[i]) { const idx = q.o.map((_, k) => k); store[i] = q.fixed ? idx : shuffle(idx); }
     return store[i];
@@ -366,7 +481,7 @@
     return `
       <section class="card quiz">
         <div class="qhead"><span>${esc(R.title)} · ${R.i + 1}/${R.ids.length}${R.retry[R.i] ? ' · <b>retry</b>' : ''}</span>
-          <span>${right}/${first.length} ✓ · <span title="Correct answers in a row (best ${S.pr.best})">🔥 ${S.pr.cur}</span></span></div>
+          <span>${right}/${first.length} ✓ · <span data-s="prQuizStreak"></span></span></div>
         ${bar(R.i / R.ids.length)}
         <div class="qmeta">${chip(q)}<button class="icon flag ${isFlag(q.id) ? 'on' : ''}" data-act="flag" title="Flag for revision (F)">🚩</button></div>
         <div class="qtext">${fmt(q.q)}</div>
@@ -412,21 +527,19 @@
   const MK = { paper: 'ALL', n: 50, neg: null };
   let M = null;
   function viewMock() {
-    const neg = MK.neg == null ? S.set.neg : MK.neg;
     const ps = [['ALL', 'All Mains papers (mixed)'], ...Object.keys(PAPERS).map((p) => [p, PAPERS[p].name])]
       .map(([k, l]) => `<button class="pill ${MK.paper === k ? 'on' : ''}" data-act="m-paper" data-p="${k}">${esc(l)}</button>`).join('');
     const ns = [25, 50, 100].map((n) => `<button class="pill ${MK.n === n ? 'on' : ''}" data-act="m-n" data-n="${n}">${n}</button>`).join('');
-    const hist = S.mocks.slice(-10).reverse().map((m) => `<tr><td>${dateOf(m.d)}</td><td>${esc(m.p)}</td><td>${m.sc.toFixed(1)}/${m.n}</td><td>${m.c + m.w ? pct(m.c / (m.c + m.w)) : '—'}</td><td>${Math.round(m.secs / 60)}m</td></tr>`).join('');
     return `
       <section class="card">
         <h2>Timed mock</h2>
-        <p class="note">No feedback until you submit — trains exam-hall recall under time pressure. ${S.set.spq}s per question (change in Settings).</p>
+        <p class="note">No feedback until you submit — trains exam-hall recall under time pressure. <span data-s="spq"></span>s per question (change in Settings).</p>
         <h3>Paper</h3><div class="pills">${ps}</div>
         <h3>Questions</h3><div class="pills">${ns}</div>
-        <label class="check"><input type="checkbox" data-act="m-neg" ${neg ? 'checked' : ''}> Negative marking (−⅓ per wrong answer)</label>
+        <label class="check"><input type="checkbox" id="mNeg" data-act="m-neg"> Negative marking (−⅓ per wrong answer)</label>
         <button class="btn primary" data-act="m-start" data-focus>Start mock ▶</button>
       </section>
-      ${hist ? `<section class="card"><h2>Recent mocks</h2><div class="tablewrap"><table><thead><tr><th>Date</th><th>Paper</th><th>Score</th><th>Accuracy</th><th>Time</th></tr></thead><tbody>${hist}</tbody></table></div></section>` : ''}`;
+      ${S.mocks.length ? `<section class="card"><h2>Recent mocks</h2><div class="tablewrap"><table><thead><tr><th>Date</th><th>Paper</th><th>Score</th><th>Accuracy</th><th>Time</th></tr></thead><tbody id="mockHist"></tbody></table></div></section>` : ''}`;
   }
   function startMock() {
     const neg = MK.neg == null ? S.set.neg : MK.neg;
@@ -536,7 +649,7 @@
         const rr = ids.reduce((s, id) => { const r = rec(id); return r ? [s[0] + r[2], s[1] + r[3]] : s; }, [0, 0]);
         return `<div class="sub">${esc(PAPERS[p].name)}: readiness ${pct(readiness(p))} · seen ${seen}/${ids.length} · accuracy ${rr[0] ? pct(rr[1] / rr[0]) : '—'}</div>`;
       }).join('');
-      return `<div class="grow"><div class="gl"><b>${esc(GROUPS[g].name)}</b><span>${Math.round(pr)} / ${mx} · target ${tg} ${pr >= tg ? '✅' : `(gap ${Math.round(tg - pr)})`}</span></div>${bar(pr / mx, tg / mx)}${ps}</div>`;
+      return `<div class="grow"><div class="gl"><b>${esc(GROUPS[g].name)}</b><span data-s-stat-target="${g}"></span></div>${bar(pr / mx, tg / mx)}${ps}</div>`;
     }).join('');
     const tops = TOPICS.filter((t) => t.ids.length).map((t) => {
       const seen = t.ids.filter(isSeen).length;
@@ -548,7 +661,7 @@
     return `
       <section class="card">
         <h2>Projected score</h2>
-        <div class="hero-num"><span class="big">${Math.round(tot)}</span><span class="of">/ 1700 · goal ${S.set.goal}+ · targets ${targetTotal()}</span></div>
+        <div class="hero-num"><span class="big">${Math.round(tot)}</span><span class="of">/ 1700 · goal <span data-s="goal"></span>+ · targets <span data-s="targetTotal"></span></span></div>
         ${groups}
       </section>
       <section class="card"><h2>Last 14 days</h2>${activitySvg()}<p class="note">Questions answered per day (hover a bar for accuracy).</p></section>
@@ -632,17 +745,17 @@
 
   /* ---------- Settings ---------- */
   function viewSettings() {
-    const tg = Object.keys(GROUPS).map((g) => `<label>${esc(GROUPS[g].name)} <small>/ ${GROUPS[g].max}</small><input type="number" min="0" max="${GROUPS[g].max}" data-t="${g}" value="${S.set.targets[g]}"></label>`).join('');
+    const tg = Object.keys(GROUPS).map((g) => `<label>${esc(GROUPS[g].name)} <small>/ ${GROUPS[g].max}</small><input type="number" min="0" max="${GROUPS[g].max}" data-t="${g}"></label>`).join('');
     return `
       <section class="card">
         <h2>Settings</h2>
         <div class="form">
-          <label>Exam date<input type="date" id="sExam" value="${esc(S.set.exam)}"></label>
-          <label>Daily question goal<input type="number" id="sDaily" min="5" max="500" value="${S.set.daily}"></label>
-          <label>Overall goal (marks)<input type="number" id="sGoal" min="0" max="1700" value="${S.set.goal}"></label>
-          <label>Mock seconds per question<input type="number" id="sSpq" min="15" max="300" value="${S.set.spq}"></label>
+          <label>Exam date<input type="date" id="sExam"></label>
+          <label>Daily question goal<input type="number" id="sDaily" min="5" max="500"></label>
+          <label>Overall goal (marks)<input type="number" id="sGoal" min="0" max="1700"></label>
+          <label>Mock seconds per question<input type="number" id="sSpq" min="15" max="300"></label>
         </div>
-        <label class="check"><input type="checkbox" id="sNeg" ${S.set.neg ? 'checked' : ''}> Negative marking in mocks by default</label>
+        <label class="check"><input type="checkbox" id="sNeg"> Negative marking in mocks by default</label>
         <h3>Targets per paper group</h3><div class="form">${tg}</div>
         <button class="btn primary" data-act="s-save">Save settings</button>
       </section>
@@ -738,12 +851,12 @@
   function saveSettings() {
     const v = (id) => $(id).value;
     const exam = v('#sExam');
-    if (/^\d{4}-\d{2}-\d{2}$/.test(exam)) S.set.exam = exam;
-    S.set.daily = Math.max(5, Math.min(500, +v('#sDaily') || DEFAULTS.daily));
-    S.set.goal = Math.max(0, Math.min(1700, +v('#sGoal') || 0));
-    S.set.spq = Math.max(15, Math.min(300, +v('#sSpq') || DEFAULTS.spq));
+    if (isValidDate(exam)) S.set.exam = exam;
+    S.set.daily = clampInt(v('#sDaily'), 5, 500, DEFAULTS.daily);
+    S.set.goal = clampInt(v('#sGoal'), 0, 1700, 0);
+    S.set.spq = clampInt(v('#sSpq'), 15, 300, DEFAULTS.spq);
     S.set.neg = $('#sNeg').checked;
-    document.querySelectorAll('[data-t]').forEach((i) => { S.set.targets[i.dataset.t] = Math.max(0, Math.min(GROUPS[i.dataset.t].max, +i.value || 0)); });
+    document.querySelectorAll('[data-t]').forEach((i) => { S.set.targets[i.dataset.t] = clampInt(i.value, 0, GROUPS[i.dataset.t].max, 0); });
     save(); toast('Settings saved.'); render();
   }
   function exportState() {
@@ -757,8 +870,8 @@
     fr.onload = () => {
       try {
         const raw = JSON.parse(fr.result);
-        if (!raw || typeof raw.q !== 'object') throw new Error('not a progress file');
-        S = hydrate(raw); save(); toast('Progress imported.'); render();
+        if (!isObj(raw) || !isObj(raw.q)) throw new Error('not a progress file');
+        S = hydrate(raw); save(); R = null; saveRun(); applyTheme(); toast('Progress imported.'); render();
       } catch (e) { toast('Import failed: ' + e.message); }
     };
     fr.readAsText(file);
