@@ -292,4 +292,17 @@ function submitTopic(env, { title, paper = 'Botany Paper I', notes }) {
   assert.strictEqual(topic.mcqs.length, 4, `expected 4 MCQs from plural relational facts, got ${topic.mcqs.length}`);
 }
 
+// 8. Clozes must not blank a term already revealed in the topic title header.
+{
+  const env = boot();
+  const topic = submitTopic(env, {
+    title: 'Apomixis',
+    paper: 'Botany Paper I',
+    notes: 'Apomixis: Asexual reproduction through seeds without amphimixis, including apospory and diplospory.',
+  });
+
+  assert.strictEqual(topic.cloze.length, 1, 'should still build a cloze from a non-title domain term');
+  assert.notStrictEqual(topic.cloze[0].answer.toLowerCase(), 'apomixis', 'cloze answer must not be revealed by topic title');
+}
+
 console.log('custom topic generator: all checks passed');

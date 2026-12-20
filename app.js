@@ -1906,7 +1906,7 @@ class IFSQuizmasterApp {
       if (!ansKey || cleanAns.length < 3 || usedAnswers.has(ansKey)) return null;
       const remaining = (bullet.slice(0, startIdx) + ' ' + bullet.slice(endIdx)).trim();
       if (wordCount(remaining) < minContextWords) return null;
-      if (leaks(remaining, cleanAns)) return null;
+      if (leaks(remaining, cleanAns) || leaks(title, cleanAns)) return null;
       const text = bullet.slice(0, startIdx) + '______' + bullet.slice(endIdx);
       if (text.split('______').length !== 2) return null;
       const promptKey = normKey(text);
