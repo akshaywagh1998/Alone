@@ -319,4 +319,17 @@ function submitTopic(env, { title, paper = 'Botany Paper I', notes }) {
   assert.strictEqual(facts[0].detail, 'sustainable pest management', `mis-split detail: ${facts[0].detail}`);
 }
 
+// 10. Keyword fallback tries lower-ranked candidates when the top keyword is revealed by the title.
+{
+  const env = boot();
+  const topic = submitTopic(env, {
+    title: 'Apomixis & Reproduction',
+    paper: 'Botany Paper I',
+    notes: 'Apomixis: Asexual reproduction through seeds without amphimixis, including apospory and diplospory.',
+  });
+
+  assert.strictEqual(topic.cloze.length, 1, 'should fall back to next eligible keyword when title reveals top keyword');
+  assert.ok(!['apomixis', 'reproduction'].includes(topic.cloze[0].answer.toLowerCase()), `cloze answer leaked by title: ${topic.cloze[0].answer}`);
+}
+
 console.log('custom topic generator: all checks passed');

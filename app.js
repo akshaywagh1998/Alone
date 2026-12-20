@@ -1971,7 +1971,7 @@ class IFSQuizmasterApp {
           freq.set(lower, (freq.get(lower) || 0) + 1);
         }
 
-        let best = null;
+        const candidates = [];
         for (const m of tokenMatches) {
           const word = m[1];
           const lower = word.toLowerCase();
@@ -1983,13 +1983,13 @@ class IFSQuizmasterApp {
           let score = word.length;
           if (isCapitalizedMid) score += 6;
           if (m.index === 0) score -= 4;
-          if (!best || score > best.score) {
-            best = { word, index: m.index, score };
-          }
+          candidates.push({ word, index: m.index, score });
         }
 
-        if (best) {
-          built = trySpan(bullet, best.index, best.index + best.word.length, best.word, 5);
+        candidates.sort((a, b) => b.score - a.score);
+        for (const cand of candidates) {
+          built = trySpan(bullet, cand.index, cand.index + cand.word.length, cand.word, 5);
+          if (built) break;
         }
       }
 
