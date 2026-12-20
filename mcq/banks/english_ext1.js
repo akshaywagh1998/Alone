@@ -86,8 +86,8 @@
     '"Compose of" is used in the passive voice ("is composed of"); "consist of" is only active and is not used in continuous forms. Source: Cambridge Dictionary Grammar (https://dictionary.cambridge.org/grammar/british-grammar/consist-comprise-or-compose)'],
 ] },
 { p: 'EN', t: 'Vocabulary — Precision & Formal Usage', w: 2, q: [
-  ['Choose the correct adjective to mean "related to trade, industry, or money": "The panel reviewed the ___ forecast for next year."',
-    ['economical', 'pecuniary', 'fiduciary', 'economic'], 3,
+  ['Choose the correct adjective to mean "related to trade and industry": "The panel reviewed the ___ forecast for next year."',
+    ['economical', 'ecumenical', 'ergonomic', 'economic'], 3,
     '"Economic" means related to trade, industry, or the economy ("economic forecast"); "economical" means not using a lot of money or resources. Source: Cambridge Dictionary Grammar (https://dictionary.cambridge.org/grammar/british-grammar/economic-or-economical)'],
   ['Choose the more accurate adjective: "The researcher examined ___ records from the 1890s."',
     ['historical', 'historic', 'histrionic', 'hereditary'], 0,
