@@ -123,11 +123,11 @@
      'The Central Government',
      'The GST Council Secretariat'], 2,
     'While Parliament and State Legislatures hold concurrent powers over GST, only the Central Government may levy Integrated GST (IGST) on inter-state supplies of goods and services and on imports. Source: PRS Legislative Research (https://prsindia.org/billtrack/the-constitution-122nd-amendment-gst-bill-2014)'],
-  ['Under the Insolvency and Bankruptcy Code, which adjudicating authorities handle insolvency resolution for companies and for individuals respectively?',
+  ['Under the Insolvency and Bankruptcy Code, which adjudicating authorities handle insolvency resolution for companies and for individuals (other than personal guarantors to corporate debtors) respectively?',
     ['DRT for companies; NCLT for individuals',
      'SEBI for companies; RBI for individuals',
      'IBBI for companies; DRT for individuals',
      'NCLT for companies; DRT for individuals'], 3,
-    'Under the Insolvency and Bankruptcy Code, the National Company Law Tribunal (NCLT) adjudicates insolvency resolution for companies, while the Debt Recovery Tribunal (DRT) adjudicates insolvency resolution for individuals; IBBI is the regulator. Source: PRS Legislative Research (https://prsindia.org/billtrack/the-insolvency-and-bankruptcy-code-2015)'],
+    'Under the Insolvency and Bankruptcy Code, the National Company Law Tribunal (NCLT) adjudicates insolvency resolution for companies (as well as personal guarantors to corporate debtors), while the Debt Recovery Tribunal (DRT) adjudicates insolvency resolution for other individuals; IBBI is the regulator. Source: PRS Legislative Research (https://prsindia.org/billtrack/the-insolvency-and-bankruptcy-code-2015)'],
 ] }
 );
