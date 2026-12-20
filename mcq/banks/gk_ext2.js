@@ -25,9 +25,9 @@
     'Article 143(1) empowers the President to refer a question of law or fact of public importance to the Supreme Court for consideration and opinion. Source: Constitution of India (https://www.constitutionofindia.net/articles/article-143-power-of-president-to-consult-supreme-court/)'],
 ] },
 { p: 'GK', t: 'Polity — Emergency & Cooperative Federalism', w: 3, q: [
-  ['Under Article 352(4) of the Constitution of India (as amended), a Proclamation of National Emergency ceases to operate unless approved by resolutions of both Houses of Parliament within:',
+  ['Under Article 352(4) of the Constitution of India (as amended), barring the proviso for a dissolved Lok Sabha, a Proclamation of National Emergency ceases to operate unless approved by both Houses of Parliament within:',
     ['One month', 'Two months', 'Three months', 'Six months'], 0,
-    'Article 352(4) requires a Proclamation of Emergency (other than a revoking Proclamation) to be approved by resolutions of both Houses of Parliament within one month, failing which it ceases to operate. Source: Constitution of India (https://www.constitutionofindia.net/articles/article-352-proclamation-of-emergency/)'],
+    'Article 352(4) requires a Proclamation of Emergency (other than a revoking Proclamation) to be approved by resolutions of both Houses of Parliament within one month, subject to the proviso extending the deadline if the Lok Sabha is dissolved and the Rajya Sabha approves in time. Source: Constitution of India (https://www.constitutionofindia.net/articles/article-352-proclamation-of-emergency/)'],
   ['Under Article 279A(9) of the Constitution of India, GST Council decisions require at least a three-fourths majority of weighted votes, with the Centre and all States together holding:',
     ['Centre one-half; States one-half',
      'Centre one-third; States two-thirds',
