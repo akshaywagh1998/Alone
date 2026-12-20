@@ -1670,7 +1670,7 @@ class IFSQuizmasterApp {
     const delimRe = /^([^:–—=\n]{2,70}?)\s*(?::|—|–|\s-\s|=)\s+(.{3,})$/;
     const multiVerbRe = /^([^.;:?!]{2,65}?)\s+((?:is|are) (?:(?:characterized|characterised|produced|caused|formed) by|found in|used for|known as|called)|refers? to|consists? of|occurs? in)\s+(.{3,})$/i;
     const singleVerbRe = /^([^.;:?!]{2,65}?)\s+(comprises?|represents?|describes?|regulates?|controls?|promotes?|inhibits?|converts?|produces?|contains?|requires?|denotes?|causes?|means?|forms?|are|is)\s+(.{3,})$/i;
-    const auxLeadRe = /^(?:is|are|was|were|be|been|being|has|have|had|can|could|may|might|will|would|shall|should|must|do|does|did)\b/i;
+    const auxLeadRe = /^(?:is|are|was|were|has|have|had|can|could|may|might|will|would|shall|should|must|do|does|did)\b/i;
 
     const facts = [];
     for (const bullet of bullets) {

@@ -376,4 +376,15 @@ function submitTopic(env, { title, paper = 'Botany Paper I', notes }) {
   assert.strictEqual(facts[0].verb, 'regulate');
 }
 
+// 14. Gerund predicates starting with "being" ("Totipotency means being able to...") are accepted.
+{
+  const env = boot();
+  const facts = env.app.extractCustomNoteFacts([
+    'Totipotency means being able to regenerate an entire plant from a single cell.',
+  ]);
+  assert.strictEqual(facts.length, 1, 'gerund predicate starting with "being" should be accepted');
+  assert.strictEqual(facts[0].term, 'Totipotency');
+  assert.strictEqual(facts[0].verb, 'means');
+}
+
 console.log('custom topic generator: all checks passed');
