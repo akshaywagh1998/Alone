@@ -1,5 +1,21 @@
 /* Personality Test (IFoS Interview) — Batch 3 expansion (10 Qs across 4 topics).
  * Focus: Marks, structure, DAF/OAF updates, board assessment, and UPSC conduct rules.
+ *
+ * REFRESH BEFORE TRUSTING THIS FILE. All ten items rest on two UPSC documents, so a single
+ * revision dates the whole bank. Re-fetch and re-read both before relying on any answer here:
+ *   1. Examination Notice No. 06/2026-IFoSE, dated 04.02.2026, Indian Forest Service
+ *      Examination, 2026 (interview 300 marks with no minimum qualifying mark; about twice
+ *      the vacancies summoned; tie-break principle; board technique and IFoS qualities;
+ *      Item 10 banned devices; public disclosure scheme).
+ *      https://www.upsc.gov.in/uploads/2026/05/Indian-Forest-Service-Preliminary-Examination-2026-through-CSP-Examination-2026-Notice-E.pdf
+ *   2. UPSC Notice dated 24 February 2026, Indian Forest Service (Main) Examination, 2025
+ *      written result (15-day window to update the DAF/OAF and upload qualification proof;
+ *      e-Summon Letter only, originals verified at the Personality Test; cadre preferences
+ *      final once submitted; no change of Personality Test date or time ordinarily).
+ *      https://www.upsc.gov.in/uploads/2026/05/IFS-Written-Result-E.pdf
+ * Both fetched and read in full on 21 December 2026. The other banks cite per-question
+ * sources; this one does not, which is why the note is here.
+ *
  * Row: [question, options, answerIndex, explanation (with verified Source URL)]. */
 (window.IFOS_BANK = window.IFOS_BANK || []).push(
 { p: 'PT', t: 'Personality Test — Marks, Structure & Ranking', w: 3, q: [
