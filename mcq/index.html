@@ -3,44 +3,61 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>IFoS MCQ Drill</title>
-  <meta name="description" content="Spaced-recall MCQ drill for IFoS Mains: General English, General Knowledge, Botany, Agriculture and the Interview.">
-  <meta name="theme-color" content="#1f6f4a">
+  <title>Alone — Multi-Exam Study Command Center (RBI Gr A · NABARD · UPSC · IFoS)</title>
+  <meta name="description" content="Offline-first multi-exam active-recall command center prioritizing closer, notified exams (RBI Grade A 2026, NABARD Grade A 2026) plus UPSC CSE, IFoS, ASRB/ICAR, State PCS & Custom Exams.">
+  <meta name="theme-color" content="#1e6b47">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌿%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="mcq.css">
 </head>
 <body>
   <header class="bar">
-    <a class="brand" href="#today">🌿 IFoS MCQ</a>
+    <a class="brand" href="#today"><span class="brand-mark" aria-hidden="true">🌿</span><span>Alone Study Hub</span></a>
+    <select id="examScope" class="scope-select" aria-label="Active exam scope" title="Switch target exam scope">
+      <option value="ALL">All Active Exams</option>
+    </select>
     <span class="count" id="hdrCount"></span>
     <button class="icon" id="themeBtn" aria-label="Toggle light/dark theme" title="Toggle theme"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 2a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
   </header>
-  <nav class="tabs" id="tabs">
+  <nav class="tabs" id="tabs" aria-label="Primary sections">
     <a href="#today" data-v="today">Today</a>
+    <a href="#plan" data-v="plan">Calendar</a>
+    <a href="#trends" data-v="trends">Patterns</a>
     <a href="#practice" data-v="practice">Practice</a>
     <a href="#mock" data-v="mock">Mock</a>
     <a href="#pyq" data-v="pyq">PYQ</a>
+    <a href="#mains" data-v="mains">Mains</a>
     <a href="#stats" data-v="stats">Score</a>
     <a href="#bank" data-v="bank">Revise</a>
     <a href="#settings" data-v="settings">Setup</a>
   </nav>
-  <main id="view"><p class="card">Loading…</p></main>
+  <main id="view"><p class="card">Loading study banks and 2026–27 exam sprint schedule…</p></main>
   <div id="toast" role="status" aria-live="polite"></div>
-  <noscript><p class="card">This app needs JavaScript.</p></noscript>
+  <noscript><p class="card">This app requires JavaScript to run offline spaced-recall drills.</p></noscript>
 
   <script src="pyq/registry.js"></script>
   <script src="pyq/registry_map.js"></script>
   <script src="pyq/registry_add.js"></script>
+  <script src="pyq/registry_history.js"></script>
+  <script src="syllabus_bundle.js"></script>
+  <script src="recent_trends.js"></script>
   <script src="banks/english.js"></script>
   <script src="banks/english_ext1.js"></script>
   <script src="banks/english_ext2.js"></script>
   <script src="banks/gk.js"></script>
   <script src="banks/gk_ext1.js"></script>
   <script src="banks/gk_ext2.js"></script>
+  <script src="banks/cse_gs.js"></script>
+  <script src="banks/history1.js"></script>
+  <script src="banks/history2.js"></script>
   <script src="banks/botany1.js"></script>
   <script src="banks/botany2.js"></script>
   <script src="banks/agri1.js"></script>
   <script src="banks/agri2.js"></script>
+  <script src="banks/ard_esi.js"></script>
+  <script src="banks/csat_reg.js"></script>
+  <script src="banks/recent_rbi_nabard_2026.js"></script>
+  <script src="banks/recent_apfc_rbi_en_cs_2026.js"></script>
+  <script src="banks/recent_uppsc_upsc_patterns_2026.js"></script>
   <script src="banks/interview.js"></script>
   <script src="banks/interview_ext2.js"></script>
   <script src="banks/pyq_cse2026_a1_s1.js"></script>

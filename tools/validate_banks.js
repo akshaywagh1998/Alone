@@ -7,7 +7,7 @@ const path = require('path');
 const vm = require('vm');
 
 const dir = path.join(__dirname, '..', 'mcq', 'banks');
-const PAPERS = ['EN', 'GK', 'B1', 'B2', 'A1', 'A2', 'PT'];
+const PAPERS = ['EN', 'GK', 'GS', 'H1', 'H2', 'B1', 'B2', 'A1', 'A2', 'RD', 'CS', 'PT'];
 // Keep in sync with FIXED and hash() in mcq/mcq.js.
 const FIXED = /^(\d( only|,? and \d)|\d, \d|both (\d|a and r)|neither \d|a is (true|false)|[a-d]\s*[-–]\s*\d|(all|none) of the above)/i;
 const hash = (s) => { let x = 2166136261; for (let i = 0; i < s.length; i++) { x ^= s.charCodeAt(i); x = Math.imul(x, 16777619); } return (x >>> 0).toString(36); };
@@ -26,7 +26,7 @@ const PYQ_TARGET = 10;
 const pyqs = new Map();
 const regErrors = [];
 (ctx.window.IFOS_PYQ || []).forEach((r) => {
-  if (!Array.isArray(r) || typeof r[0] !== 'string' || !/^(CSE|IFoS)-\d{4}-(B1|B2|A1|A2)-[\w]+$/.test(r[0])) regErrors.push(`registry row ${JSON.stringify(r).slice(0, 80)}: bad id`);
+  if (!Array.isArray(r) || typeof r[0] !== 'string' || !/^(CSE|IFoS)-\d{4}-(B1|B2|A1|A2|H1|H2)-[\w]+$/.test(r[0])) regErrors.push(`registry row ${JSON.stringify(r).slice(0, 80)}: bad id`);
   else if (pyqs.has(r[0])) regErrors.push(`registry: duplicate PYQ id ${r[0]}`);
   else if (typeof r[2] !== 'string' || r[2].trim().length < 3) regErrors.push(`registry ${r[0]}: missing text`);
   else {
