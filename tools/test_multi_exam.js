@@ -173,6 +173,33 @@ m.ids.forEach((id, i) => {
 app.mock.submit(true);
 assert.ok(Math.abs(app.state().mocks.at(-1).sc - 2) < 0.01, 'RBI Gr A -1/3 negative marking exact score = 2');
 
+// 5b. Verify blueprint-weighted allocation stops Agriculture from drowning NABARD mocks
+const nabAlloc = app.mock.allocate(app.examById('NABARD_2026'), 50, '');
+assert.strictEqual(nabAlloc.reduce((s, x) => s + x.count, 0), 50, 'NABARD 50Q blueprint sums to exactly 50');
+const nabAr = nabAlloc.find((x) => x.g.k === 'ARD').count;
+const nabEs = nabAlloc.find((x) => x.g.k === 'ESI_GA').count;
+const nabQu = nabAlloc.find((x) => x.g.k === 'QUAL').count;
+assert.strictEqual(nabAr, 20, 'NABARD ARD gets 40% (20/50)');
+assert.strictEqual(nabEs, 15, 'NABARD ESI_GA gets 30% (15/50)');
+assert.strictEqual(nabQu, 15, 'NABARD QUAL gets 30% (15/50)');
+
+const rbiAlloc = app.mock.allocate(app.examById('RBI_GRADE_A_2026'), 50, '');
+assert.strictEqual(rbiAlloc.reduce((s, x) => s + x.count, 0), 50, 'RBI Gr A 50Q blueprint sums to exactly 50');
+assert.strictEqual(rbiAlloc.find((x) => x.g.k === 'QR').count, 25, 'RBI Gr A QR gets 50% (25/50)');
+
+app.mock.start({ examId: 'RBI_GRADE_A_2026', groupKey: 'QR', n: 10, negRate: 1 / 3, spq: 48 });
+m = app.mock.current();
+assert.strictEqual(m.ids.length, 10, 'RBI Gr A QR sectional mock returns 10 Qs');
+assert.ok(m.ids.every((id) => m.groupMap[id] === 'QR' && id.startsWith('CS-')), 'QR sectional mock only draws CS questions');
+
+// Verify Calendar subtitle no longer duplicates "Apply by"
+const planCheck = boot(store, '#plan');
+assert.ok(!planCheck.view.innerHTML.includes('Apply by 24 Dec (6 PM) · CBT 18 Jan · Apply by 2026-12-24'), 'Calendar subtitle avoids duplicate Apply by');
+
+// Verify sprint bank lifted CS & RD counts
+assert.ok(app.Q.filter((q) => q.p === 'CS').length >= 120, 'CS bank has >=120 Qs after sprint bank');
+assert.ok(app.Q.filter((q) => q.p === 'RD').length >= 140, 'RD bank has >=140 Qs after sprint bank');
+
 // 6. Custom exam CRUD, State PCS preset switcher, custom card CRUD, Mains attempt, trendLog & Anki export
 app.applyStatePreset('MPPSC_C1');
 assert.strictEqual(app.allExams().find((e) => e.id === 'STATE_PCS_SFS_2027').date, '2027-01-24', 'MPPSC preset sets official 24 Jan 2027');

@@ -1141,7 +1141,7 @@
       return `<tr>
         <td><input type="checkbox" data-act="ex-toggle" data-id="${esc(e.id)}" ${e.enabled ? 'checked' : ''} aria-label="Enable ${esc(e.name)}"></td>
         <td style="text-align:center"><input type="checkbox" data-act="ex-notif" data-id="${esc(e.id)}" ${nOut ? 'checked' : ''} aria-label="Notification out for ${esc(e.name)}" title="Toggle Notification Out priority boost"></td>
-        <td class="exam-col"><b>${esc(e.name)}</b> ${nOut ? '<span class="notif-pill">NOTIF OUT</span>' : ''}<div class="sub">${esc(e.calTag || '')}${e.applyBy ? ` · Apply by ${esc(e.applyBy)}` : ''}</div></td>
+        <td class="exam-col"><b>${esc(e.name)}</b> ${nOut ? '<span class="notif-pill">NOTIF OUT</span>' : ''}<div class="sub">${esc(e.calTag || '')}${e.applyBy && !/apply/i.test(e.calTag || '') ? ` · Apply by ${esc(e.applyBy)}` : ''}</div></td>
         <td><input type="date" value="${esc(e.date)}" data-act="ex-date" data-id="${esc(e.id)}" style="min-height:32px;padding:3px 6px;font-size:.82rem"></td>
         <td><b>${d > 0 ? `${d}d` : d === 0 ? 'Today' : 'Past'}</b></td>
         <td>${safeNegLabel(e.neg)}</td>
@@ -1504,22 +1504,85 @@
       ${wrong.length ? `<section class="card"><h2>Revise these</h2><ol class="rev">${list}</ol></section>` : ''}`;
   }
 
-  /* ---------- Mock Exam (exam-specific negative marking & pacing) ---------- */
-  const MK = { paper: 'ALL', n: 50, neg: null, negRate: null, examPreset: '' };
+  /* ---------- Mock Exam (exam-specific blueprint, negative marking & pacing) ---------- */
+  const MK = { paper: 'ALL', n: 50, neg: null, negRate: null, examPreset: '', group: '' };
   let M = null;
+  function blueprintAllocate(ex, n, groupKey) {
+    if (!ex || !Array.isArray(ex.groups) || !ex.groups.length) return [];
+    if (groupKey) {
+      const g = ex.groups.find((x) => x.k === groupKey);
+      return g ? [{ g, count: n }] : [];
+    }
+    const tot = ex.groups.reduce((s, g) => s + (g.max || 1), 0) || 1;
+    const raw = ex.groups.map((g, idx) => {
+      const exact = n * ((g.max || 1) / tot);
+      return { g, idx, count: Math.floor(exact), rem: exact - Math.floor(exact) };
+    });
+    let left = n - raw.reduce((s, r) => s + r.count, 0);
+    raw.slice().sort((a, b) => b.rem - a.rem || a.idx - b.idx).forEach((r) => {
+      if (left > 0) { r.count++; left--; }
+    });
+    return raw.filter((r) => r.count > 0).map(({ g, count }) => ({ g, count }));
+  }
+  function sampleBlueprintMock(ex, n, groupKey) {
+    const plan = blueprintAllocate(ex, n, groupKey);
+    const used = new Set();
+    const ids = [];
+    const groupMap = {};
+    const qWeight = (q) => (q.w || 1) * (isDue(q.id) ? 1.4 : isSeen(q.id) ? 1 : 1.25);
+    plan.forEach(({ g, count }) => {
+      const validPapers = g.papers.filter((p) => Q.some((q) => q.p === p));
+      if (!validPapers.length) return;
+      const byP = {};
+      validPapers.forEach((p) => { byP[p] = Q.filter((q) => q.p === p && !used.has(q.id)); });
+      const basePerP = Math.floor(count / validPapers.length);
+      let rem = count - basePerP * validPapers.length;
+      const picks = [];
+      validPapers.forEach((p, idx) => {
+        const want = basePerP + (idx < rem ? 1 : 0);
+        const take = sample(byP[p], Math.min(want, byP[p].length), qWeight);
+        take.forEach((q) => { used.add(q.id); picks.push(q.id); });
+      });
+      if (picks.length < count) {
+        const extra = Q.filter((q) => g.papers.includes(q.p) && !used.has(q.id));
+        sample(extra, Math.min(count - picks.length, extra.length), qWeight).forEach((q) => { used.add(q.id); picks.push(q.id); });
+      }
+      picks.forEach((id) => { ids.push(id); groupMap[id] = g.k; });
+    });
+    if (ids.length < n && !groupKey) {
+      const rest = Q.filter((q) => ex.papers.includes(q.p) && !used.has(q.id));
+      sample(rest, Math.min(n - ids.length, rest.length), qWeight).forEach((q) => {
+        used.add(q.id); ids.push(q.id);
+        const owner = ex.groups.find((g) => g.papers.includes(q.p));
+        if (owner) groupMap[q.id] = owner.k;
+      });
+    }
+    return { ids, groupMap };
+  }
   function viewMock() {
     const exPresets = allExams().map((e) => `<button class="pill ${MK.examPreset === e.id ? 'on' : ''}" data-act="m-preset" data-e="${esc(e.id)}">${esc(e.short)} <small>${safeNegLabel(e.neg)} · ${e.spq}s</small></button>`).join('');
-    const ps = [['ALL', 'All active papers (weighted)'], ...Object.keys(PAPERS).map((p) => [p, PAPERS[p].short])]
+    const selEx = MK.examPreset ? examById(MK.examPreset) : null;
+    let bpHtml = '';
+    if (selEx && MK.paper === 'ALL') {
+      const tot = selEx.groups.reduce((s, g) => s + (g.max || 1), 0) || 1;
+      const gPills = [['', 'Full Blueprint (weighted)'], ...selEx.groups.map((g) => [g.k, `${g.name.split('(')[0].trim()} (${pct((g.max || 1) / tot)})`])]
+        .map(([k, l]) => `<button class="pill ${MK.group === k ? 'on' : ''}" data-act="m-group" data-g="${esc(k)}">${esc(l)}</button>`).join('');
+      const alloc = blueprintAllocate(selEx, MK.n, MK.group);
+      const preview = alloc.map(({ g, count }) => `<b>${esc(g.k)}</b>: ${count}`).join(' · ');
+      bpHtml = `<h3>Blueprint / Section</h3><div class="pills">${gPills}</div><p class="sub">${MK.n} Qs blueprint → ${preview}</p>`;
+    }
+    const ps = [['ALL', selEx ? 'Use exam blueprint' : 'All active papers (weighted)'], ...Object.keys(PAPERS).map((p) => [p, PAPERS[p].short])]
       .map(([k, l]) => `<button class="pill ${MK.paper === k ? 'on' : ''}" data-act="m-paper" data-p="${k}">${esc(l)}</button>`).join('');
     const ns = [20, 25, 50, 100].map((n) => `<button class="pill ${MK.n === n ? 'on' : ''}" data-act="m-n" data-n="${n}">${n}</button>`).join('');
     const curRate = MK.negRate != null ? MK.negRate : (MK.neg === false ? 0 : (S.set.neg ? 1 / 3 : 0));
-    const rates = [[0, 'No negative (0)'], [0.25, '−¼ (NABARD / RBI / MPSC)'], [1 / 3, '−⅓ (UPSC / ASRB)'], [0.5, '−½']]
+    const rates = [[0, 'No negative (0)'], [0.25, '−¼ (NABARD / RBI Gr B / MPSC)'], [1 / 3, '−⅓ (RBI Gr A / UPSC / ASRB)'], [0.5, '−½']]
       .map(([r, l]) => `<button class="pill ${Math.abs(curRate - r) < 0.01 ? 'on' : ''}" data-act="m-rate" data-r="${r}">${l}</button>`).join('');
     return `
       <section class="card">
         <h2>Timed Mock Exam</h2>
-        <p class="note">Simulates exam-hall recall with zero feedback until submission. Pick an exam preset below to auto-apply its papers, negative marking, and timer pacing.</p>
+        <p class="note">Simulates exam-hall recall with zero feedback until submission. Pick an exam preset to auto-apply its <b>section-weighted mark blueprint</b>, negative marking, and timer pacing — or drill a single section.</p>
         <h3>Exam Preset</h3><div class="pills">${exPresets}</div>
+        ${bpHtml}
         <h3>Paper Pool</h3><div class="pills">${ps}</div>
         <h3>Questions</h3><div class="pills">${ns}</div>
         <h3>Negative Marking</h3><div class="pills">${rates}</div>
@@ -1529,19 +1592,20 @@
   }
   function startMock(overrideOpts) {
     const o = overrideOpts || {};
-    const label = o.label || (MK.examPreset ? examById(MK.examPreset).short : (MK.paper === 'ALL' ? 'Mixed' : MK.paper));
+    const exId = o.examId || (MK.examPreset && MK.paper === 'ALL' ? MK.examPreset : '');
+    const ex = exId ? examById(exId) : null;
+    const grpKey = o.groupKey !== undefined ? o.groupKey : (ex && !o.examId ? MK.group : '');
+    const grpObj = ex && grpKey ? ex.groups.find((g) => g.k === grpKey) : null;
+    const label = o.label || (ex ? `${ex.short}${grpObj ? ' · ' + grpObj.k : ''}` : (MK.paper === 'ALL' ? 'Mixed' : MK.paper));
     const n = o.n || MK.n;
     const negRate = o.negRate != null ? o.negRate : (MK.negRate != null ? MK.negRate : (MK.neg === false ? 0 : (S.set.neg ? 1 / 3 : 0)));
-    const spq = o.spq || (MK.examPreset && examById(MK.examPreset) ? examById(MK.examPreset).spq : S.set.spq);
+    const spq = o.spq || (ex ? ex.spq : S.set.spq);
     let ids = [];
-    if (o.examId && examById(o.examId)) {
-      const ex = examById(o.examId);
-      const poolQ = Q.filter((q) => ex.papers.includes(q.p));
-      ids = sample(poolQ, Math.min(n, poolQ.length), (q) => q.w).map((q) => q.id);
-    } else if (MK.examPreset && examById(MK.examPreset) && MK.paper === 'ALL') {
-      const ex = examById(MK.examPreset);
-      const poolQ = Q.filter((q) => ex.papers.includes(q.p));
-      ids = sample(poolQ, Math.min(n, poolQ.length), (q) => q.w).map((q) => q.id);
+    let groupMap = null;
+    if (ex) {
+      const bp = sampleBlueprintMock(ex, n, grpKey);
+      ids = bp.ids;
+      groupMap = bp.groupMap;
     } else if (MK.paper === 'ALL') {
       const written = scopePapers().filter((p) => p !== 'PT');
       const tot = written.reduce((s, p) => s + (PAPERS[p] ? PAPERS[p].max : 100), 0);
@@ -1553,7 +1617,7 @@
     }
     if (!ids.length) { toast('No questions for that selection.'); return; }
     ids = shuffle(ids);
-    M = { ids, perm: {}, pick: {}, mark: {}, i: 0, neg: negRate > 0, negRate, label, start: Date.now(), end: Date.now() + ids.length * spq * 1000, done: false };
+    M = { ids, perm: {}, pick: {}, mark: {}, i: 0, neg: negRate > 0, negRate, label, examId: ex ? ex.id : '', groupKey: grpKey || '', groupMap, start: Date.now(), end: Date.now() + ids.length * spq * 1000, done: false };
     go('exam');
   }
   function startTimer() {
@@ -1573,10 +1637,11 @@
     const opts = perm.map((orig, k) => `<button class="opt ${p === orig ? 'sel' : ''}" data-act="m-pick" data-k="${k}"><span class="k">${L[k]}</span><span>${fmt(q.o[orig])}</span></button>`).join('');
     const pal = M.ids.map((_, i) => `<button class="cell ${M.pick[i] != null ? 'done' : ''} ${M.mark[i] ? 'mk' : ''} ${i === M.i ? 'cur' : ''}" data-act="m-go" data-i="${i}">${i + 1}</button>`).join('');
     const answered = Object.keys(M.pick).length;
+    const secBadge = M.groupMap && M.groupMap[q.id] ? ` <span class="chip">${esc(M.groupMap[q.id])}</span>` : '';
     return `
       <section class="card quiz">
         <div class="qhead"><span>Mock · ${esc(M.label)} · ${M.i + 1}/${M.ids.length} · ${answered} answered · ${safeNegLabel(M.negRate)}</span><span class="timer" id="timer">--:--</span></div>
-        <div class="qmeta">${chip(q)}<button class="icon flag ${M.mark[M.i] ? 'on' : ''}" data-act="m-mark" title="Mark for review (M)">🔖</button></div>
+        <div class="qmeta">${chip(q)}${secBadge}<button class="icon flag ${M.mark[M.i] ? 'on' : ''}" data-act="m-mark" title="Mark for review (M)">🔖</button></div>
         <div class="qtext">${fmt(q.q)}</div>
         <div class="opts">${opts}</div>
         <div class="row"><button class="btn" data-act="m-prev" ${M.i ? '' : 'disabled'}>◀ Prev</button>
@@ -1603,21 +1668,53 @@
     render();
   }
   function viewMockResult() {
-    const r = M.res, byT = {};
+    const r = M.res, byT = {}, byG = {}, byPat = {};
+    const ex = M.examId ? examById(M.examId) : null;
     M.ids.forEach((id, i) => {
-      const q = BY[id], k = q.topic.key, e = byT[k] || (byT[k] = { t: q.topic, n: 0, c: 0 });
-      e.n++; if (M.pick[i] === q.a) e.c++;
+      const q = BY[id], k = q.topic.key, ok = M.pick[i] === q.a, att = M.pick[i] != null;
+      const e = byT[k] || (byT[k] = { t: q.topic, n: 0, c: 0 });
+      e.n++; if (ok) e.c++;
+      if (M.groupMap && M.groupMap[id] && ex) {
+        const gk = M.groupMap[id];
+        const gObj = ex.groups.find((g) => g.k === gk);
+        if (gObj) {
+          const ge = byG[gk] || (byG[gk] = { g: gObj, n: 0, c: 0, w: 0 });
+          ge.n++; if (ok) ge.c++; else if (att) ge.w++;
+        }
+      }
+      const pk = q.pat || 'core_fact';
+      const pe = byPat[pk] || (byPat[pk] = { k: pk, n: 0, c: 0, w: 0 });
+      pe.n++; if (ok) pe.c++; else if (att) pe.w++;
     });
     const rows = Object.values(byT).sort((a, b) => a.c / a.n - b.c / b.n).map((e) => `<tr><td>${esc(e.t.p)} · ${esc(e.t.t)}</td><td>${e.c}/${e.n}</td><td>${pct(e.c / e.n)}</td></tr>`).join('');
+    const grpRows = Object.values(byG).map((ge) => {
+      const sc = ge.c - ge.w * (r.neg || 0);
+      const tgt = ge.n * (ge.g.target / (ge.g.max || 1));
+      return `<tr><td><b>${esc(ge.g.k)}</b> · ${esc(ge.g.name.split('(')[0].trim())}</td><td>${sc.toFixed(2)} / ${ge.n}</td><td>${tgt.toFixed(1)}</td><td>${pct(ge.c / ge.n)}</td></tr>`;
+    }).join('');
+    const patSorted = Object.values(byPat).sort((a, b) => a.c / a.n - b.c / b.n);
+    const weakPat = patSorted.find((p) => p.c < p.n);
+    const patRows = patSorted.map((pe) => {
+      const meta = PATTERN_BY[pe.k] || { label: pe.k, tip: '' };
+      return `<tr><td><b>${esc(meta.label)}</b><div class="sub">${esc(meta.tip)}</div></td><td>${pe.c}/${pe.n}</td><td>${pct(pe.c / pe.n)}</td></tr>`;
+    }).join('');
+    const drag = r.neg > 0 ? r.w * r.neg : 0;
+    const breakeven = r.neg > 0 ? r.neg / (1 + r.neg) : 0;
+    const dragHtml = r.neg > 0
+      ? `<p class="sub">Penalty drag: <b>−${drag.toFixed(2)} marks</b> (${r.w} wrong × ${safeNegLabel(r.neg)}). Breakeven accuracy: <b>${pct(breakeven)}</b> — skip blind guesses where fewer than 2 options are eliminated.</p>`
+      : '';
     const miss = M.ids.map((id, i) => [BY[id], M.pick[i]]).filter(([q, p]) => p !== q.a).map(([q, p]) =>
-      `<li>${chip(q)}<div>${fmt(q.q)}</div>${p != null ? `<div class="yours">✗ You: ${fmt(q.o[p])}</div>` : '<div class="yours">— Not answered</div>'}<div class="ans">✓ ${fmt(q.o[q.a])}</div><div class="note">${fmt(q.e)}</div></li>`).join('');
+      `<li>${chip(q)} ${patChip(q)}<div>${fmt(q.q)}</div>${p != null ? `<div class="yours">✗ You: ${fmt(q.o[p])}</div>` : '<div class="yours">— Not answered</div>'}<div class="ans">✓ ${fmt(q.o[q.a])}</div><div class="note">${fmt(q.e)}</div></li>`).join('');
     return `
       <section class="card">
         <h2>Mock Result — ${esc(r.p)}</h2>
         <div class="hero-num"><span class="big">${r.sc.toFixed(2)}</span><span class="of">/ ${r.n} (${safeNegLabel(r.neg)})</span></div>
         <p>${r.c} correct · ${r.w} wrong · ${r.u} unanswered · accuracy ${r.c + r.w ? pct(r.c / (r.c + r.w)) : '—'} · ${Math.floor(r.secs / 60)}m ${r.secs % 60}s</p>
-        <div class="row">${miss ? '<button class="btn primary" data-act="m-retry">Practise missed ▶</button>' : ''}<button class="btn" data-act="m-new">New mock</button></div>
+        ${dragHtml}
+        <div class="row">${miss ? '<button class="btn primary" data-act="m-retry">Practise missed ▶</button>' : ''}${weakPat ? `<button class="btn" data-act="m-retry-pat" data-pat="${esc(weakPat.k)}">Drill ${esc((PATTERN_BY[weakPat.k] || {}).short || weakPat.k)} traps ▶</button>` : ''}<button class="btn" data-act="m-new">New mock</button></div>
       </section>
+      ${grpRows ? `<section class="card"><h2>By Exam Section / Blueprint</h2><div class="tablewrap"><table><thead><tr><th>Section</th><th>Net Score</th><th>Target</th><th>Raw %</th></tr></thead><tbody>${grpRows}</tbody></table></div></section>` : ''}
+      ${patRows ? `<section class="card"><h2>By Framing Archetype (weakest first)</h2><div class="tablewrap"><table><thead><tr><th>Archetype &amp; Counter-Tactic</th><th>Score</th><th>%</th></tr></thead><tbody>${patRows}</tbody></table></div></section>` : ''}
       <section class="card"><h2>By Topic (weakest first)</h2><div class="tablewrap"><table><thead><tr><th>Topic</th><th>Score</th><th>%</th></tr></thead><tbody>${rows}</tbody></table></div></section>
       ${miss ? `<section class="card"><h2>Review</h2><ol class="rev">${miss}</ol></section>` : ''}`;
   }
@@ -1992,10 +2089,11 @@
       case 'flag': if (R) { const id = R.ids[R.i]; const target = isClozeId(id) ? CLOZE_BY[id].srcId : id; if (target) { toggleFlag(target); render(); } } break;
       case 'm-preset': {
         const ex = examById(el.dataset.e);
-        if (ex) { MK.examPreset = ex.id; MK.paper = 'ALL'; MK.negRate = ex.neg; render(); }
+        if (ex) { MK.examPreset = ex.id; MK.paper = 'ALL'; MK.group = ''; MK.negRate = ex.neg; render(); }
         break;
       }
-      case 'm-paper': MK.paper = el.dataset.p; render(); break;
+      case 'm-group': MK.group = el.dataset.g; MK.paper = 'ALL'; render(); break;
+      case 'm-paper': MK.paper = el.dataset.p; MK.group = ''; render(); break;
       case 'm-n': MK.n = +el.dataset.n; render(); break;
       case 'm-rate': MK.negRate = +el.dataset.r; MK.neg = MK.negRate > 0; render(); break;
       case 'm-neg': MK.neg = el.checked; MK.negRate = el.checked ? 1 / 3 : 0; break;
@@ -2008,6 +2106,15 @@
       case 'm-go': M.i = +el.dataset.i; render(); break;
       case 'm-submit': submitMock(false); break;
       case 'm-retry': startRun('Mock mistakes', shuffle(M.ids.filter((id, i) => M.pick[i] !== BY[id].a)), 'mock'); break;
+      case 'm-retry-pat': {
+        const pk = el.dataset.pat;
+        const ex = M && M.examId ? examById(M.examId) : null;
+        const ps = ex ? ex.papers : scopePapers();
+        const ids = shuffle(Q.filter((q) => ps.includes(q.p) && q.pat === pk).map((q) => q.id)).slice(0, 20);
+        if (ids.length) startRun(`${(PATTERN_BY[pk] || {}).short || pk} Trap Drill`, ids, 'mock');
+        else toast('No questions found for that pattern.');
+        break;
+      }
       case 'm-new': M = null; go('mock'); break;
       case 'pq-exam': PQ.exam = el.dataset.v; PQ.limit = 100; render(); break;
       case 'pq-paper': PQ.paper = el.dataset.v; PQ.limit = 100; render(); break;
@@ -2304,7 +2411,7 @@
     topicStage, topicAccuracy, isL2Trap, checkCloze, clozeHint, makeClozeFromMcq,
     grade, gradeCloze, saveCustomExam, deleteCustomExam, addCustomQuestion, saveMainsAttempt,
     applyStatePreset, buildAnkiExport,
-    mock: { start: startMock, submit: submitMock, current: () => M, pick: (i, orig) => { if (M) M.pick[i] = orig; } },
+    mock: { start: startMock, submit: submitMock, current: () => M, pick: (i, orig) => { if (M) M.pick[i] = orig; }, allocate: blueprintAllocate },
     practice: { start: startRun, pick, next: nextQ, end: endRun, run: () => R, submitCloze },
   };
 })();
