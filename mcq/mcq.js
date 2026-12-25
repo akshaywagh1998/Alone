@@ -58,13 +58,23 @@
     },
     {
       id: 'NABARD_2026', name: 'NABARD Grade A 2026 (RDBS — 158 Posts)', short: 'NABARD Gr A 2026', stage: 'Phase I & II',
-      date: '2027-01-31', phase2Date: '2027-03-07', applyBy: '2027-01-11', notifOut: true, notifRef: 'Short Notif 20 Dec 2026 (Reg 23 Dec – 11 Jan)',
-      neg: 0.25, spq: 36, totalMax: 200, goal: 142, calTag: '158 posts · Apply 23 Dec–11 Jan',
+      date: '2027-02-01', phase2Date: '2027-03-14', applyBy: '2027-01-11', notifOut: true, notifRef: 'Detailed Notif 22 Dec 2026 · 150 RDBS + 8 Spl (Reg 23 Dec – 11 Jan)',
+      neg: 0.25, spq: 36, totalMax: 200, goal: 142, calTag: '158 posts · Apply 23 Dec–11 Jan · P1 1 Feb · P2 14 Mar',
       papers: ['A1', 'A2', 'RD', 'GK', 'GS', 'EN', 'CS'],
       groups: [
         { k: 'ARD', name: 'ARD Merit Section (P1 40M + P2 Core)', papers: ['A1', 'A2', 'RD'], max: 80, target: 58, meritBoost: 1.6 },
         { k: 'ESI_GA', name: 'ESI + GA Merit Section (P1 60M + P2)', papers: ['RD', 'GK', 'GS'], max: 60, target: 44, meritBoost: 1.6 },
         { k: 'QUAL', name: 'Qualifying: English, Quant, Reason, Comp & DM', papers: ['EN', 'CS'], max: 60, target: 40 },
+      ],
+    },
+    {
+      id: 'SEBI_GRADE_A_2026', name: 'SEBI Grade A 2026-27 (General — 125/184 Posts)', short: 'SEBI Gr A 2026', stage: 'Phase I & II',
+      date: '2027-03-21', applyBy: '', notifDate: '2027-01-29', notifOut: false,
+      neg: 0.25, spq: 36, totalMax: 200, goal: 130, calTag: 'Short notif 23 Dec · 184 posts · Detailed PDF 29 Jan',
+      papers: ['RD', 'GK', 'GS', 'EN', 'CS'],
+      groups: [
+        { k: 'P1', name: 'Phase I Paper 1 (GA, EN, Quant, Reason)', papers: ['GK', 'EN', 'CS'], max: 100, target: 62 },
+        { k: 'P2', name: 'Phase I/II Eco, Finance & Mgmt Core', papers: ['RD', 'GS'], max: 100, target: 68 },
       ],
     },
     {
@@ -1018,6 +1028,7 @@
       }
     });
     if (daysTo('2027-01-13') >= 0) upDeadlines.push(`<span class="deadline-tag">UPSC notif: ${daysTo('2027-01-13')}d (13 Jan)</span>`);
+    if (daysTo('2027-01-29') >= 0) upDeadlines.push(`<span class="deadline-tag calm">SEBI detailed PDF: ${daysTo('2027-01-29')}d (29 Jan)</span>`);
     if (daysTo('2027-02-02') >= 0) upDeadlines.push(`<span class="deadline-tag calm">UPSC apply closes: ${daysTo('2027-02-02')}d (2 Feb)</span>`);
 
     const spotlightHtml = notifList.length ? `
@@ -1057,7 +1068,7 @@
       return `<div class="grow"><div class="gl"><b>${esc(gr.name)}</b><span data-s-target="${esc(gr.k)}"></span></div>${bar(pr / gr.max, gr.target / gr.max)}</div>`;
     }).join('');
 
-    const examTiles = allExams().filter((e) => e.enabled).slice(0, 8).map((e) => {
+    const examTiles = allExams().filter((e) => e.enabled).slice(0, 12).map((e) => {
       const d = daysTo(e.date);
       const p = examProjected(e);
       const isAct = S.set.activeExam === e.id;
@@ -1156,9 +1167,9 @@
       `<button class="pill ${S.set.statePreset === k ? 'on' : ''}" data-act="state-preset" data-k="${k}">${esc(p.label)} (${p.date})</button>`
     ).join('');
 
-    const overlapHead = `<tr><th>Paper</th>${exams.slice(0, 8).map((e) => `<th>${esc(e.short.split(' ')[0])}</th>`).join('')}<th>Readiness</th></tr>`;
+    const overlapHead = `<tr><th>Paper</th>${exams.slice(0, 12).map((e) => `<th>${esc(e.short.split(' ')[0])}</th>`).join('')}<th>Readiness</th></tr>`;
     const overlapRows = paperList.map((p) => {
-      const cells = exams.slice(0, 8).map((e) => `<td style="text-align:center">${e.papers.includes(p) ? '<span class="overlap-dot" title="Shared syllabus credit"></span>' : '<span class="overlap-empty">·</span>'}</td>`).join('');
+      const cells = exams.slice(0, 12).map((e) => `<td style="text-align:center">${e.papers.includes(p) ? '<span class="overlap-dot" title="Shared syllabus credit"></span>' : '<span class="overlap-empty">·</span>'}</td>`).join('');
       return `<tr><td><b>${esc(p)}</b> · ${esc(PAPERS[p].short)}</td>${cells}<td>${pct(readiness(p))}</td></tr>`;
     }).join('');
 
@@ -1167,7 +1178,7 @@
     return `
       <section class="card">
         <div class="split"><h2>2026–27 Exam Calendar &amp; Adaptive Phases</h2><span class="chip l2">Active: ${esc(ph.id)}</span></div>
-        <p class="note">Anchored to official notified exams — <b>RBI Grade A 2026</b> (RBISB/DA/03/2026-27, apply by 24 Dec, CBT 18 Jan 2027) &amp; <b>NABARD Grade A 2026</b> (158 posts, apply 23 Dec–11 Jan) — plus UPSC 2027 (notif 13 Jan, Prelims 23 May, CSE Mains 20 Aug, IFoS Mains 21 Nov), RBI Panel Year 2027 &amp; State PCS. Always verify final dates on official notices.</p>
+        <p class="note">Anchored to official notified exams — <b>RBI Grade A 2026</b> (RBISB/DA/03/2026-27, CBT 18 Jan 2027), <b>NABARD Grade A 2026</b> (158 posts, apply 23 Dec–11 Jan, P1 1 Feb, P2 14 Mar 2027), and <b>SEBI Grade A 2026-27</b> (short notif 23 Dec, 184 posts, detailed PDF 29 Jan 2027) — plus UPSC 2027 (notif 13 Jan, Prelims 23 May, CSE Mains 20 Aug, IFoS Mains 21 Nov), RBI Panel Year 2027 &amp; State PCS. Always verify final dates on official notices.</p>
         <div class="phase-grid">${phaseCards}</div>
       </section>
       <section class="card">
@@ -1793,6 +1804,14 @@
     MS.checks = [false, false, false, false, false, false];
     go('mains');
   }
+  function mainsStatusText(wc, u, hits, kwsLen) {
+    const tgt = (u && u.words) || 250;
+    const secs = Math.max(0, MS.mins * 60 - MS.left);
+    const wpm = secs >= 15 && wc > 0 ? Math.round((wc / secs) * 60) : 0;
+    const lo = Math.round(tgt * 0.85), hi = Math.round(tgt * 1.15);
+    const band = wc === 0 ? '' : wc > hi ? ' (⚠ over limit)' : wc >= lo ? ' (✓ on target)' : ` (need ~${lo - wc}+ more)`;
+    return `${wc}/${tgt}w${band}${wpm ? ` · ${wpm} WPM` : ''} · ${hits}/${kwsLen} keywords`;
+  }
   function viewMains() {
     if (MS.active) {
       const u = MS.active;
@@ -1801,7 +1820,10 @@
       const hits = kws.filter((k) => draftLower.includes(k.toLowerCase().split(' ')[0]));
       const wc = MS.draft.trim() ? MS.draft.trim().split(/\s+/).length : 0;
       const rub = RUBRIC_DIMS.map((d, idx) => `<label class="check" style="margin:0"><input type="checkbox" data-act="ms-rub" data-i="${idx}" ${MS.checks[idx] ? 'checked' : ''}><span>${esc(d)}</span></label>`).join('');
-      const kwHtml = kws.map((k) => `<span class="chip ${draftLower.includes(k.toLowerCase().split(' ')[0]) ? 'ok' : ''}">${esc(k)}</span>`).join('');
+      const kwHtml = kws.map((k) => {
+        const needle = k.toLowerCase().split(' ')[0];
+        return `<span class="chip ${draftLower.includes(needle) ? 'ok' : ''}" data-kw="${esc(needle)}">${esc(k)}</span>`;
+      }).join('');
       const mVal = readiness(u.p);
       return `
         <section class="card mains-writer">
@@ -1818,7 +1840,7 @@
             <button class="btn sm" data-act="ms-dur" data-m="10">10m</button>
             <button class="btn sm" data-act="ms-dur" data-m="15">15m</button>
             <button class="btn sm" data-act="ms-dur" data-m="20">20m</button>
-            <span class="note" id="mainsWc">${wc} words · ${hits.length}/${kws.length} keywords</span>
+            <span class="note" id="mainsWc">${mainsStatusText(wc, u, hits.length, kws.length)}</span>
           </div>
           <textarea id="mainsDraft" placeholder="Draft your structured answer here (intro → subheadings → examples/data/historians → diagram note → conclusion)…">${esc(MS.draft)}</textarea>
           ${kws.length ? `<h3>Keyword & Example Highlighter</h3><div class="kw-list">${kwHtml}</div>` : ''}
@@ -1850,16 +1872,24 @@
       </div>`;
     }).join('');
 
+    const recentAttempts = S.mains.slice(-10).reverse();
+    const draftLogs = recentAttempts.filter((a) => a.text && a.text.trim()).map((a) => {
+      const wpm = a.secs >= 15 && a.words > 0 ? `${Math.round((a.words / a.secs) * 60)} WPM · ` : '';
+      return `<details class="pyqmore" style="margin-top:6px"><summary>${dateOf(a.d)} · <b>${esc(a.p)}</b> · ${esc(a.topic.slice(0, 52))} (${a.words}w · ${wpm}${a.score}/6)</summary><p class="note" style="white-space:pre-wrap;margin-top:6px">${esc(a.text)}</p></details>`;
+    }).join('');
     const hist = S.mains.length ? `<section class="card"><h2>Saved Mains Attempts (${S.mains.length})</h2>
-      <div class="tablewrap"><table><thead><tr><th>Date</th><th>Paper</th><th>Topic</th><th>Words</th><th>Keywords</th><th>Rubric</th></tr></thead><tbody>
-      ${S.mains.slice(-10).reverse().map((a) => `<tr><td>${dateOf(a.d)}</td><td>${esc(a.p)}</td><td>${esc(a.topic.slice(0, 42))}</td><td>${a.words}</td><td>${a.kwHit}/${a.kwTotal}</td><td>${a.score}/6</td></tr>`).join('')}
-      </tbody></table></div></section>` : '';
+      <div class="tablewrap"><table><thead><tr><th>Date</th><th>Paper</th><th>Topic</th><th>Words</th><th>Time / WPM</th><th>Keywords</th><th>Rubric</th></tr></thead><tbody>
+      ${recentAttempts.map((a) => {
+        const wpm = a.secs >= 15 && a.words > 0 ? `${Math.round(a.secs / 60)}m · ${Math.round((a.words / a.secs) * 60)} wpm` : (a.secs ? `${Math.round(a.secs / 60)}m` : '—');
+        return `<tr><td>${dateOf(a.d)}</td><td>${esc(a.p)}</td><td>${esc(a.topic.slice(0, 42))}</td><td>${a.words}</td><td>${wpm}</td><td>${a.kwHit}/${a.kwTotal}</td><td>${a.score}/6</td></tr>`;
+      }).join('')}
+      </tbody></table></div>${draftLogs ? `<h3 style="margin-top:12px">Review Saved Drafts</h3>${draftLogs}` : ''}</section>` : '';
 
     return `
       <section class="card">
-        <h2>Mains Descriptive & Syllabus Studio</h2>
-        <p class="note">Unified repository of <b>${SYLLABUS.length}</b> units: 61 CSE GS I–IV, 32 History Optional I–II, 10 IFoS Botany/Agriculture Recall Ladder modules, plus 16 RBI Grade A Paper-II, NABARD Phase-II (Agrovoltaics/Subsidies), ARD/ESI &amp; English prompts. Includes the 70% Recognition Gate advisory.</p>
-        <input type="search" id="msq" placeholder="Search syllabus… e.g. Ashoka, Mansabdari, soil, PMKSY, ethics" value="${esc(MS.q)}" style="width:100%;margin-bottom:8px">
+        <h2>Mains Descriptive &amp; Syllabus Studio</h2>
+        <p class="note">Unified repository of <b>${SYLLABUS.length}</b> units: 61 CSE GS I–IV, 32 History Optional I–II, 10 IFoS Botany/Agriculture Recall Ladder modules, plus <b>${Math.max(0, SYLLABUS.length - 103)}</b> RBI Grade A Paper-II (Essays/Précis), NABARD Phase-II (ARD/ESI/Agrovoltaics), &amp; English prompts. Includes the 70% Recognition Gate advisory.</p>
+        <input type="search" id="msq" placeholder="Search syllabus… e.g. Ashoka, Mansabdari, soil, PMKSY, ethics, CBDC" value="${esc(MS.q)}" style="width:100%;margin-bottom:8px">
         <div class="pills">${gPills}</div>
       </section>
       <section class="card"><div class="mains-grid">${cards || '<p class="note">No units match.</p>'}</div></section>
@@ -2225,7 +2255,8 @@
         const dl = MS.draft.toLowerCase();
         const kws = MS.active.keywords || [];
         const hits = kws.filter((k) => dl.includes(k.toLowerCase().split(' ')[0])).length;
-        el.textContent = `${wc} words · ${hits}/${kws.length} keywords`;
+        el.textContent = mainsStatusText(wc, MS.active, hits, kws.length);
+        document.querySelectorAll('.kw-list [data-kw]').forEach((c) => c.classList.toggle('ok', dl.includes(c.dataset.kw)));
       }
     }
   });

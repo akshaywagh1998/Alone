@@ -50,12 +50,12 @@ assert.strictEqual(app.state().pr.best, 3, 'legacy practice streak preserved');
 const store = {};
 ({ app, view } = boot(store));
 assert.strictEqual(Object.keys(app.PAPERS).length, 12, '12 canonical papers');
-assert.strictEqual(app.allExams().length, 8, '8 built-in 2026–27 exam profiles');
+assert.strictEqual(app.allExams().length, 9, '9 built-in 2026–27 exam profiles');
 assert.ok(app.Q.length >= 7078, `expected >=7078 MCQs, got ${app.Q.length}`);
 assert.ok(app.SYLLABUS.length >= 119, `119+ syllabus/mains units (got ${app.SYLLABUS.length})`);
 assert.ok(app.CLOZE_LIST.length >= 130, `130+ curated cloze cards (got ${app.CLOZE_LIST.length})`);
 const examIds = app.allExams().map((e) => e.id);
-['RBI_GRADE_A_2026', 'NABARD_2026', 'ASRB_ICAR_2027', 'RBI_GRADE_B_2027', 'PRELIMS_2027', 'STATE_PCS_SFS_2027', 'CSE_MAINS_2027', 'IFOS_MAINS_2027'].forEach((id) => {
+['RBI_GRADE_A_2026', 'NABARD_2026', 'SEBI_GRADE_A_2026', 'ASRB_ICAR_2027', 'RBI_GRADE_B_2027', 'PRELIMS_2027', 'STATE_PCS_SFS_2027', 'CSE_MAINS_2027', 'IFOS_MAINS_2027'].forEach((id) => {
   assert.ok(examIds.includes(id), `missing built-in exam ${id}`);
 });
 const rbiA = app.examById('RBI_GRADE_A_2026');
@@ -65,6 +65,8 @@ assert.strictEqual(rbiA.applyBy, '2026-12-24', 'official RBI Grade A 2026 apply 
 assert.strictEqual(app.isNotifOut(rbiA), true, 'RBI Grade A 2026 marked Notification Out');
 assert.ok(Math.abs(rbiA.neg - 1 / 3) < 0.01, 'RBI Grade A 2026 negative marking -1/3');
 assert.strictEqual(app.isNotifOut(nab), true, 'NABARD Grade A 2026 marked Notification Out');
+assert.strictEqual(nab.date, '2027-02-01', 'NABARD Grade A 2026 detailed-notification Phase I date');
+assert.strictEqual(nab.phase2Date, '2027-03-14', 'NABARD Grade A 2026 detailed-notification Phase II date');
 assert.strictEqual(nab.neg, 0.25, 'NABARD Grade A 2026 negative marking -1/4');
 assert.strictEqual(app.examById('NABARD_2027').id, 'NABARD_2026', 'legacy NABARD_2027 aliases to NABARD_2026');
 assert.strictEqual(app.activeExamObj().id, 'RBI_GRADE_A_2026', 'ALL mode focuses closest notified exam (RBI Grade A 2026)');
