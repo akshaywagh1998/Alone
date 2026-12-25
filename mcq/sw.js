@@ -1,7 +1,7 @@
 /* Offline cache for the MCQ drill. Install caches index.html and every file it links;
  * later requests are served from the cache and refreshed in the background. A refreshed
  * index.html also caches any newly linked file (e.g. a new bank), so the next offline load has it. */
-const CACHE = 'ifosmcq-v4';
+const CACHE = 'ifosmcq-v5';
 const linked = (html) => [...html.matchAll(/(?:src|href)="([^"#:]+)"/g)].map((m) => new URL(m[1], self.registration.scope).href);
 
 async function cacheLinked(cache, html) {

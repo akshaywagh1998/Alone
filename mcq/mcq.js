@@ -1038,7 +1038,7 @@
             </div>
             <div class="notif-card-title">${esc(e.name)}</div>
             <div class="notif-facts">${esc(e.notifRef || e.calTag || '')}</div>
-            <div class="notif-facts">Exam: <b>${esc(e.date)}</b>${ad >= 0 ? ` · Apply by <b>${esc(e.applyBy)}</b> (${ad}d left)` : ''}</div>
+            <div class="notif-facts">Exam: <b>${esc(e.date)}</b>${e.applyBy ? (ad > 0 ? ` · Apply by <b>${esc(e.applyBy)}</b> (${ad}d left)` : ad === 0 ? ` · Apply closes <b>TODAY</b> (${esc(e.applyBy)})` : ` · Apply closed (${esc(e.applyBy)})`) : ''}</div>
             ${bar(p / e.totalMax, e.goal / e.totalMax, 'amber')}
           </div>`;
         }).join('')}</div>
@@ -1046,6 +1046,8 @@
           <button class="btn primary" data-act="notif-sprint">Sprint RBI + NABARD Focus ▶</button>
           <button class="btn" data-act="rbi-sprint">Sprint RBI Gr A ▶</button>
           <button class="btn" data-act="nabard-sprint">Sprint NABARD Merit ▶</button>
+          <button class="btn" data-act="quick-mock" data-e="RBI_GRADE_A_2026">⏱ RBI 50Q Mock</button>
+          <button class="btn" data-act="quick-mock" data-e="NABARD_2026">⏱ NABARD 50Q Mock</button>
           <button class="btn amber" data-act="rbi-essay">RBI Typed Essay/Precis ✍️</button>
         </div>
       </section>` : '';
@@ -1141,7 +1143,7 @@
       return `<tr>
         <td><input type="checkbox" data-act="ex-toggle" data-id="${esc(e.id)}" ${e.enabled ? 'checked' : ''} aria-label="Enable ${esc(e.name)}"></td>
         <td style="text-align:center"><input type="checkbox" data-act="ex-notif" data-id="${esc(e.id)}" ${nOut ? 'checked' : ''} aria-label="Notification out for ${esc(e.name)}" title="Toggle Notification Out priority boost"></td>
-        <td class="exam-col"><b>${esc(e.name)}</b> ${nOut ? '<span class="notif-pill">NOTIF OUT</span>' : ''}<div class="sub">${esc(e.calTag || '')}${e.applyBy && !/apply/i.test(e.calTag || '') ? ` · Apply by ${esc(e.applyBy)}` : ''}</div></td>
+        <td class="exam-col"><b>${esc(e.name)}</b> ${nOut ? '<span class="notif-pill">NOTIF OUT</span>' : ''}<div class="sub">${esc(e.calTag || '')}${e.applyBy && !/apply/i.test(e.calTag || '') ? ` · Apply by ${esc(e.applyBy)}` : ''}${e.applyBy && daysTo(e.applyBy) < 0 ? ' · Apply closed' : ''}</div></td>
         <td><input type="date" value="${esc(e.date)}" data-act="ex-date" data-id="${esc(e.id)}" style="min-height:32px;padding:3px 6px;font-size:.82rem"></td>
         <td><b>${d > 0 ? `${d}d` : d === 0 ? 'Today' : 'Past'}</b></td>
         <td>${safeNegLabel(e.neg)}</td>
@@ -1565,7 +1567,7 @@
     let bpHtml = '';
     if (selEx && MK.paper === 'ALL') {
       const tot = selEx.groups.reduce((s, g) => s + (g.max || 1), 0) || 1;
-      const gPills = [['', 'Full Blueprint (weighted)'], ...selEx.groups.map((g) => [g.k, `${g.name.split('(')[0].trim()} (${pct((g.max || 1) / tot)})`])]
+      const gPills = [['', 'Full Blueprint (weighted)'], ...selEx.groups.map((g) => [g.k, `${g.name.replace(/\s*\([^)]*\)/g, '').replace(/\s+/g, ' ').trim()} (${pct((g.max || 1) / tot)})`])]
         .map(([k, l]) => `<button class="pill ${MK.group === k ? 'on' : ''}" data-act="m-group" data-g="${esc(k)}">${esc(l)}</button>`).join('');
       const alloc = blueprintAllocate(selEx, MK.n, MK.group);
       const preview = alloc.map(({ g, count }) => `<b>${esc(g.k)}</b>: ${count}`).join(' · ');
@@ -1898,14 +1900,30 @@
     }).sort((a, b) => a.m - b.m || b.t.w - a.t.w);
     const trows = tops.slice(0, 120).map((x) => `<tr><td><a href="#" data-act="topic" data-k="${esc(x.t.key)}">${esc(x.t.p)} · ${esc(x.t.t)}</a></td><td>${stageBadge(x.st)}</td><td>${'★'.repeat(x.t.w)}</td><td>${x.seen}/${x.t.ids.length}</td><td>${x.acc == null ? '—' : pct(x.acc)}</td><td>${pct(x.m)}</td></tr>`).join('');
     const tot = examProjected(ex);
+    const activeSet = new Set(scopePapers());
+    const patRows = PATTERNS.map((pt) => {
+      const qs = Q.filter((q) => activeSet.has(q.p) && q.pat === pt.key);
+      const seen = qs.filter((q) => isSeen(q.id)).length;
+      const rr = qs.reduce((s, q) => { const r = rec(q.id); return r ? [s[0] + r[2], s[1] + r[3]] : s; }, [0, 0]);
+      const m = qs.length ? qs.reduce((s, q) => s + mastery(q.id), 0) / qs.length : 0;
+      return { pt, n: qs.length, seen, acc: rr[0] ? rr[1] / rr[0] : null, m };
+    }).filter((x) => x.n > 0).sort((a, b) => (a.acc == null ? -1 : a.acc) - (b.acc == null ? -1 : b.acc) || a.m - b.m);
+    const patTable = patRows.map((x) => `<tr><td><b>${esc(x.pt.label)}</b><div class="sub">${esc(x.pt.tip)}</div></td><td>${x.seen}/${x.n}</td><td>${x.acc == null ? '—' : pct(x.acc)}</td><td>${pct(x.m)}</td><td><button class="btn sm" data-act="pat-drill" data-pat="${esc(x.pt.key)}">Drill</button></td></tr>`).join('');
     const crossHtml = CROSS_LINKS.length ? `<section class="card"><h2>Cross-Optional Synergy (Botany ↔ Agriculture)</h2><div class="mains-grid">${CROSS_LINKS.slice(0, 4).map((l) => `<div class="card-sub"><b>${esc(l.title || l.topic || '')}</b><div class="note">${esc(l.link || l.description || l.explanation || '')}</div></div>`).join('')}</div></section>` : '';
+    const gradedTotal = Object.keys(S.q).length + Object.keys(S.cloze || {}).length;
     return `
       <section class="card">
         <h2>Projected Score — ${esc(ex.name)}</h2>
         <div class="hero-num"><span class="big">${Math.round(tot)}</span><span class="of">/ ${ex.totalMax} · goal ${ex.goal}+</span></div>
         ${groups}
       </section>
-      <section class="card"><h2>Last 14 Days</h2>${activitySvg()}<p class="note">Questions & cloze cards graded per day.</p></section>
+      <section class="card">
+        <div class="split"><h2>Last 14 Days</h2><a href="#settings" class="btn sm ghost">Backup JSON (${gradedTotal} cards) →</a></div>
+        ${activitySvg()}
+        <p class="note">Questions &amp; cloze cards graded per day. Progress lives in this browser — export a JSON backup periodically in Setup.</p>
+      </section>
+      <section class="card"><h2>Framing Archetype Mastery (Active Scope)</h2><p class="note">Spot which recent-exam trap style costs you marks and launch a 20-Q drill immediately.</p>
+        <div class="tablewrap"><table><thead><tr><th>Archetype</th><th>Seen</th><th>Accuracy</th><th>Mastery</th><th></th></tr></thead><tbody>${patTable}</tbody></table></div></section>
       ${crossHtml}
       <section class="card"><h2>Topics — Weakest First (showing top 120)</h2><p class="note">Stage escalates automatically: L1 Base → L2 Trap → L3 Cloze.</p>
         <div class="tablewrap"><table><thead><tr><th>Topic</th><th>Stage</th><th>PYQ</th><th>Seen</th><th>Accuracy</th><th>Mastery</th></tr></thead><tbody>${trows}</tbody></table></div></section>`;
@@ -2012,6 +2030,19 @@
       case 'nabard-sprint': {
         const ids = buildMission(true, { adaptive: true, scopeId: 'NABARD_2026', papers: ['A1', 'A2', 'RD', 'GK', 'GS'] });
         startRun('NABARD Merit Trio (ARD+ESI+GA)', ids.slice(0, Math.min(25, ids.length)), 'today');
+        break;
+      }
+      case 'quick-mock': {
+        const ex = examById(el.dataset.e);
+        if (ex) startMock({ examId: ex.id, n: 50, negRate: ex.neg, spq: ex.spq });
+        break;
+      }
+      case 'pat-drill': {
+        const pk = el.dataset.pat;
+        const ps = scopePapers();
+        const ids = shuffle(Q.filter((q) => ps.includes(q.p) && q.pat === pk).map((q) => q.id)).slice(0, 20);
+        if (ids.length) startRun(`${(PATTERN_BY[pk] || {}).short || pk} Trap Drill`, ids, 'stats');
+        else toast('No questions found for that pattern.');
         break;
       }
       case 'rbi-essay': {

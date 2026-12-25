@@ -199,6 +199,17 @@ assert.ok(!planCheck.view.innerHTML.includes('Apply by 24 Dec (6 PM) · CBT 18 J
 // Verify sprint bank lifted CS & RD counts
 assert.ok(app.Q.filter((q) => q.p === 'CS').length >= 120, 'CS bank has >=120 Qs after sprint bank');
 assert.ok(app.Q.filter((q) => q.p === 'RD').length >= 140, 'RD bank has >=140 Qs after sprint bank');
+assert.ok(app.Q.filter((q) => q.p === 'GK').length >= 129, 'GK bank has >=129 Qs after GA/EN/GS bank');
+assert.ok(app.Q.filter((q) => q.p === 'EN').length >= 157, 'EN bank has >=157 Qs after GA/EN/GS bank');
+assert.ok(app.Q.filter((q) => q.p === 'GS').length >= 90, 'GS bank has >=90 Qs after GA/EN/GS bank');
+assert.ok(app.SYLLABUS.length >= 122, `122+ syllabus/mains units (got ${app.SYLLABUS.length})`);
+assert.ok(app.CLOZE_LIST.filter((c) => c.curated).length >= 146, '146+ curated cloze cards');
+assert.ok(app.CLOZE_LIST.filter((c) => c.curated && c.p === 'EN').length >= 10, 'EN has >=10 curated cloze cards');
+assert.ok(app.CLOZE_LIST.filter((c) => c.curated && c.p === 'CS').length >= 7, 'CS has >=7 curated cloze cards');
+const statsCheck = boot(store, '#stats');
+assert.ok(statsCheck.view.innerHTML.includes('Framing Archetype Mastery') && statsCheck.view.innerHTML.includes('data-act="pat-drill"'), '#stats renders Framing Archetype Mastery drill table');
+const todayQuick = boot(store, '#today');
+assert.ok(todayQuick.view.innerHTML.includes('data-act="quick-mock"'), '#today renders 1-click 50Q blueprint mock buttons');
 
 // 6. Custom exam CRUD, State PCS preset switcher, custom card CRUD, Mains attempt, trendLog & Anki export
 app.applyStatePreset('MPPSC_C1');

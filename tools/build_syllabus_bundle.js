@@ -325,6 +325,39 @@ const extraMains = [
     sample_prompt: 'Critically evaluate how agrovoltaics integrated with rationalised farm subsidies can simultaneously raise farmer incomes, curb groundwater depletion, and lower fiscal distortions in India. (400 words / 15 marks — NABARD Phase-II pattern)',
     marks: 15, words: 400, minutes: 20,
   },
+  {
+    id: 'extra_rbi_en_4', group: 'RBI Grade A Paper-II Descriptive', p: 'EN', exams: ['RBI_GRADE_A_2026', 'RBI_GRADE_B_2027'],
+    title: 'Précis & Executive Summary — Digital Public Infrastructure (DPI) & CBDC',
+    value_additions: ['Core thesis in 1/3rd length using own words and third-person register', 'Zero personal opinions, copied tables, or redundant examples', 'Linkage between UPI/Account Aggregator/e-Rupee and financial-inclusion resilience'],
+    examples: ['Programmable CBDC subsidies (direct purpose-bound welfare)', 'Offline-capable e-Rupee retail pilots vs cyber-resilience needs'],
+    angles: ['Privacy vs AML/KYC compliance balance', 'Interoperability across rural feature-phone users'],
+    keywords: ['DPI', 'CBDC', 'e-Rupee', 'Account Aggregator', 'financial inclusion', 'interoperability', 'cyber resilience'],
+    diagrams: ['Outline: Central Thesis -> 2 Key Arguments -> Policy Tension -> 1-Line Synthesis'],
+    sample_prompt: 'Write a crisp précis (120–140 words, third-person, own words) summarising how India’s Digital Public Infrastructure — spanning UPI, Account Aggregator, and sovereign CBDC — reduces credit friction while demanding strong privacy and cyber-resilience safeguards. Give a suitable title. (RBI Gr A P-II pattern)',
+    marks: 15, words: 135, minutes: 15,
+  },
+  {
+    id: 'extra_nabard_p2_2', group: 'NABARD Phase-II Descriptive', p: 'RD', exams: ['NABARD_2026', 'IFOS_MAINS_2027', 'ASRB_ICAR_2027'],
+    title: 'Climate-Resilient Agriculture, Precision Irrigation & FPO Scaling (ARD)',
+    value_additions: ['Conservation Agriculture three pillars: zero/reduced till, residue mulch, crop rotation', 'Micro-irrigation ("Per Drop More Crop"): drip 85–95% vs surface 35–45% efficiency', 'FPO aggregation + e-NWR/WDRA warehouse-receipt financing curbing distress sales'],
+    examples: ['CRISPR SDN-1/2 climate-tolerant varieties (exempt from GEAC GMO release rules)', 'Custom Hiring Centres lowering small-farmer mechanisation cost'],
+    angles: ['Fragmented marginal holdings (<1 ha) limiting individual capex', 'Post-harvest storage losses & cold-chain gaps in perishables'],
+    keywords: ['conservation agriculture', 'micro-irrigation', 'FPO', 'e-NWR', 'SDN-1', 'cold chain', 'marginal farmers'],
+    diagrams: ['Flow: Climate Stress -> CA + Drip + Tolerant Seeds -> FPO/e-NWR Market Linkage'],
+    sample_prompt: 'Discuss how integrating Conservation Agriculture, micro-irrigation, and Farmer Producer Organisations (FPOs) can strengthen both climate resilience and net farmer income in rainfed Indian districts. (400 words / 15 marks — NABARD Phase-II pattern)',
+    marks: 15, words: 400, minutes: 20,
+  },
+  {
+    id: 'extra_nabard_p2_3', group: 'NABARD Phase-II Descriptive', p: 'RD', exams: ['NABARD_2026', 'RBI_GRADE_B_2027', 'RBI_GRADE_A_2026'],
+    title: 'Financial Inclusion Beyond Accounts — Usage, Digital Credit & Rural Micro-Enterprises (ESI)',
+    value_additions: ['RBI FI-Index weights: Usage (45%) > Access (35%) > Quality (20%)', 'Shifting from account opening (PMJDY) to active credit, insurance & pension depth', 'Panchasutra-graded SHG–Bank Linkage + RSETI skill-credit handholding + PACS computerisation'],
+    examples: ['BC / Bank Mitra last-mile AePS micro-ATMs', 'Household income ceiling ₹3 lakh under RBI 2022 microfinance framework'],
+    angles: ['Over-indebtedness & coercive recovery risks in microfinance', 'Digital fraud/literacy gaps among elderly & women borrowers'],
+    keywords: ['FI-Index', 'Usage', 'PMJDY', 'SHG-Bank Linkage', 'Panchasutra', 'RSETI', 'PACS', 'over-indebtedness'],
+    diagrams: ['Ladder: Access (PMJDY/BC) -> Active Usage (UPI/Credit/Insurance) -> Quality & Protection (RB-IOS)'],
+    sample_prompt: 'India has achieved near-universal bank-account access, yet meaningful rural financial inclusion requires deepening usage and quality. Evaluate key institutional and regulatory levers to bridge this gap. (400 words / 15 marks — NABARD/RBI Phase-II pattern)',
+    marks: 15, words: 400, minutes: 20,
+  },
 ];
 extraMains.forEach((m) => syllabus.push(m));
 
@@ -461,6 +494,24 @@ const curatedCloze = [
   ['c26_12', 'CS', 'Syllogism Trap', 'In competitive Reasoning syllogisms, the phrase "**only a few A are B**" logically denotes **Some A are B** AND ______.', 'Some A are not B', ['some a are not b', 'some are not'], 'Dual positive + negative constraint', 'Prevents assuming "All A can be B" inside possibility conclusions!'],
   ['c26_13', 'RD', 'RBI Grade A Prep', 'RBI Grade A (CSG) Paper-I uses ______ normalisation across multiple exam shifts, paired with strict sectional timers and −⅓ negative marking.', 'equipercentile', [], 'Percentile-matching method', 'Per official RBISB/DA/03/2026-27 notification: 170 Qs / 135m + 30M typed Paper II.'],
   ['c26_14', 'RD', 'Banking Safety Net', 'Deposit Insurance and Credit Guarantee Corporation (DICGC) insures bank deposits up to ₹______ lakh per depositor per bank (same right and capacity).', '5', ['5 lakh', '₹5 lakh'], 'Raised from ₹1 lakh in 2020', 'Separately recall Basel III Capital Conservation Buffer (CCB) = 2.5% of RWA (CET1).'],
+
+  // RBI Grade A & NABARD Phase I/II Sprint Cloze (16 — closes EN, CS, GK & GS gaps)
+  ['c26_en1', 'EN', 'Regulatory Vocabulary', 'To voluntarily relinquish a late fee, right, or penalty is to ______ it (not *wave*).', 'waive', [], 'Starts with W, silent E', 'Paired confusable: waive (relinquish) vs wave (gesture/oscillation).'],
+  ['c26_en2', 'EN', 'Regulatory Vocabulary', 'To formally forbid or ban a predatory practice by regulation is to ______ it (distinct from *prescribe*).', 'proscribe', [], 'Opposite of prescribe', 'RBI prescribes liquidity standards and proscribes hidden penal interest.'],
+  ['c26_en3', 'EN', 'Regulatory Vocabulary', 'A tactful, prudent officer is described as ______ (distinct from mathematically separate *discrete*).', 'discreet', [], 'Double-e keeps secrets together', 'Mnemonic: discreet = tactful; discrete = separated by a t.'],
+  ['c26_en4', 'EN', 'Regulatory Vocabulary', 'High borrowing costs ______ against rapid private capex recovery (oppose/work against — not *mitigate*).', 'militate', [], 'Followed by "against"', 'Mitigate softens harm; militate against works strongly against an outcome.'],
+  ['c26_en5', 'EN', 'Regulatory Vocabulary', 'To calm or defuse a tense negotiation is to ______ it (distinct from spreading information, *diffuse*).', 'defuse', [], 'Remove the fuse', 'Diffuse = spread widely across a space or population.'],
+  ['c26_en6', 'EN', 'Regulatory Vocabulary', 'In formal precision editing, the whole ______ its parts without using the preposition "of" (e.g., "The MPC ___ six members").', 'comprises', ['comprise'], 'Active voice, no "of"', 'Or write "is composed of" in passive voice.'],
+  ['c26_en7', 'EN', 'Grammar Trap', 'After verbs like *recommend*, *insist*, or *require*, the mandative subjunctive takes the bare infinitive: "The board recommended that the bank ______ its report."', 'submit', [], 'Not submits / submitted', 'Applies uniformly regardless of singular/plural subject.'],
+  ['c26_en8', 'EN', 'Grammar Trap', 'Quantifier rule: use ______ for countable plural nouns (complaints, branches) and *less* for uncountable mass nouns (liquidity, time).', 'fewer', [], 'Countable plural modifier', 'Classic RBI Paper I error-spotting staple.'],
+  ['c26_cs1', 'CS', 'Quant Formula', 'For a 2-year annual compounding period, the difference `CI − SI` equals `P × (r/100)²` where **r** is the annual ______%.', 'rate', ['interest rate'], '2-year shortcut', 'Saves ~40 seconds per RBI Grade A arithmetic question.'],
+  ['c26_cs2', 'CS', 'Quant Formula', 'When a vehicle covers **two equal distances** at speeds *x* and *y*, average speed equals the ______ mean `2xy / (x + y)`.', 'harmonic', ['harmonic mean'], 'Strictly lower than (x+y)/2', 'Arithmetic mean overstates average speed whenever x ≠ y.'],
+  ['c26_cs3', 'CS', 'Networking (NABARD)', 'In the OSI 7-layer model, TCP and UDP operate at Layer 4, the ______ Layer.', 'Transport', [], 'Layer 3 = Network (IP)', 'Handles segmentation, flow control, and end-to-end reliability.'],
+  ['c26_cs4', 'CS', 'OS & Deadlocks', 'Coffman’s four deadlock conditions are Mutual Exclusion, Hold & Wait, Circular Wait, and **No ______**.', 'Preemption', [], 'Prevented by preemptive scheduling', 'Breaking any single condition eliminates deadlock.'],
+  ['c26_cs5', 'CS', 'DBMS Normalisation', 'Eliminating **transitive dependencies** (non-key depending on non-key) upgrades a relational table from 2NF to ______.', '3NF', ['Third Normal Form'], 'Between 2NF and BCNF', '1NF atomic; 2NF no partial; 3NF no transitive dependency.'],
+  ['c26_cs6', 'CS', 'Excel Shortcut', 'In Microsoft Excel, pressing ______ while editing a formula toggles absolute/relative `$` cell references (`A1 → $A$1`).', 'F4', [], 'Function key between F3 and F5', 'Frequent NABARD Phase I Computer Awareness staple.'],
+  ['c26_gk1', 'GK', 'Global Finance', 'The Bank for International Settlements (**BIS**), host of the Basel Committee on Banking Supervision, is headquartered in ______, Switzerland.', 'Basel', [], 'Namesake of Basel III norms', 'Known as the "central bank for central banks".'],
+  ['c26_gs1', 'GS', 'Environment Trap', 'Among the 8 notified pollutants in India’s Air Quality Index (AQI), the greenhouse gas **______** is explicitly excluded.', 'CO2', ['CO₂', 'carbon dioxide'], 'Not a local criteria pollutant', 'AQI tracks PM2.5, PM10, NO₂, SO₂, CO, O₃, NH₃, and Pb.'],
 ];
 curatedCloze.forEach(([id, p, topic, text, answer, aliases, hint, explanation]) => {
   addCloze({ id, p, topic, text, answer, aliases, hint, explanation });
