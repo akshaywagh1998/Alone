@@ -39,7 +39,7 @@
   /* ---------- Official 2026–27 Built-in Exam Profiles ---------- */
   const STATE_PRESETS = {
     MPSC: { label: 'MPSC Rajyaseva & SFS (Maharashtra)', date: '2027-06-13', neg: 0.25, spq: 54, note: 'Tentative MPSC window — verify on mpsc.gov.in.' },
-    MPPSC_C1: { label: 'MPPSC Joint Prelims (Cycle 1, Official)', date: '2027-01-24', neg: 0, spq: 60, note: 'Official MPPSC calendar: Joint SSE+SFS Prelims 24 Jan 2027; SFS Mains 25 Apr 2027.' },
+    MPPSC_C1: { label: 'MPPSC Joint Prelims (Cycle 1, Official)', date: '2027-02-07', neg: 0, spq: 60, note: 'MPPSC 24 Dec 2026 notice: SSE (361) + SFSE (36) Prelims 7 Feb 2027 (apply 26 Dec–8 Jan). Verify on mppsc.mp.gov.in.' },
     MPPSC_C2: { label: 'MPPSC State Service (Cycle 2, Official)', date: '2027-05-02', neg: 0, spq: 60, note: 'Official MPPSC calendar: Cycle 2 Prelims 2 May 2027.' },
     UPPSC: { label: 'UPPSC PCS / ACF-RFO (Window)', date: '2027-10-12', neg: 0.3333, spq: 48, note: 'Indicative autumn cycle — verify on uppsc.up.nic.in.' },
   };
@@ -1849,7 +1849,7 @@
           ${u.model_answer ? `<details class="pyqmore" style="margin-top:10px"><summary>Model outline</summary><p class="note">${fmt(u.model_answer)}</p></details>` : ''}
           <h3>6-Dimension UPSC Self-Evaluation Rubric</h3>
           <div class="rubric-grid">${rub}</div>
-          <div class="row"><button class="btn primary" data-act="ms-save">Save Attempt (${MS.checks.filter(Boolean).length}/6)</button><button class="btn ghost" data-act="ms-back">Cancel</button></div>
+          <div class="row"><button class="btn primary" id="msSaveBtn" data-act="ms-save">Save Attempt (${MS.checks.filter(Boolean).length}/6)</button><button class="btn ghost" data-act="ms-back">Cancel</button></div>
         </section>`;
     }
 
@@ -1967,8 +1967,29 @@
     const list = Q.filter((q) => (!B.paper || q.p === B.paper)
       && (B.show === 'all' || (B.show === 'weak' && isWeak(q.id)) || (B.show === 'flag' && isFlag(q.id)) || (B.show === 'new' && !isSeen(q.id)) || (B.show === 'custom' && q.custom))
       && (!needle || hay(q).includes(needle)));
-    const items = list.slice(0, B.limit).map((q) => `<li>${chip(q)} <button class="icon flag ${isFlag(q.id) ? 'on' : ''}" data-act="b-flag" data-id="${q.id}">🚩</button>
-      <div>${fmt(q.q)}</div><div class="ans ${B.hideAns ? 'masked' : ''}" data-act="b-peek">✓ ${fmt(q.o[q.a])}</div><div class="note ${B.hideAns ? 'ans masked' : ''}" data-act="b-peek">${fmt(q.e)}</div>${pyqRef(q)}</li>`).join('');
+    const clozePool = CLOZE_LIST.filter((c) => {
+      if (!c.custom && !(c.curated && B.show === 'all' && needle)) return false;
+      if (B.paper && c.p !== B.paper) return false;
+      if (B.show === 'custom' && !c.custom) return false;
+      if (B.show === 'weak' || B.show === 'flag' || B.show === 'new') return false;
+      if (needle && !(c.text + ' ' + c.answer + ' ' + (c.topic || '') + ' ' + (c.e || '')).toLowerCase().includes(needle)) return false;
+      return true;
+    });
+    const combined = [
+      ...clozePool.map((c) => ({ kind: 'cloze', item: c })),
+      ...list.map((q) => ({ kind: 'mcq', item: q })),
+    ];
+    const items = combined.slice(0, B.limit).map(({ kind, item }) => {
+      if (kind === 'cloze') {
+        const custRec = item.custom ? S.customQ.find((cq) => cq.kind === 'cloze' && 'clz:' + cq.id === item.id) : null;
+        return `<li><span class="chip">${esc(item.p)} · ${esc(item.topic || 'Cloze')}</span> <span class="chip l3">Cloze</span>${custRec ? ` <button class="btn sm danger" data-act="cq-del" data-id="${esc(custRec.id)}">Delete</button>` : ''}
+          <div>${fmt(item.text)}</div><div class="ans ${B.hideAns ? 'masked' : ''}" data-act="b-peek">✓ ${esc(item.answer)}</div><div class="note ${B.hideAns ? 'ans masked' : ''}" data-act="b-peek">${fmt(item.e || '')}</div></li>`;
+      }
+      const q = item;
+      const custRec = q.custom ? S.customQ.find((cq) => cq.kind !== 'cloze' && q.id === cq.p + '-' + hash(cq.q + '|' + (cq.o || []).join('|'))) : null;
+      return `<li>${chip(q)} ${q.custom ? '<span class="chip l2">Custom</span> ' : ''}<button class="icon flag ${isFlag(q.id) ? 'on' : ''}" data-act="b-flag" data-id="${q.id}">🚩</button>${custRec ? ` <button class="btn sm danger" data-act="cq-del" data-id="${esc(custRec.id)}">Delete</button>` : ''}
+        <div>${fmt(q.q)}</div><div class="ans ${B.hideAns ? 'masked' : ''}" data-act="b-peek">✓ ${fmt(q.o[q.a])}</div><div class="note ${B.hideAns ? 'ans masked' : ''}" data-act="b-peek">${fmt(q.e)}</div>${pyqRef(q)}</li>`;
+    }).join('');
     const ps = `<option value="">All 12 papers</option>` + Object.keys(PAPERS).map((p) => `<option value="${p}" ${B.paper === p ? 'selected' : ''}>${esc(PAPERS[p].short)}</option>`).join('');
     const sh = [['all', 'All'], ['weak', 'Mistakes'], ['flag', 'Flagged'], ['new', 'Unseen'], ['custom', 'Custom']].map(([k, l]) => `<option value="${k}" ${B.show === k ? 'selected' : ''}>${l}</option>`).join('');
     const addDrawer = B.addOpen ? `<div class="card-sub" style="margin-top:12px">
@@ -1995,12 +2016,12 @@
           </div>
         </div>
         ${addDrawer}
-        <p class="note" style="margin-top:8px">Browse all <b>${Q.length}</b> MCQs + <b>${CURATED_CLOZE.length}</b> curated Cloze cards. Click blurred answers in Flashcard mode to peek.</p>
+        <p class="note" style="margin-top:8px">Browse all <b>${Q.length}</b> MCQs + <b>${CLOZE_LIST.filter((c) => c.curated || c.custom).length}</b> curated &amp; custom Cloze cards. Click blurred answers in Flashcard mode to peek.</p>
         <div class="filters"><input type="search" id="bq" placeholder="Search ${Q.length} questions…" value="${esc(B.q)}">
           <select id="bp">${ps}</select><select id="bs">${sh}</select></div>
-        <p class="note">${list.length} match</p>
+        <p class="note">${combined.length} match</p>
         <ol class="rev">${items}</ol>
-        ${list.length > B.limit ? '<button class="btn" data-act="b-more">Show more</button>' : ''}
+        ${combined.length > B.limit ? '<button class="btn" data-act="b-more">Show more</button>' : ''}
       </section>`;
   }
 
@@ -2157,7 +2178,6 @@
       case 'm-paper': MK.paper = el.dataset.p; MK.group = ''; render(); break;
       case 'm-n': MK.n = +el.dataset.n; render(); break;
       case 'm-rate': MK.negRate = +el.dataset.r; MK.neg = MK.negRate > 0; render(); break;
-      case 'm-neg': MK.neg = el.checked; MK.negRate = el.checked ? 1 / 3 : 0; break;
       case 'm-start': startMock(); break;
       case 'm-pick': { const o = M.perm[M.i][+el.dataset.k]; M.pick[M.i] = o; render(); break; }
       case 'm-clear': delete M.pick[M.i]; render(); break;
@@ -2195,7 +2215,12 @@
       case 'ms-back': MS.active = null; MS.running = false; render(); break;
       case 'ms-toggle': MS.running = !MS.running; if (MS.running) startMainsTimer(); render(); break;
       case 'ms-dur': MS.mins = +el.dataset.m; MS.left = MS.mins * 60; MS.running = false; render(); break;
-      case 'ms-rub': MS.checks[+el.dataset.i] = el.checked; break;
+      case 'ms-rub': {
+        MS.checks[+el.dataset.i] = el.checked;
+        const b = $('#msSaveBtn');
+        if (b) b.textContent = `Save Attempt (${MS.checks.filter(Boolean).length}/6)`;
+        break;
+      }
       case 'ms-save': saveMainsAttempt(); break;
       case 'state-preset': applyStatePreset(el.dataset.k); break;
       case 'ex-toggle': {
@@ -2219,12 +2244,13 @@
       case 'b-peek': if (B.hideAns) el.classList.toggle('peek'); break;
       case 'b-add-toggle': B.addOpen = !B.addOpen; render(); break;
       case 'cq-save': saveCustomCardFromForm(); break;
+      case 'cq-del': deleteCustomQuestion(el.dataset.id); break;
       case 'b-more': B.limit += 40; render(); break;
       case 's-save': saveSettings(); break;
       case 'set-daily': S.set.daily = Math.max(5, Math.min(500, +el.dataset.n || S.set.daily)); save(); toast(`Daily goal set to ${S.set.daily}.`); render(); break;
       case 's-export': exportState(); break;
       case 's-anki': downloadAnki(el.dataset.f); break;
-      case 's-reset': if (confirm('Erase all progress, mocks, mains attempts, and flags? Export JSON first if unsure.')) { S = hydrate({ set: S.set }); save(); R = null; saveRun(); toast('Progress reset.'); render(); } break;
+      case 's-reset': if (confirm('Erase all progress, mocks, mains attempts, and flags? Export JSON first if unsure.')) { purgeCustomItems(); S = hydrate({ set: S.set }); save(); R = null; saveRun(); M = null; toast('Progress reset.'); render(); } break;
     }
   });
   document.addEventListener('change', (ev) => {
@@ -2244,9 +2270,9 @@
     }
   });
   document.addEventListener('input', (ev) => {
-    if (ev.target.id === 'bq') { B.q = ev.target.value; B.limit = 40; const pos = ev.target.selectionStart; render(); const i = $('#bq'); i.focus(); i.setSelectionRange(pos, pos); }
-    if (ev.target.id === 'pqq') { PQ.q = ev.target.value; PQ.limit = 100; const pos = ev.target.selectionStart; render(); const i = $('#pqq'); i.focus(); i.setSelectionRange(pos, pos); }
-    if (ev.target.id === 'msq') { MS.q = ev.target.value; const pos = ev.target.selectionStart; render(); const i = $('#msq'); i.focus(); i.setSelectionRange(pos, pos); }
+    if (ev.target.id === 'bq') { B.q = ev.target.value; B.limit = 40; const pos = ev.target.selectionStart; render(); const i = $('#bq'); if (i) { i.focus(); if (pos != null) i.setSelectionRange(pos, pos); } }
+    if (ev.target.id === 'pqq') { PQ.q = ev.target.value; PQ.limit = 100; const pos = ev.target.selectionStart; render(); const i = $('#pqq'); if (i) { i.focus(); if (pos != null) i.setSelectionRange(pos, pos); } }
+    if (ev.target.id === 'msq') { MS.q = ev.target.value; const pos = ev.target.selectionStart; render(); const i = $('#msq'); if (i) { i.focus(); if (pos != null) i.setSelectionRange(pos, pos); } }
     if (ev.target.id === 'mainsDraft') {
       MS.draft = ev.target.value;
       const wc = MS.draft.trim() ? MS.draft.trim().split(/\s+/).length : 0;
@@ -2348,6 +2374,33 @@
     toast('Framing observation logged!');
     render();
   }
+  function purgeCustomItems() {
+    for (let i = Q.length - 1; i >= 0; i--) {
+      if (Q[i].custom) {
+        const q = Q[i];
+        delete BY[q.id];
+        if (q.topic) q.topic.ids = q.topic.ids.filter((x) => x !== q.id);
+        Q.splice(i, 1);
+      }
+    }
+    for (let i = CLOZE_LIST.length - 1; i >= 0; i--) {
+      if (CLOZE_LIST[i].custom) {
+        delete CLOZE_BY[CLOZE_LIST[i].id];
+        CLOZE_LIST.splice(i, 1);
+      }
+    }
+  }
+  function deleteCustomQuestion(id) {
+    const idx = S.customQ.findIndex((x) => x.id === id);
+    if (idx < 0) return false;
+    S.customQ.splice(idx, 1);
+    purgeCustomItems();
+    registerCustomItems();
+    save();
+    toast('Custom card deleted.');
+    render();
+    return true;
+  }
   function addCustomQuestion(item) {
     if (!item || !PAPERS[item.p] || !item.q) return null;
     if (item.kind === 'cloze') {
@@ -2355,6 +2408,7 @@
       const ans = (item.answer || (m ? m[1] : '')).trim();
       if (!ans) return null;
       const recObj = { id: 'custc_' + hash(item.q + ans), kind: 'cloze', p: item.p, topic: item.topic || 'Custom Deck', q: item.q, answer: ans, hint: item.hint || '', e: item.e || '' };
+      if (CLOZE_BY['clz:' + recObj.id] || S.customQ.some((x) => x.id === recObj.id)) return null;
       S.customQ.push(recObj);
       const display = item.q.includes('{{c1::') ? item.q.replace(/\{\{c1::([^}]+)\}\}/g, '______') : item.q;
       registerClozeItem({ id: 'clz:' + recObj.id, p: recObj.p, topic: recObj.topic, text: display, answer: ans, aliases: [], hint: recObj.hint, e: recObj.e, srcId: null, custom: true });
@@ -2363,8 +2417,10 @@
     const opts = item.o || [];
     if (opts.length < 2) return null;
     const recObj = { id: 'custq_' + hash(item.q + opts.join('|')), kind: 'mcq', p: item.p, topic: item.topic || 'Custom Deck', q: item.q, o: opts, a: item.a || 0, e: item.e || 'Custom note' };
+    if (S.customQ.some((x) => x.id === recObj.id)) return null;
+    const added = addQuestionToBank({ p: recObj.p, t: recObj.topic, w: 3 }, [recObj.q, recObj.o, recObj.a, recObj.e], true);
+    if (!added) return null;
     S.customQ.push(recObj);
-    addQuestionToBank({ p: recObj.p, t: recObj.topic, w: 3 }, [recObj.q, recObj.o, recObj.a, recObj.e], true);
     save(); return recObj;
   }
   function saveCustomCardFromForm() {
@@ -2373,11 +2429,13 @@
     if (!text) { toast('Enter question/cloze text.'); return; }
     if (kind === 'cloze') {
       const ok = addCustomQuestion({ kind: 'cloze', p, topic, q: text, answer: ans, e });
-      if (!ok) { toast('Provide an answer or {{c1::answer}} tag.'); return; }
+      if (!ok) { toast('Provide a new answer or {{c1::answer}} tag (duplicates skipped).'); return; }
     } else {
-      const ds = dist.split(',').map((s) => s.trim()).filter(Boolean);
-      if (!ans || ds.length < 1) { toast('Provide correct option and comma-separated distractors.'); return; }
-      addCustomQuestion({ kind: 'mcq', p, topic, q: text, o: [ans, ...ds].slice(0, 4), a: 0, e });
+      const seen = new Set(ans ? [ans.toLowerCase()] : []);
+      const ds = dist.split(',').map((s) => s.trim()).filter((s) => s && !seen.has(s.toLowerCase()) && seen.add(s.toLowerCase()));
+      if (!ans || ds.length < 1) { toast('Provide correct option and unique comma-separated distractors.'); return; }
+      const ok = addCustomQuestion({ kind: 'mcq', p, topic, q: text, o: [ans, ...ds].slice(0, 4), a: 0, e });
+      if (!ok) { toast('This question already exists in the bank.'); return; }
     }
     B.addOpen = false; toast('Custom card saved to bank!'); render();
   }
@@ -2446,7 +2504,7 @@
       try {
         const raw = JSON.parse(fr.result);
         if (!isObj(raw) || !isObj(raw.q)) throw new Error('not a progress file');
-        S = hydrate(raw); registerCustomItems(); save(); R = null; saveRun(); applyTheme(); toast('Progress imported.'); render();
+        S = hydrate(raw); purgeCustomItems(); registerCustomItems(); save(); R = null; saveRun(); M = null; applyTheme(); toast('Progress imported.'); render();
       } catch (e) { toast('Import failed: ' + e.message); }
     };
     fr.readAsText(file);
@@ -2471,7 +2529,7 @@
     detectPattern, saveTrendLog,
     projectedTotal, readiness, buildMission,
     topicStage, topicAccuracy, isL2Trap, checkCloze, clozeHint, makeClozeFromMcq,
-    grade, gradeCloze, saveCustomExam, deleteCustomExam, addCustomQuestion, saveMainsAttempt,
+    grade, gradeCloze, saveCustomExam, deleteCustomExam, addCustomQuestion, deleteCustomQuestion, saveMainsAttempt,
     applyStatePreset, buildAnkiExport,
     mock: { start: startMock, submit: submitMock, current: () => M, pick: (i, orig) => { if (M) M.pick[i] = orig; }, allocate: blueprintAllocate },
     practice: { start: startRun, pick, next: nextQ, end: endRun, run: () => R, submitCloze },

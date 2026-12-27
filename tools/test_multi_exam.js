@@ -215,16 +215,22 @@ assert.ok(todayQuick.view.innerHTML.includes('data-act="quick-mock"'), '#today r
 
 // 6. Custom exam CRUD, State PCS preset switcher, custom card CRUD, Mains attempt, trendLog & Anki export
 app.applyStatePreset('MPPSC_C1');
-assert.strictEqual(app.allExams().find((e) => e.id === 'STATE_PCS_SFS_2027').date, '2027-01-24', 'MPPSC preset sets official 24 Jan 2027');
+assert.strictEqual(app.allExams().find((e) => e.id === 'STATE_PCS_SFS_2027').date, '2027-02-07', 'MPPSC preset sets 24 Dec notice date 7 Feb 2027');
 
 const ce = app.saveCustomExam({ name: 'SIDBI Grade A', date: '2026-12-27', notifOut: true, neg: 0.25, spq: 36, totalMax: 200, goal: 130, papers: ['RD', 'CS', 'EN'] });
 assert.ok(ce && app.allExams().some((e) => e.id === ce.id) && app.isNotifOut(ce), 'custom notified exam created');
 
 const cq = app.addCustomQuestion({ kind: 'cloze', p: 'RD', topic: 'Custom', q: 'The {{c1::NABARD}} Act was passed in 1981.', e: 'Established 12 July 1982.' });
 assert.ok(cq && app.CLOZE_LIST.some((c) => c.answer === 'NABARD'), 'custom cloze card registered');
+assert.strictEqual(app.addCustomQuestion({ kind: 'cloze', p: 'RD', topic: 'Custom', q: 'The {{c1::NABARD}} Act was passed in 1981.', e: 'Dup.' }), null, 'duplicate custom cloze rejected');
 
 const cm = app.addCustomQuestion({ kind: 'mcq', p: 'GS', topic: 'Custom', q: 'Custom test MCQ stem here?', o: ['Right', 'W1', 'W2', 'W3'], a: 0, e: 'Test explanation.' });
 assert.ok(cm && app.Q.some((q) => q.custom && q.q === 'Custom test MCQ stem here?'), 'custom MCQ registered');
+assert.strictEqual(app.addCustomQuestion({ kind: 'mcq', p: 'GS', topic: 'Custom', q: 'Custom test MCQ stem here?', o: ['Right', 'W1', 'W2', 'W3'], a: 0, e: 'Dup.' }), null, 'duplicate custom MCQ rejected');
+
+// Temp custom card deletion leaves clean state
+const tmpC = app.addCustomQuestion({ kind: 'cloze', p: 'EN', topic: 'Tmp', q: 'Temp {{c1::card}} test.', e: 'Tmp' });
+assert.ok(tmpC && app.deleteCustomQuestion(tmpC.id) && !app.CLOZE_LIST.some((c) => c.id === 'clz:' + tmpC.id), 'custom cloze deleted from memory and state');
 
 const ma = app.saveMainsAttempt({ p: 'H1', title: 'Ashoka Dhamma', sample_prompt: 'Evaluate Dhamma.', keywords: ['Kalinga', 'MRE XIII', 'Thapar'], text: 'After Kalinga war Ashoka issued MRE XIII as Romila Thapar notes.', score: 5, secs: 480 });
 assert.strictEqual(ma.kwHit, 3, 'mains keyword matching counted all 3 keywords');
